@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-01T10:07:20.071Z
+date: 2026-12-01T10:12:33.465Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -27,6 +27,12 @@ Next Step: Update private wiki
 ### 2. IETF 127 Recap (all)
 
 Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk, mails etc that needs IAB wide discussion
+
+### 3. Housekeeping 
+- E-vote on IAB Statement on Appeal 
+- Prep for Joint IAB+IESG meeting
+- Prep for IGF 2026
+- Proposed RIR Admin Support Group
 
 ## Regrets
 - 
