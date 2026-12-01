@@ -2,13 +2,15 @@
 title: Requesting IPFIX Information Elements
 description: When a new IPFIX Information Element needs only an IANA request, when a draft is still needed, and what a good request contains.
 published: true
-date: 2026-11-19T17:19:06.304Z
+date: 2026-12-01T10:46:47.206Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-18T19:14:55.361Z
 ---
 
 # Requesting IPFIX Information Elements
+
+**CAUTION: This is a work-in-progress page** 
 
 **Audience:** people who want new IPFIX Information Elements (IEs), and chairs of WGs that receive drafts defining them.
 
