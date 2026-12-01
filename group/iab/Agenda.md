@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-01T13:10:41.769Z
+date: 2026-12-01T21:51:17.085Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -37,7 +37,10 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 - Nov Appeal
 
 ## Regrets
-- 
+- Matthew Bocci
+- Dirk Kutscher
+- Jason Livingood
+- Mark Nottingham
 
 ### Potential Additional Topic for this or future meeting
 - Executive Session: IESG Confirmation
@@ -59,9 +62,6 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 
 See [2026-2027 Schedule](https://wiki.ietf.org/group/iab/2026_Schedule)
     
-
-### 2026-11-14 - 2026-11-20: IETF 127 
-
 - 2026-12-02 Informal 1600-1700 UTC
 - 2026-12-09 Informal 2300-0000 UTC
 - **2026-12-16 Formal 1400-1600 UTC** (Nomcom IESG Confirmation)
