@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-01T05:48:18.494Z
+date: 2026-12-01T10:07:20.071Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -53,7 +53,7 @@ See [2026-2027 Schedule](https://wiki.ietf.org/group/iab/2026_Schedule)
 
 - 2026-12-02 Informal 1600-1700 UTC
 - 2026-12-09 Informal 2300-0000 UTC
-- **2026-12-16 Formal 1400-1600 UTC**
+- **2026-12-16 Formal 1400-1600 UTC** (Nomcom IESG Confirmation)
 
 ### 2026-12-23 - 2027-01-06 Holiday Break 
 
