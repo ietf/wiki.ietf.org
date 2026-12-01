@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: 
 published: true
-date: 2026-11-03T22:04:46.913Z
+date: 2026-12-01T11:01:09.115Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-03T22:01:51.709Z
@@ -173,7 +173,16 @@ For inspiration and examples of previous Hackathon projects see the [previous Ha
 
 
 ---
-
+### MLP Level 0 wire codec *
+- **Champions**
+Vitaly Kuzyaev, vitkuz573@gmail.com
+- **Project Info**
+Implement the MLP fragment + TLV wire codec in any language against the
+public corpus (10 valid, 9 invalid vectors). The adapter skeleton is
+generated, the contract is Apache-2.0, and the first step is 1-2 days.
+Remote participation welcome.
+Spec: https://datatracker.ietf.org/doc/draft-kuzyaev-medialane/
+Corpus: https://gitlab.com/medialaneprotocol/mlp-conformance
 
 
   Don’t see anything that interests you? Feel free to add a project to the list, sign up as its champion, and show up to work on it. Note: you **must login** to the wiki to add content. If you add a new project, we suggest you send an email to (hackathon@ietf.org) to let others know. You may generate interest in your project and find other people who want to contribute to it.
