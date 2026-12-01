@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-01T10:35:09.175Z
+date: 2026-12-01T10:39:19.002Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -34,6 +34,7 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 - Prep for IGF 2026
 - Proposed RIR Admin Support Group
 - ISOC Board of Trustees Appointment
+- Nov Appeal
 
 ## Regrets
 - 
