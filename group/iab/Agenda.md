@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-01T10:33:47.265Z
+date: 2026-12-01T10:35:09.175Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -21,7 +21,7 @@ dateCreated: 2023-12-04T23:35:41.632Z
 
 ### 1. ISE Survey Report (Dhruv)
 
-Context: Finalize ISE survey [report](https://docs.google.com/document/d/1PZAB8kCYA_oyHkc6DXPNpCjepzlPOU-UEAqGQCA2DW0/edit?usp=sharing)
+Context: Finalize ISE survey [report](https://docs.google.com/document/d/1PZAB8kCYA_oyHkc6DXPNpCjepzlPOU-UEAqGQCA2DW0/edit?usp=sharing) and [blog](https://docs.google.com/document/d/1-QKKYfEQa5cbVRE0pWC0a67ZapZKHkWUEVzSM_xmbMw/edit?usp=sharing)
 Next Step: Update private wiki
 
 ### 2. IETF 127 Recap (all)
