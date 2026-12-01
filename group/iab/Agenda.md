@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-01T10:12:33.465Z
+date: 2026-12-01T10:33:47.265Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -33,6 +33,7 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 - Prep for Joint IAB+IESG meeting
 - Prep for IGF 2026
 - Proposed RIR Admin Support Group
+- ISOC Board of Trustees Appointment
 
 ## Regrets
 - 
@@ -40,6 +41,7 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 ### Potential Additional Topic for this or future meeting
 - Executive Session: IESG Confirmation
 - Executive Session: Appeals
+- [De-Facto Vs Open Standards](https://docs.google.com/document/d/1tGbZ2LwCwGneB7FwsHBPBdMzaSqwputt_bwBaUB_1r4/edit?usp=sharing)
 - [Topics for future IAB+IESG discussions](https://wiki.ietf.org/group/iab/iab-iesg)
 - IETF-RIR Admin Support Group
 - ISE Survey Feedback
