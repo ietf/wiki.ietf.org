@@ -2,7 +2,7 @@
 title: New Work "Help Desk"
 description: 
 published: true
-date: 2026-11-16T19:46:33.327Z
+date: 2026-12-02T06:53:36.115Z
 tags: 
 editor: markdown
 dateCreated: 2024-06-28T10:06:07.006Z
@@ -29,6 +29,11 @@ Volunteers: Dhruv, ~~Alvaro~~, Warren, ~~Matthew~~
 
 Beverage and Snack Break, **16:00-16:30**
 Volunteers: Dhruv, Warren, Matthew, Suresh
+
+- John Kristoff (Verisign) asked about next steps for Residential Proxy (directed to Jason)
+- Gaurab Raj Upadhaya asked about IAB Outreach at APRICOT
+- Clayton Henry asked guidance on [PQST](https://datatracker.ietf.org/doc/draft-henry-pqst/) (Post-Quantum Secure Transport)
+- Santosh Pallagatti stopped by
 
 # IETF 126 Vienna
 
