@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-02T03:41:29.312Z
+date: 2026-12-02T03:58:37.003Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -53,7 +53,7 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 - Year 2038 (and other years) problems
 - [Architecture Principle Document](https://github.com/mnot/draft-iab-arch-principles)
 - RG Reviews
-- 
+- PQWS Workshop report
 
 
 
