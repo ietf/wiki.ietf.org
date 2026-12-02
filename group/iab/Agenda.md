@@ -2,45 +2,30 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-02T12:23:06.727Z
+date: 2026-12-02T17:20:55.514Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
 ---
 
-# IAB Informal Meeting Agenda: 2026-12-02, 16:00 UTC (1 hour)
+# IAB Informal Meeting Agenda: 2026-12-09, 23:00 UTC (1 hour)
 
 
-## There WILL be a meeting on 2026-12-02
+## There WILL be a meeting on 2026-12-09
 
 > When you add an agenda item, please change the line at the top to indicate that there *is* a meeting scheduled (remove "**NOT**"). Please enter agenda items below.
 {.is-info}
 ## Details
 
-* Webex Link: https://ietf.webex.com/ietf/j.php?MTID=m1853bd6046f7c32b5d609d34df995dd6
+* Webex Link: https://ietf.webex.com/ietf/j.php?MTID=m8ef32e2a781eff7b7fd60c10cc1672ce
 
-### 1. ISE Survey Report (Dhruv)
+### 1. IGF Prep 
 
-Context: Finalize ISE survey [report](https://docs.google.com/document/d/1PZAB8kCYA_oyHkc6DXPNpCjepzlPOU-UEAqGQCA2DW0/edit?usp=sharing) and [blog](https://docs.google.com/document/d/1-QKKYfEQa5cbVRE0pWC0a67ZapZKHkWUEVzSM_xmbMw/edit?usp=sharing)
-Next Step: Finalize [private wiki](https://iab.privatewikis.ietf.org/en/Appointments/ISE_Appointment)
 
-### 2. IETF 127 Recap (all)
-
-Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk, emails, etc. that need IAB-wide discussion
-[GDoc](https://docs.google.com/document/d/1vPLYU-L6CfN96O55tHIac0RRMBkB5zoY9GLYO1emx0g/edit?usp=sharing)
-
-### 3. Housekeeping 
-- E-vote on IAB Statement on Appeal 
-- [Prep for Joint IAB+IESG meeting](https://wiki.ietf.org/group/iesg/InformalAgenda)
-- [Prep for IGF 2026](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
-- ISOC Board of Trustees Appointment
-- Nov Appeal
+### 2. Executive Session: Appeal
 
 ## Regrets
-- Matthew Bocci
-- Dirk Kutscher
-- Jason Livingood
-- Mark Nottingham
+
 
 ### Potential Additional Topic for this or future meeting
 - Executive Session: IESG Confirmation
@@ -64,7 +49,6 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 
 See [2026-2027 Schedule](https://wiki.ietf.org/group/iab/2026_Schedule)
     
-- 2026-12-02 Informal 1600-1700 UTC
 - 2026-12-09 Informal 2300-0000 UTC
 - **2026-12-16 Formal 1400-1600 UTC** (Nomcom IESG Confirmation)
 
