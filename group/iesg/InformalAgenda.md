@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: 2026-11-15T21:55:21.558Z
+date: 2026-12-02T10:45:20.294Z
 tags: iesg
 editor: markdown
 dateCreated: 2022-07-23T19:46:23.149Z
@@ -47,11 +47,19 @@ Note that this page is public.
 ### Management Issues
 
 - Joint discussion with IAB: BOFs and Charter reviews
-    - What is the clear boundary between shepherding a BOF and being seen as a proponent?
-    - Right time for the IAB shepherd to get involved with the BoF prep
-    - How can IAB members best support ADs in BoF process?
-    - Should we have more joint discussions about BoFs and bringing new work?
-    - What does the IESG want from the IAB in BOF reports and charter reviews?
+##### Charter/recharter review - 
+See [Wiki](https://wiki.ietf.org/group/iab/IAB_Review_of_Proposed_WG_Charters)
+- What does the IESG want from the IAB in charter and recharter reviews?
+
+##### BoFs
+- How can IAB members best support ADs in BoF process?
+- Should we have more joint discussions about BoFs and bringing new work?
+
+###### BoF Coverage and Reporting
+- What does the IESG want from the IAB in BOF reports?
+###### BoF Shepherding
+- What is the clear boundary between shepherding a BOF and being seen as a proponent?
+- Right time for the IAB shepherd to get involved with the BoF prep
 
 
 ### WG News 
