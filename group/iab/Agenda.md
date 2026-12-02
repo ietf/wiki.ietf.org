@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-02T06:57:02.443Z
+date: 2026-12-02T11:11:18.080Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -31,8 +31,8 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 
 ### 3. Housekeeping 
 - E-vote on IAB Statement on Appeal 
-- Prep for Joint IAB+IESG meeting
-- Prep for IGF 2026
+- [Prep for Joint IAB+IESG meeting](https://wiki.ietf.org/group/iesg/InformalAgenda)
+- [Prep for IGF 2026](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
 - Proposed RIR Admin Support Group
 - ISOC Board of Trustees Appointment
 - Nov Appeal
