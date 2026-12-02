@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-02T03:58:37.003Z
+date: 2026-12-02T06:57:02.443Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -26,7 +26,8 @@ Next Step: Finalize [private wiki](https://iab.privatewikis.ietf.org/en/Appointm
 
 ### 2. IETF 127 Recap (all)
 
-Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk, mails etc that needs IAB wide discussion
+Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk, emails, etc. that need IAB-wide discussion
+[GDoc](https://docs.google.com/document/d/1vPLYU-L6CfN96O55tHIac0RRMBkB5zoY9GLYO1emx0g/edit?usp=sharing)
 
 ### 3. Housekeeping 
 - E-vote on IAB Statement on Appeal 
