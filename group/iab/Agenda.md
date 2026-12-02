@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-02T11:11:18.080Z
+date: 2026-12-02T12:23:06.727Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -33,7 +33,6 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 - E-vote on IAB Statement on Appeal 
 - [Prep for Joint IAB+IESG meeting](https://wiki.ietf.org/group/iesg/InformalAgenda)
 - [Prep for IGF 2026](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
-- Proposed RIR Admin Support Group
 - ISOC Board of Trustees Appointment
 - Nov Appeal
 
@@ -47,6 +46,7 @@ Context: Bring any topics from BoFs, side meetings, IABOpen, New work help desk,
 - Executive Session: IESG Confirmation
 - Executive Session: Appeals
 - ITU-PP-26 Recap
+- [Proposed RIR Admin Support Group](https://docs.google.com/document/d/1PJyHlPyaX6o6is9mINItR-RjVC3Y3yZnGK7Qw_LyXIY/edit?usp=sharing)
 - [De-Facto Vs Open Standards](https://docs.google.com/document/d/1tGbZ2LwCwGneB7FwsHBPBdMzaSqwputt_bwBaUB_1r4/edit?usp=sharing)
 - [Topics for future IAB+IESG discussions](https://wiki.ietf.org/group/iab/iab-iesg)
 - IETF-RIR Admin Support Group
