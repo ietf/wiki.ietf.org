@@ -2,7 +2,7 @@
 title: Outreach
 description: Various IETF Outreach activities 
 published: true
-date: 2026-11-05T13:23:52.286Z
+date: 2026-12-02T17:38:38.267Z
 tags: 
 editor: markdown
 dateCreated: 2023-02-19T10:40:12.870Z
@@ -61,6 +61,7 @@ This table collects the various IETF outreach activities done by individuals to 
 
 |When|Event|Target Audience|Participation|By|Remarks|
 |---|---|---|---|---|---|
+|Dec 2026|[Infoblox Insights](https://info.infoblox.com/IETF-Standards-Webinar-20261201.html)|Anyone influenced by Internet standards|all levels|Adrian Farrel|Overview of technical Standards Development Organisations (SDOs) and the work they do to support the security of the Internet|
 |Nov 2026|[AfIGF](https://igf.africa/africa-igf-2026/2026-schedule/)|Internet Governance|all levels|Roman|Africa at the Standards Table: Why Participation in the IETF Matters panel (organized by ISOC+IETF); Strengthening Internet Governance for Africa's Digital Future (organized by the AUC); Digital Emblems (DIEM WG) pitch (organized by the ICRC)|
 |Oct 2026|[RIPE93](https://ripe93.ripe.net/)|Operators|Participants |Jen Linkova, Suresh, Yaroslav, Èric V| [IPv6](https://ripe93.ripe.net/programme/meeting-plan/sessions/152/9R9WYW/)<br>[BoF](https://ripe93.ripe.net/programme/meeting-plan/sessions/127/)<br> [LT](https://ripe93.ripe.net/programme/meeting-plan/sessions/167/KREQC9/) |
 |Oct 2026|[SECTOR](https://blackhat.com/sector/)|Mixed|Participants|Paul Wouters|[Slide](https://i.blackhat.com/SecTor-2026/presentations/SecTor2026-IETF-PaulWouters.pdf)|
