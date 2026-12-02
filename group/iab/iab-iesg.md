@@ -2,7 +2,7 @@
 title: Topics for Joint Discussion between IAB and IESG
 description: 
 published: true
-date: 2026-10-22T09:12:08.197Z
+date: 2026-12-02T10:43:54.523Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-11T13:16:11.019Z
@@ -12,12 +12,17 @@ dateCreated: 2026-10-11T13:16:11.019Z
 
 ## BoF & Charters
 
-- What is the clear boundary between shepherding a BOF and being seen as a proponent?  
-	- Right time for the IAB shepherd to get involved with the BoF prep
-- How can IAB members best support ADs in BoF process? 
+### Charter/recharter review - 
+See [Wiki](https://wiki.ietf.org/group/iab/IAB_Review_of_Proposed_WG_Charters)
+- What does the IESG want from the IAB in charter and recharter reviews?
+### BoFs
+- How can IAB members best support ADs in BoF process?
 - Should we have more joint discussions about BoFs and bringing new work?
-- What does the IESG want from the IAB in BOF reports and charter reviews?
-
+#### BoF Coverage and Reporting
+- What does the IESG want from the IAB in BOF reports?
+#### BoF Shepherding
+- What is the clear boundary between shepherding a BOF and being seen as a proponent?
+- Right time for the IAB shepherd to get involved with the BoF prep
 
 ## Liaison 
 - Tools and approval process walk-through
