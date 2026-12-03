@@ -2,7 +2,7 @@
 title: MPLS WG Document Statuses
 description: Shows the queues for document processing
 published: true
-date: 2026-10-20T14:43:53.081Z
+date: 2026-12-03T22:34:22.434Z
 tags: 
 editor: markdown
 dateCreated: 2023-11-20T17:40:21.250Z
@@ -17,6 +17,7 @@ The authors have indicated to the chairs that they consider these documents read
 
 | Date | Draft | Remarks | Shepherd  |
 | --- | --- | --- | --- |
+| 2026-12-03 | draft-halmir-mpls-ecn | | TBD|
 
 ## Queued for WG Adoption Poll
 
