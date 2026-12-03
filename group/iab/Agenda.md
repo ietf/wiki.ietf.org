@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-02T17:20:55.514Z
+date: 2026-12-03T13:56:01.481Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -34,8 +34,7 @@ dateCreated: 2023-12-04T23:35:41.632Z
 - [Proposed RIR Admin Support Group](https://docs.google.com/document/d/1PJyHlPyaX6o6is9mINItR-RjVC3Y3yZnGK7Qw_LyXIY/edit?usp=sharing)
 - [De-Facto Vs Open Standards](https://docs.google.com/document/d/1tGbZ2LwCwGneB7FwsHBPBdMzaSqwputt_bwBaUB_1r4/edit?usp=sharing)
 - [Topics for future IAB+IESG discussions](https://wiki.ietf.org/group/iab/iab-iesg)
-- IETF-RIR Admin Support Group
-- ISE Survey Feedback
+- ISE Survey Report, blog, wiki
 - Year 2038 (and other years) problems
 - [Architecture Principle Document](https://github.com/mnot/draft-iab-arch-principles)
 - RG Reviews
