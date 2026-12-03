@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-12-03T13:56:01.481Z
+date: 2026-12-03T17:03:34.010Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
@@ -20,9 +20,10 @@ dateCreated: 2023-12-04T23:35:41.632Z
 * Webex Link: https://ietf.webex.com/ietf/j.php?MTID=m8ef32e2a781eff7b7fd60c10cc1672ce
 
 ### 1. IGF Prep 
-
+[Gdoc](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
 
 ### 2. Executive Session: Appeal
+[Gdoc](https://docs.google.com/document/d/1gB4NcZltZvTfXxSOLtWYNilRQz5_2T5i3w6rGZXd6aI/edit?usp=sharing)
 
 ## Regrets
 
