@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: 2026-12-02T10:45:20.294Z
+date: 2026-12-03T07:20:34.356Z
 tags: iesg
 editor: markdown
 dateCreated: 2022-07-23T19:46:23.149Z
@@ -54,6 +54,7 @@ See [Wiki](https://wiki.ietf.org/group/iab/IAB_Review_of_Proposed_WG_Charters)
 ##### BoFs
 - How can IAB members best support ADs in BoF process?
 - Should we have more joint discussions about BoFs and bringing new work?
+- How to better prepare for BoFs and new-WG meetings?
 
 ###### BoF Coverage and Reporting
 - What does the IESG want from the IAB in BOF reports?
