@@ -2,13 +2,12 @@
 title: IRTF Wiki
 description: ''
 published: true
-date: '2026-11-24T17:46:57.715Z'
+date: '2026-12-04T03:28:28.627Z'
 tags: []
 editor: markdown
 dateCreated: '2022-12-21T15:42:30.650Z'
 ---
 
-# IRTF Wiki
 You have found the IRTF Wiki. The IRTF home page is [here](http://irtf.org).
  
 The detailed IRTF Research Group guidelines and procedures are described in RFC 2014. In RFC 4440, the Internet Architecture Board (IAB) further details the role of the IRTF.
