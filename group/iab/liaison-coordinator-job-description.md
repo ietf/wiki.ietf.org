@@ -2,7 +2,7 @@
 title: Liaison Coordinator Job Description
 description: ''
 published: true
-date: '2026-03-15T03:45:45.106Z'
+date: '2026-12-04T01:49:35.237Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-05T17:38:05.685Z'
@@ -43,7 +43,7 @@ There is no requirement to have knowledge about each, or even any, of the associ
 
 3. Maintainance and Establishment of Formal Liaison Relationships
   - A new liaison relationship to a other SDO requires approval by the entire IAB. Usually a decision is taken after one or multiple coordination meetings between (parts of) the IAB and representatives of the other SDO. The liaison coordinator will help lead the process and identify/propose a person to serve as the liaison manager (see above).
-  - If required, the liaison coordinators work on any documentation regarding a new liaison relationship (i.e. fill and send froms as e.g. in case of the ISO process (see [ISO liaison relationship](/group/iab/ISO_liaison_relationship)), or work on a common MoU if needed) and maintain existing documentations (see https://www.ietf.org/about/liaisons/)
+  - If required, the liaison coordinators work on any documentation regarding a new liaison relationship (i.e. fill and send froms as e.g. in case of the ISO process (see [ISO liaison relationship](/group/iab/iso-liaison-relationship)), or work on a common MoU if needed) and maintain existing documentations (see https://www.ietf.org/about/liaisons/)
   - Subscribe to the respective coordination mailing lists and particiapte in meetings/calls of the liaison coordination groups (see below).
 
 4. Documentation and Training
@@ -88,19 +88,16 @@ The Liaison Coordinators are recommended to divide responsibility for supporting
 - Liaison FAQs on chairs wiki: https://chairs.ietf.org/liaison-faqs
 - Archive of the liaison coordination mailing list: https://mailarchive.ietf.org/arch/browse/liaison-coordination/
 - Wiki pages about process of selected SDOs
-  - [Broadband Forum (BBF) liaison relationship](/group/iab/BBF_liaison_relationship)
-  - [ISO liaison relationship](/group/iab/ISO_liaison_relationship)
-  - [Relationship with ETSI](/group/iab/Relationship_with_ETSI)
-  - [ITU-T liaison relationship](/group/iab/ITU-T_liaison_relationship)
-  - [3GPP](/group/iab/3gpp_liaison_relationship)
+  - [Broadband Forum (BBF) liaison relationship](/group/iab/bbf-liaison-relationship)
+  - [ISO liaison relationship](/group/iab/iso-liaison-relationship)
+  - [Relationship with ETSI](/group/iab/relationship-with-etsi)
+  - [ITU-T liaison relationship](/group/iab/itu-t-liaison-relationship)
+  - [3GPP](/group/iab/3gpp-liaison-relationship)
 - See also talks in IAB Open from different liaison managers!
 - Personal-related information on IAB private wiki: https://iab.privatewikis.ietf.org/en/Appointments/Candidates_for_Liaison_Managers_and_Appointments
 - Liaison Coordinator issue tracker and meeting agendas/minutes on Github (private repo): https://github.com/intarchboard/liaison-coordination
 - Chairs training slides on submitting and receiving liaison statements:[IETF-123 wg chairs lunch](https://datatracker.ietf.org/meeting/123/materials/slides-123-eodir-sessa-liaison-statements-handling-for-wg-chairs-00) (other sources: [pptx on github](https://github.com/intarchboard/liaison-coordination/blob/main/Liaison%20Statement%20Handling%20Training%20for%20WG%20Chairs.pptx), [google doc in IAB folder](https://docs.google.com/presentation/d/12hzKGtkbi8PKnYjJ5poYcRd6rC2q-OJcxYyEH6GHoR8/edit?usp=share_link))
 - Wiki on Updated Process for Handling Incoming Liaison Statements: https://wiki.ietf.org/group/iab/process_incoming_liaison_statements
-&nbsp;
-&nbsp;
-&nbsp;
 
 ---
 
