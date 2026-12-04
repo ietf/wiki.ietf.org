@@ -2,13 +2,11 @@
 title: IETF Meetings
 description: The home for IETF meeting wikis.
 published: true
-date: '2026-12-04T03:08:09.239Z'
+date: '2026-12-04T03:11:24.158Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:54:36.026Z'
 ---
-
-# IETF Meeting wikis
 
 Wikis are used by participants to share information about and coordinate around IETF meetings. 
 
