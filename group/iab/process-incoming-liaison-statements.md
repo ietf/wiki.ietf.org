@@ -2,7 +2,7 @@
 title: Process for Handling Incoming Liaison Statements
 description: ''
 published: true
-date: '2026-03-20T00:39:42.936Z'
+date: '2026-12-04T01:50:24.201Z'
 tags: []
 editor: markdown
 dateCreated: '2026-03-09T14:49:21.896Z'
@@ -48,4 +48,4 @@ For more detailed instructions, the following mail was sent to the liaison-manag
 >In any case big thanks for your service and we hope this process will make things more clear and transparent for everybody and, on the long term, make your life easier!
 >
 >Qin, Warren, Suresh, Mirja
-~~~
+
