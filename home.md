@@ -2,7 +2,7 @@
 title: Home
 description: ''
 published: true
-date: '2026-12-04T02:03:52.074Z'
+date: '2026-12-04T02:57:06.440Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:49:27.329Z'
@@ -43,8 +43,8 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 - title: IAB
   url: /group/iab
   description: Internet Architecture Board wiki
-  icon: 'mdi:rocket-launch-outline'
-  color: teal
+  icon: mdi:rocket-launch-outline
+  color: emerald
 - title: IESG
   url: /group/iesg
   description: Internet Engineering Steering Group wiki
@@ -60,10 +60,30 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 
 # Meetings
 
-- [Meetings Index *List of all previous, current and upcoming meetings*](/meeting)
-- [IETF 127 Meeting Wiki *San Francisco, USA - November 14-20, 2026*](/meeting/127)
-- [IETF 127 Hackathon Wiki *San Francisco, USA - November 14-20, 2026*](/meeting/127/hackathon)
-{.links-list}
+::block-links-grid
+```yaml
+- title: Meetings Index
+  url: /meeting
+  description: List of all previous, current and upcoming meetings
+  icon: mdi:account-group
+  color: blue
+```
+::
+
+::block-links-grid
+```yaml
+- title: IETF 127 Meeting Wiki
+  url: /meeting/127
+  description: San Francisco, USA - November 14-20, 2026
+  icon: 'mdi:rocket-launch-outline'
+  color: rose
+- title: IETF 127 Hackathon Wiki
+  url: /meeting/127/hackathon
+  description: San Francisco, USA - November 14-20, 2026
+  icon: mdi:ship-wheel
+  color: amber
+```
+::
 
 # Other IETF websites
 
