@@ -2,7 +2,7 @@
 title: Important resources and links for Liaison Coordination
 description: ''
 published: true
-date: '2026-03-17T08:25:47.733Z'
+date: '2026-12-04T01:51:47.641Z'
 tags: []
 editor: markdown
 dateCreated: '2025-09-05T15:46:51.477Z'
@@ -18,7 +18,7 @@ dateCreated: '2025-09-05T15:46:51.477Z'
 ### Liaison statements
 * [RFC4053](https://www.rfc-editor.org/rfc/rfc4053.html) and [draft-iab-rfc4053bis](https://datatracker.ietf.org/doc/draft-iab-rfc4053bis/)
 * IETF datatracker liaison management tool: https://datatracker.ietf.org/liaison/
-* [Wiki on Updated Process for Handling Incoming Liaison Statements](https://wiki.ietf.org/group/iab/process_incoming_liaison_statements)
+* [Wiki on Updated Process for Handling Incoming Liaison Statements](/group/iab/process-incoming-liaison-statements)
 * TBD: example replies
 
 ### Liaison manager management
