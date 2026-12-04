@@ -2,7 +2,7 @@
 title: IAB - Internet Architecture Board Wiki
 description: ''
 published: true
-date: '2026-10-27T18:12:05.871Z'
+date: '2026-12-04T01:39:29.357Z'
 tags: []
 editor: markdown
 dateCreated: '2023-01-26T03:27:32.408Z'
@@ -11,7 +11,7 @@ dateCreated: '2023-01-26T03:27:32.408Z'
 # Welcome to the IAB public wiki
 
 ## Events and Scheduling 
-* [IAB 2026-2027 Schedule](/group/iab/2026_Schedule)
+* [IAB 2026-2027 Schedule](/group/iab/2026-schedule)
 * [IAB Meeting Agenda](/group/iab/Agenda)
 * [IAB Strategy Meeting](/group/iab/IAB_Retreats)
 * [IAB IETF 127 Agenda](/group/iab/Agenda127)
