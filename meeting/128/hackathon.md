@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-04T03:11:56.353Z'
+date: '2026-12-04T19:53:54.723Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
@@ -16,14 +16,28 @@ The Internet Engineering Task Force (IETF) is holding a hackathon to encourage d
 {.grid-list}
 
 **Sign up for the Hackathon**
-* [Onsite registration](https://registration.ietf.org/128/new/hackathon_onsite/)
-* [Remote registration](https://registration.ietf.org/128/new/hackathon_remote/)
-{.links-list}
+::block-links-grid
+```yaml
+- title: Onsite registration
+  url: https://registration.ietf.org/128/new/hackathon_onsite/
+  icon: mdi:room
+- title: Remote registration
+  url: https://registration.ietf.org/128/new/hackathon_remote/
+  icon: mdi:satellite-uplink
+```
+::
 
 **View the list of registered**:
-* [Onsite Hackathon participants](https://registration.ietf.org/128/participants/hackathon_onsite/)
-* [Remote Hackathon participants](https://registration.ietf.org/128/participants/hackathon_remote/)
-{.links-list}
+::block-links-grid
+```yaml
+- title: Onsite Hackathon participants
+  url: https://registration.ietf.org/128/participants/hackathon_onsite/
+  icon: mdi:format-list-bulleted-triangle
+- title: Remote Hackathon participants
+  url: https://registration.ietf.org/128/participants/hackathon_remote/
+  icon: mdi:format-list-bulleted-square
+```
+::
 
 Keep up to date by subscribing to the [IETF Hackathon email list](https://www.ietf.org/mailman/listinfo/hackathon).
 
