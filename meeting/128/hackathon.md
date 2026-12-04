@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-01T11:29:12.715Z'
+date: '2026-12-04T03:11:56.353Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
