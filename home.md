@@ -2,7 +2,7 @@
 title: Home
 description: Welcome to the IETF Community Wiki
 published: true
-date: '2026-12-04T03:02:05.585Z'
+date: '2026-12-04T03:24:04.610Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:49:27.329Z'
@@ -72,13 +72,13 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 
 ::block-links-grid
 ```yaml
-- title: IETF 127 Meeting Wiki
-  url: /meeting/127
+- title: IETF 128 Meeting Wiki
+  url: /meeting/128
   description: San Francisco, USA - November 14-20, 2026
   icon: mdi:building
   color: rose
-- title: IETF 127 Hackathon Wiki
-  url: /meeting/127/hackathon
+- title: IETF 128 Hackathon Wiki
+  url: /meeting/128/hackathon
   description: San Francisco, USA - November 14-20, 2026
   icon: mdi:tools
   color: amber
