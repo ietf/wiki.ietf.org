@@ -2,7 +2,7 @@
 title: Home
 description: ''
 published: true
-date: '2026-12-04T02:57:06.440Z'
+date: '2026-12-04T03:00:33.003Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:49:27.329Z'
@@ -65,7 +65,7 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 - title: Meetings Index
   url: /meeting
   description: List of all previous, current and upcoming meetings
-  icon: mdi:account-group
+  icon: la:calendar-day
   color: blue
 ```
 ::
@@ -75,12 +75,12 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 - title: IETF 127 Meeting Wiki
   url: /meeting/127
   description: San Francisco, USA - November 14-20, 2026
-  icon: 'mdi:rocket-launch-outline'
+  icon: mdi:building
   color: rose
 - title: IETF 127 Hackathon Wiki
   url: /meeting/127/hackathon
   description: San Francisco, USA - November 14-20, 2026
-  icon: mdi:ship-wheel
+  icon: mdi:tools
   color: amber
 ```
 ::
