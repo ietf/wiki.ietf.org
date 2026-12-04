@@ -2,7 +2,7 @@
 title: IAB Review of Proposed WG Charters
 description: ''
 published: true
-date: '2026-11-16T18:45:40.355Z'
+date: '2026-12-04T18:58:11.451Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-05T21:01:18.463Z'
@@ -103,6 +103,7 @@ Charter review is one of the main points at which the IAB can:
 
 ### 2026-2027 Assignments
 
+- NMOP: Warren Kumari (2026-12)
 - PTTH: Jana Iyengar (2026-10)
 - BPM: Matthew Bocci (2026-09)
 - AGENTPROTO: Yingzhen Qu (2026-09)
