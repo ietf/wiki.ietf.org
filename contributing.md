@@ -4,7 +4,7 @@ description: >-
   This page provides details and guides about how to contribute to this wiki, or
   how to transition content from other wikis.
 published: true
-date: '2026-12-04T01:21:25.395Z'
+date: '2026-12-04T20:43:32.517Z'
 tags: []
 editor: markdown
 dateCreated: '2022-09-21T01:06:42.448Z'
@@ -20,7 +20,7 @@ To contribute to this wiki you must first log in (icon in the upper right corner
 
 # Basics
 ## Editing language
-All pages are written in the WikiJS [flavour](https://docs.requarks.io/en/editors/markdown) of **Markdown**.
+All pages are written in the WikiJS [flavour](https://docs.js.wiki/guide/markdown) of **Markdown**.
 
 Please aim for a consistent style as follows:
 1. Start your headings at level 1 (single #).
