@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-04T20:28:55.535Z'
+date: '2026-12-04T22:23:07.737Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
@@ -128,7 +128,7 @@ If you received the email but the link to create an account has expired, please 
    * It is perfectly fine, even encouraged, to work on multiple projects 
    
 ### Lost & Found
-   *  Participants looking for a team and champions wanting help on their projects are encouraged to visit the [Lost & Found](lost&found).
+   *  Participants looking for a team and champions wanting help on their projects are encouraged to visit the [Lost & Found](lost-found).
    
 ### Development Environment
    * Bring a laptop on which you are comfortable developing software
