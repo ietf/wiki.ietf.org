@@ -2,7 +2,7 @@
 title: IAB Appointments
 description: ''
 published: true
-date: '2026-04-29T13:19:05.080Z'
+date: '2026-12-04T01:52:39.700Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-05T20:10:17.002Z'
@@ -10,7 +10,7 @@ dateCreated: '2023-12-05T20:10:17.002Z'
 
 
 
-[IAB Appointments Calendar](/group/iab/IAB_Appointments_Calendar)
+[IAB Appointments Calendar](/group/iab/iab-appointments-calendar)
 
 The IAB policy for calling for nominations for each of the appointments is listed on the [IAB website](https://www.iab.org/role/appointments/)
 
