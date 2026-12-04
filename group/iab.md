@@ -2,7 +2,7 @@
 title: IAB - Internet Architecture Board Wiki
 description: ''
 published: true
-date: '2026-12-04T01:39:29.357Z'
+date: '2026-12-04T01:42:25.704Z'
 tags: []
 editor: markdown
 dateCreated: '2023-01-26T03:27:32.408Z'
@@ -13,47 +13,47 @@ dateCreated: '2023-01-26T03:27:32.408Z'
 ## Events and Scheduling 
 * [IAB 2026-2027 Schedule](/group/iab/2026-schedule)
 * [IAB Meeting Agenda](/group/iab/Agenda)
-* [IAB Strategy Meeting](/group/iab/IAB_Retreats)
+* [IAB Strategy Meeting](/group/iab/iab-retreats)
 * [IAB IETF 127 Agenda](/group/iab/Agenda127)
-* [IAB Breakout Room Reservations](/group/iab/Breakout127)
+* [IAB Breakout Room Reservations](/group/iab/breakout127)
 * [IETF 127 BoF Coverage](/group/iab/Bof127)
 * [New Work "Help Desk"](/group/iab/newwork-schedule)
 * [Topics for Discussion with IESG](/group/iab/iab-iesg)
 * [Archive of past Bof Coverage](/group/iab/Bof_Coverage)
 
 ## IAB Roles
-* [IESG Liaison](/group/iab/IESG_Liaison)
-* [NomCom Liaison](/group/iab/NomCom_Liaison)
-  * See also [IAB_Nomcom](/group/iab/IAB_Nomcom)
-* [ARPA DNS Zone](/group/iab/ARPA_DNS_Zone) - Guidance for the ARPA Change Control Approver
-* [Liaison Coordinator Job Description](/group/iab/Liaison_Coordinator_Job_Description)
-* [IAB Outreach Coordinator](/group/iab/IAB_Outreach_Coordinator)
-* [RSAB Stream Representative](/group/iab/RSAB_stream_representative)
-* [EODIR liaison](/group/iab/EODIR_Liaison)
+* [IESG Liaison](/group/iab/iesg-liaison)
+* [NomCom Liaison](/group/iab/nomcom-liaison)
+  * See also [IAB_Nomcom](/group/iab/iab-nomcom)
+* [ARPA DNS Zone](/group/iab/arpa-dns-zone) - Guidance for the ARPA Change Control Approver
+* [Liaison Coordinator Job Description](/group/iab/liaison-coordinator-job-description)
+* [IAB Outreach Coordinator](/group/iab/iab-outreach-coordinator)
+* [RSAB Stream Representative](/group/iab/rsab-stream-representative)
+* [EODIR liaison](/group/iab/eodir-liaison)
 * [IAB Liaison to the Technical Deep Dive (TDD)](https://github.com/IETF-TDD/Logistics/blob/main/IAB-Liaison.md)
 
 ## Liaison Coordination
-* See also [Liaison Coordinator Job Description](/group/iab/Liaison_Coordinator_Job_Description)
-* [Updated Process for Handling Incoming Liaison Statements](/group/iab/process_incoming_liaison_statements)
+* See also [Liaison Coordinator Job Description](/group/iab/liaison-coordinator-job-description)
+* [Updated Process for Handling Incoming Liaison Statements](/group/iab/process_incoming_liaison-statements)
 * [Updated Guidance for Handling Attachments for Incoming Liaison Statements](/group/iab/process_attachments_incoming_statements)
-* [Important resources and links](/group/iab/liaison_resources)
+* [Important resources and links](/group/iab/liaison-resources)
 
 #### Additional Infos on Processes of (some) other SDOs
-* [Broadband Forum (BBF) liaison relationship](/group/iab/BBF_liaison_relationship)
-* [ISO liaison relationship](/group/iab/ISO_liaison_relationship)
-* [Relationship with ETSI](/group/iab/Relationship_with_ETSI)
-* [ITU-T liaison relationship](/group/iab/ITU-T_liaison_relationship)
-* [3GPP](/group/iab/3gpp_liaison_relationship)
-* [W3C](/group/iab/w3c_liaison_relationship)
-* [M3AAWG](/group/iab/m3aawg_liaison_relationship)
-* [IEEE](/group/iab/ieee_liaison_relationship)
-* [CableLabs](/group/iab/cablelabs_liaison_relationship)
-* [Unicode](/group/iab/unicode_liaison_relationship)
-* [ECMA](/group/iab/ecma_liaison_relationship)
+* [Broadband Forum (BBF) liaison relationship](/group/iab/bbf-liaison-relationship)
+* [ISO liaison relationship](/group/iab/iso-liaison-relationship)
+* [Relationship with ETSI](/group/iab/relationship-with-etsi)
+* [ITU-T liaison relationship](/group/iab/itu-t-liaison-relationship)
+* [3GPP](/group/iab/3gpp-liaison-relationship)
+* [W3C](/group/iab/w3c-liaison-relationship)
+* [M3AAWG](/group/iab/m3aawg-liaison-relationship)
+* [IEEE](/group/iab/ieee-liaison-relationship)
+* [CableLabs](/group/iab/cablelabs-liaison-relationship)
+* [Unicode](/group/iab/unicode-liaison-relationship)
+* [ECMA](/group/iab/ecma-liaison-relationship)
 
 ## Processes and Guidance 
 * [IAB Onboarding and Review](https://docs.google.com/presentation/d/1CpjUKvENgo37gjDHAO4VlPCLzKgSC5yChKJYdc8LGp4/edit?usp=sharing)  (Google Slides)
-* [First Meeting](/group/iab/First_Meeting) - Administrivia to be handled at the first meeting of an IAB term
+* [First Meeting](/group/iab/first-meeting) - Administrivia to be handled at the first meeting of an IAB term
 * [Sending Announcements](/group/iab/Sending_Announcements) - Where to send which kind of announcement 
 * [IAB Chair Selection Process Guidelines](/group/iab/IAB_Chair_Selection_Process_Guidelines)
 * [IAB Decisions](/group/iab/IAB_Decisions)
