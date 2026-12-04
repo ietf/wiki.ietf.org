@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: '2026-12-04T07:16:57.350Z'
+date: '2026-12-04T20:01:42.986Z'
 tags:
   - iesg
 editor: markdown
@@ -33,6 +33,9 @@ Meeting password: 12345
 
 ## Regrets
 
+## Special IESG-IAB Agenda
+
+Joint discussion with IAB: [BOFs and Charter reviews](https://docs.google.com/presentation/d/10YfhqjlUuRNqRjcEAcq9DOEHA4yg9qhg/edit?usp=sharing&ouid=106264033400188371525&rtpof=true&sd=true)
 
 ## Agenda
 
@@ -44,13 +47,11 @@ Note that this page is public.
 
 ### Document Discussions
 
-
 ### Management Issues
-
-1. Joint discussion with IAB: [BOFs and Charter reviews](https://docs.google.com/presentation/d/10YfhqjlUuRNqRjcEAcq9DOEHA4yg9qhg/edit?usp=sharing&ouid=106264033400188371525&rtpof=true&sd=true)
-
+1. [IESG Inquiry #1](https://docs.google.com/presentation/d/1SLZ2zQE4T8sL9_iD72tuHVc3xf5q3S1hbLEZbrMBD-k/edit?slide=id.h5fada33f2653caa5_0_18#slide=id.h5fada33f2653caa5_0_18) (Roman)
 
 2. 
+
 ### WG News 
 
 ### Documents to Swap 
