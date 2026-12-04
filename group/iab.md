@@ -2,7 +2,7 @@
 title: IAB - Internet Architecture Board Wiki
 description: ''
 published: true
-date: '2026-12-04T01:42:25.704Z'
+date: '2026-12-04T01:46:16.181Z'
 tags: []
 editor: markdown
 dateCreated: '2023-01-26T03:27:32.408Z'
@@ -19,7 +19,7 @@ dateCreated: '2023-01-26T03:27:32.408Z'
 * [IETF 127 BoF Coverage](/group/iab/Bof127)
 * [New Work "Help Desk"](/group/iab/newwork-schedule)
 * [Topics for Discussion with IESG](/group/iab/iab-iesg)
-* [Archive of past Bof Coverage](/group/iab/Bof_Coverage)
+* [Archive of past Bof Coverage](/group/iab/bof-coverage)
 
 ## IAB Roles
 * [IESG Liaison](/group/iab/iesg-liaison)
@@ -34,8 +34,8 @@ dateCreated: '2023-01-26T03:27:32.408Z'
 
 ## Liaison Coordination
 * See also [Liaison Coordinator Job Description](/group/iab/liaison-coordinator-job-description)
-* [Updated Process for Handling Incoming Liaison Statements](/group/iab/process_incoming_liaison-statements)
-* [Updated Guidance for Handling Attachments for Incoming Liaison Statements](/group/iab/process_attachments_incoming_statements)
+* [Updated Process for Handling Incoming Liaison Statements](/group/iab/process-incoming-liaison-statements)
+* [Updated Guidance for Handling Attachments for Incoming Liaison Statements](/group/iab/process-attachments-incoming-statements)
 * [Important resources and links](/group/iab/liaison-resources)
 
 #### Additional Infos on Processes of (some) other SDOs
@@ -54,38 +54,38 @@ dateCreated: '2023-01-26T03:27:32.408Z'
 ## Processes and Guidance 
 * [IAB Onboarding and Review](https://docs.google.com/presentation/d/1CpjUKvENgo37gjDHAO4VlPCLzKgSC5yChKJYdc8LGp4/edit?usp=sharing)  (Google Slides)
 * [First Meeting](/group/iab/first-meeting) - Administrivia to be handled at the first meeting of an IAB term
-* [Sending Announcements](/group/iab/Sending_Announcements) - Where to send which kind of announcement 
-* [IAB Chair Selection Process Guidelines](/group/iab/IAB_Chair_Selection_Process_Guidelines)
-* [IAB Decisions](/group/iab/IAB_Decisions)
+* [Sending Announcements](/group/iab/sending-announcements) - Where to send which kind of announcement 
+* [IAB Chair Selection Process Guidelines](/group/iab/iab-Chair-Selection-Process-Guidelines)
+* [IAB Decisions](/group/iab/iab-decisions)
 * [IAB Appeal Handling](https://datatracker.ietf.org/doc/statement-iab-statement-on-submitting-appeals-to-the-iab/) (statement)
-* [IAB Appointments](/group/iab/IAB_Appointments) | [2025 Appointments Timing](/group/iab/2025_Appointments)
+* [IAB Appointments](/group/iab/iab-appointments) | [2025 Appointments Timing](/group/iab/2025-appointments)
 * [IAB Committee Model of Meetings](/group/iab/committee-model)
 * [IAB Stream RFC Format](/group/iab/iab-stream-rfc-format)
-* [IAB Document Process](/group/iab/IAB_Document_Process)
-* [IAB Workshop Guidelines](/group/iab/IAB_Workshop_Guidelines)
-* [IAB Technical Programs and Administrative Support Groups](/group/iab/IAB_Programs)
-* [IAB's Role in BoFs](/group/iab/IAB's_Role_in_BoFs)
-* [IAB Review of Proposed WG Charters](/group/iab/IAB_Review_of_Proposed_WG_Charters)
-* [IAB Minutes Process](/group/iab/IAB_Minutes_Process)
-* [IAB Errata Process](/group/iab/IAB_Errata_Process)
-* [IAB Web Site Management](/group/iab/IAB_Web_Site_Management)
-* [IAB GitHub](/group/iab/IAB_Github)
+* [IAB Document Process](/group/iab/iab-document-process)
+* [IAB Workshop Guidelines](/group/iab/iab-workshop-guidelines)
+* [IAB Technical Programs and Administrative Support Groups](/group/iab/iab-programs)
+* [IAB's Role in BoFs](/group/iab/iabs-role-in-bofs)
+* [IAB Review of Proposed WG Charters](/group/iab/iab-review-of-proposed-wg-charters)
+* [IAB Minutes Process](/group/iab/iab-minutes-process)
+* [IAB Errata Process](/group/iab/iab-errata-process)
+* [IAB Web Site Management](/group/iab/iab-web-site-management)
+* [IAB GitHub](/group/iab/iab-github)
 * [IAB Job Description for NomCom](https://github.com/intarchboard/nomcom-description/blob/main/iab-nomcom-description.md) (on Github)
-* [Requesting Sessions at IETF Meetings](/group/iab/Sessions_At_IETF_Meetings)
-* [RG Reviews](/group/iab/RG_Reviews)
-* [Social Media Guidelines](/group/iab/Social_Media_Guidelines)
+* [Requesting Sessions at IETF Meetings](/group/iab/sessions-at-ietf-meetings)
+* [RG Reviews](/group/iab/rg-reviews)
+* [Social Media Guidelines](/group/iab/social-media-guidelines)
 * [Guidance for External Events](/group/iab/external)
 
 ## Technical Plenary
-* [Planning a Plenary](/group/iab/Planning_a_Plenary)
-* [Plenary Queue](/group/iab/Plenary_Queue)
-* [Past Plenaries](/group/iab/Past_Plenaries)
+* [Planning a Plenary](/group/iab/planning-a-plenary)
+* [Plenary Queue](/group/iab/plenary-queue)
+* [Past Plenaries](/group/iab/past-plenaries)
 
 ## IAB Open Meeting 
-* [IAB Open Chair History](/group/iab/IAB_Open_Chair_History)
-* [Sample IAB Open Agenda](/group/iab/Sample_IAB_Open_Agenda)
+* [IAB Open Chair History](/group/iab/iab-open-chair-history)
+* [Sample IAB Open Agenda](/group/iab/sample-iab-open-agenda)
 * [GitHub repo with IAB Open agendas](https://github.com/intarchboard/iabopen)
 
 ## Current Topics of Interest
-- [European Multi Stakeholder Platform on ICT Standardisation](/group/iab/Multi-Stake-Holder-Platform)
+- [European Multi Stakeholder Platform on ICT Standardisation](/group/iab/multi-stake-holder-platform)
 - [ANSI TCC](/group/iab/ansi-tcc)
