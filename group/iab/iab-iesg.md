@@ -2,7 +2,7 @@
 title: Topics for Joint Discussion between IAB and IESG
 description: ''
 published: true
-date: '2026-12-02T10:43:55.897Z'
+date: '2026-12-04T01:47:44.463Z'
 tags: []
 editor: markdown
 dateCreated: '2026-10-11T13:16:11.019Z'
@@ -13,7 +13,7 @@ dateCreated: '2026-10-11T13:16:11.019Z'
 ## BoF & Charters
 
 ### Charter/recharter review - 
-See [Wiki](https://wiki.ietf.org/group/iab/IAB_Review_of_Proposed_WG_Charters)
+See [Wiki](/group/iab/iab-review-of-proposed-wg-charters)
 - What does the IESG want from the IAB in charter and recharter reviews?
 ### BoFs
 - How can IAB members best support ADs in BoF process?
