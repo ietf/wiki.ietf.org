@@ -2,7 +2,7 @@
 title: IETF Meetings
 description: The home for IETF meeting wikis.
 published: true
-date: '2026-12-04T01:21:49.406Z'
+date: '2026-12-04T03:08:09.239Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:54:36.026Z'
@@ -15,20 +15,50 @@ Wikis are used by participants to share information about and coordinate around 
 ## Upcoming meetings 
 
 :::block-tabs
-::block-tab{label="IETF 128 Kuala Lumpur"}
+::block-tab{label="IETF 128 Kuala Lumpur" icon="flag:my-4x3"}
 **March 6-12, 2027** - :malaysia: Kuala Lumpur, Malaysia
-- [IETF 128 Meeting Wiki *Venue info, hotels, transportation, points of interest, tips and more.*](/meeting/128)
-- [IETF 128 Side Meetings *Public side meetings held during the IETF meeting that are not part of the official agenda.*](https://sidemeetings.ietf.org/128)
-- [IETF 128 Hackathon *A collaborative event for discussing and developing practical implementations of IETF standards.*](/meeting/128/hackathon)
-{.links-list}
+::block-links-grid
+```yaml
+- title: IETF 128 Meeting Wiki
+  url: /meeting/128
+  description: Everything you need on your first day.
+  icon: mdi:building
+  color: blue
+- title: IETF 128 Side Meetings
+  url: https://sidemeetings.ietf.org/128
+  description: Public side meetings held during the IETF meeting that are not part of the official agenda.
+  icon: mdi:virtual-meeting
+  color: emerald
+- title: IETF 128 Hackathon
+  url: /meeting/128/hackathon
+  description: A collaborative event for discussing and developing practical implementations of IETF standards.
+  icon: mdi:tools
+  color: amber
+```
+::
 ::
 
-::block-tab{label="IETF 129 Berlin"}
+::block-tab{label="IETF 129 Berlin" icon="flag:de-4x3"}
 **July 17-23, 2027** - :de: Berlin, Germany
-- [IETF 129 Meeting Wiki *Venue info, hotels, transportation, points of interest, tips and more.*](/meeting/129)
-- [IETF 129 Side Meetings *Public side meetings held during the IETF meeting that are not part of the official agenda.*](https://sidemeetings.ietf.org/129)
-- [IETF 129 Hackathon *A collaborative event for discussing and developing practical implementations of IETF standards.*](/meeting/129/hackathon)
-{.links-list}
+::block-links-grid
+```yaml
+- title: IETF 129 Meeting Wiki
+  url: /meeting/129
+  description: Everything you need on your first day.
+  icon: mdi:building
+  color: blue
+- title: IETF 129 Side Meetings
+  url: https://sidemeetings.ietf.org/129
+  description: Public side meetings held during the IETF meeting that are not part of the official agenda.
+  icon: mdi:virtual-meeting
+  color: emerald
+- title: IETF 129 Hackathon
+  url: /meeting/129/hackathon
+  description: A collaborative event for discussing and developing practical implementations of IETF standards.
+  icon: mdi:tools
+  color: amber
+```
+::
 ::
 :::
 
