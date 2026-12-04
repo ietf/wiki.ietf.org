@@ -2,7 +2,7 @@
 title: DMARC WG - Domain-based Message Authentication, Reporting & Conformance
 description: ''
 published: true
-date: '2026-12-04T01:21:27.759Z'
+date: '2026-12-04T20:37:14.580Z'
 tags:
   - wg
 editor: markdown
@@ -10,7 +10,7 @@ dateCreated: '2022-07-23T21:35:44.456Z'
 ---
 
 > [!TIP]
-> This page is related to an active IETF Working Group.
+> This page is related to a concluded IETF Working Group.
 # Welcome to the DMARC Working Group
 
 The DMARC WG is [chartered](https://datatracker.ietf.org/wg/dmarc/charter/) to address issues with DMARC interoperability around indirect email flows, to review and improve the base DMARC specification, and to develop a DMARC Usage Guide.
