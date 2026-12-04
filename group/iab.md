@@ -2,7 +2,7 @@
 title: IAB - Internet Architecture Board Wiki
 description: ''
 published: true
-date: '2026-12-04T01:46:16.181Z'
+date: '2026-12-04T01:50:58.487Z'
 tags: []
 editor: markdown
 dateCreated: '2023-01-26T03:27:32.408Z'
@@ -64,7 +64,7 @@ dateCreated: '2023-01-26T03:27:32.408Z'
 * [IAB Document Process](/group/iab/iab-document-process)
 * [IAB Workshop Guidelines](/group/iab/iab-workshop-guidelines)
 * [IAB Technical Programs and Administrative Support Groups](/group/iab/iab-programs)
-* [IAB's Role in BoFs](/group/iab/iabs-role-in-bofs)
+* [IAB's Role in BoFs](/group/iab/iab-s-role-in-bofs)
 * [IAB Review of Proposed WG Charters](/group/iab/iab-review-of-proposed-wg-charters)
 * [IAB Minutes Process](/group/iab/iab-minutes-process)
 * [IAB Errata Process](/group/iab/iab-errata-process)
