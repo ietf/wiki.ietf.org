@@ -2,7 +2,7 @@
 title: Home
 description: ''
 published: true
-date: '2026-12-04T01:38:43.321Z'
+date: '2026-12-04T02:03:52.074Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:49:27.329Z'
@@ -28,11 +28,35 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 
 # Groups
 
-- [Group Index *List of all groups and their respective wikis*](/group)
-- [IAB *Internet Architecture Board wiki*](/group/iab)
-- [IESG *Internet Engineering Steering Group wiki*](/group/iesg)
-- [IRTF *Internet Research Task Force wiki*](/group/irtf)
-{.links-list}
+::block-links-grid
+```yaml
+- title: Group Index
+  url: /group
+  description: List of all groups and their respective wikis
+  icon: mdi:account-group
+  color: blue
+```
+::
+
+::block-links-grid
+```yaml
+- title: IAB
+  url: /group/iab
+  description: Internet Architecture Board wiki
+  icon: 'mdi:rocket-launch-outline'
+  color: teal
+- title: IESG
+  url: /group/iesg
+  description: Internet Engineering Steering Group wiki
+  icon: mdi:ship-wheel
+  color: violet
+- title: IRTF
+  url: /group/irtf
+  description: Internet Research Task Force wiki
+  icon: mdi:flask-outline
+  color: orange
+```
+::
 
 # Meetings
 
