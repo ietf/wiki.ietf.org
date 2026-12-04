@@ -2,7 +2,7 @@
 title: IAB Nomcom
 description: ''
 published: true
-date: '2026-02-03T17:49:30.602Z'
+date: '2026-12-04T01:48:16.107Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-05T20:20:04.160Z'
@@ -29,7 +29,7 @@ and Recall Committees". Within this process, the IAB has several roles:
   the candidates selected for their respective open positions to the NomCom 
   Chair. This is provided in the form of the [IAB Job Description](https://github.com/intarchboard/nomcom-description/tree/main).
 
-See the [NomCom Liaison](https://wiki.ietf.org/group/iab/NomCom_Liaison) description for more details.
+See the [NomCom Liaison](https://wiki.ietf.org/group/iab/nomcom-liaison) description for more details.
 
 ## IAB Confirmation of Nominated IESG Candidates
 
@@ -45,7 +45,7 @@ IESG positions:
 
 - There shall be a positive vote for confirmation. The confirmation is 
   considered an IAB decision and follows the process documented in 
-  [IAB_Decisions](IAB_Decisions.md). If that process does not lead to a positive vote, 
+  [IAB_Decisions](iab-decisions.md). If that process does not lead to a positive vote, 
   the candidate can be rejected.
 
 - The confirmation of the entire slate can be brought to an IAB vote as a   
