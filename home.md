@@ -1,8 +1,8 @@
 ---
 title: Home
-description: ''
+description: Welcome to the IETF Community Wiki
 published: true
-date: '2026-12-04T03:00:33.003Z'
+date: '2026-12-04T03:02:05.585Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:49:27.329Z'
