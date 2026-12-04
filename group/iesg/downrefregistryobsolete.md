@@ -1,11 +1,12 @@
 ---
 title: Former Downref Registry
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:39:30.480Z
-tags: iesg
+date: '2022-11-29T19:39:30.480Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-21T15:48:10.596Z
+dateCreated: '2022-09-21T15:48:10.596Z'
 ---
 
 # DOWNREF Registry 
@@ -125,3 +126,4 @@ The waiver is not automatic, remember, it's meant to be a judgement call.  RFC 3
 >    document (and version) are being referenced and **when the AD believes
 >    that the document's use is an accepted part of the community's
 >    understanding of the relevant technical area**.
+

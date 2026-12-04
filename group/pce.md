@@ -2,14 +2,15 @@
 title: PCE WG - Path Computation Element
 description: Welcome to the PCE WG Wiki
 published: true
-date: 2026-11-12T12:12:29.291Z
-tags: wg
+date: '2026-12-04T01:21:44.308Z'
+tags:
+  - wg
 editor: markdown
-dateCreated: 2022-07-23T18:39:51.941Z
+dateCreated: '2022-07-23T18:39:51.941Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the PCE WG Wiki
 
 This Wiki contains additional information for the IETF [PCE](https://datatracker.ietf.org/wg/pce/about/) working group. Refer [datatracker](https://datatracker.ietf.org/wg/pce/documents/) for the latest state of any draft. 

@@ -1,11 +1,14 @@
 ---
-title: Cognitive Reconciliation for YANG and TMF: a Demonstrator
-description: Public, reproducible demonstrator for draft-janz-onsen-cognitive-reconciliation: agent-to-agent reconciliation of the L3SM-to-TMF and L3SM-to-L3NM problems, run on your own model API licence.
+title: 'Cognitive Reconciliation for YANG and TMF: a Demonstrator'
+description: >-
+  Public, reproducible demonstrator for
+  draft-janz-onsen-cognitive-reconciliation: agent-to-agent reconciliation of
+  the L3SM-to-TMF and L3SM-to-L3NM problems, run on your own model API licence.
 published: true
-date: 2026-11-19T16:31:45.815Z
-tags: onsen, yang, tmf, l3sm, l3nm, reconciliation, demonstrator, internet-draft
+date: '2026-11-19T16:31:47.199Z'
+tags: []
 editor: markdown
-dateCreated: 2026-11-18T02:49:19.065Z
+dateCreated: '2026-11-18T02:49:19.065Z'
 ---
 
 A public demonstrator accompanying the Internet-Draft **draft-janz-onsen-cognitive-reconciliation** (Janz, Peters). It applies the agent-to-agent reconciliation methodology of **draft-janz-nmrg-adhoc-semantic-reconciliation** to two of the ONSEN working group's problem areas, and lets anyone reproduce the results reported in the draft with their own model API licence.

@@ -1,11 +1,11 @@
 ---
 title: Section 6.5 BGP operational data items
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:46:22.937Z
-tags: 
+date: '2023-03-13T07:46:22.937Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:46:18.366Z
+dateCreated: '2023-03-13T07:46:18.366Z'
 ---
 
 # Section 6.5 BGP operational data items

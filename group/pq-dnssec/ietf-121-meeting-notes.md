@@ -1,11 +1,11 @@
 ---
 title: IETF 121 pq-dnssec side meeting notes
-description: 
+description: ''
 published: true
-date: 2024-11-07T17:48:47.614Z
-tags: 
+date: '2024-11-07T17:48:50.360Z'
+tags: []
 editor: markdown
-dateCreated: 2024-11-07T15:06:08.203Z
+dateCreated: '2024-11-07T15:06:08.203Z'
 ---
 
 # pq-dnssec research side meeting at IETF 121 minutes
@@ -211,4 +211,5 @@ point in the table.
 
 Andy Fregly: Where we want to be a year from now, a listing of
 applicable research done to date. What's the gap in research?
+
 

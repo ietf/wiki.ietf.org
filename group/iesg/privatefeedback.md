@@ -1,11 +1,12 @@
 ---
 title: Dealing with Private Feedback
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:38:31.675Z
-tags: iesg
+date: '2022-11-29T19:38:31.675Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-14T14:42:08.406Z
+dateCreated: '2022-09-14T14:42:08.406Z'
 ---
 
 # Dealing with Private Feedback in the IETF Process

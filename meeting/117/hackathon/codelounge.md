@@ -1,11 +1,12 @@
 ---
 title: IETF 117 Code Lounge
-description: 
+description: ''
 published: true
-date: 2023-07-17T22:34:24.207Z
-tags: hackathon
+date: '2023-07-17T22:34:24.207Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2023-04-18T14:29:00.868Z
+dateCreated: '2023-04-18T14:29:00.868Z'
 ---
 
 # Code Lounge
@@ -26,3 +27,4 @@ Please sign up for a time slot below by entering your working group or Hackathon
 | 16:00 |  **Lounge Closed** |   L4S/AccECN   |  L4S/AccECN    |  L4S/AccECN    | **Lounge Closed** |                         
 | 18:00 |  **Lounge Closed** |   L4S/AccECN   |  L4S/AccECN    | L4S/AccECN     | **Lounge Closed** |  
 | 20:00 |  **Lounge Closed** |   L4S/AccECN   |   L4S/AccECN   | L4S/AccECN    | **Lounge Closed** |
+

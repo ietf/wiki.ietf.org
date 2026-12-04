@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Protocols/APIs for conveying Appraisal Policies
-description: 
+description: ''
 published: true
-date: 2024-11-18T19:59:49.822Z
-tags: 
+date: '2024-11-18T19:59:52.149Z'
+tags: []
 editor: markdown
-dateCreated: 2024-11-11T12:59:33.117Z
+dateCreated: '2024-11-11T12:59:33.117Z'
 ---
 
 # Protocols/APIs for conveying Appraisal Policies
@@ -21,4 +21,5 @@ dateCreated: 2024-11-11T12:59:33.117Z
 ## Open Source 
 
 * https://github.com/veraison/docs/tree/main/api/challenge-response
+
 

@@ -1,11 +1,11 @@
 ---
 title: YANG module security considerations
-description: 
+description: ''
 published: true
-date: 2026-10-16T20:25:05.157Z
-tags: 
+date: '2026-12-04T01:21:43.460Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T00:44:50.512Z
+dateCreated: '2022-12-20T00:44:50.512Z'
 ---
 
 # YANG module security considerations
@@ -32,8 +32,8 @@ The Network Configuration Access Control Model (NACM) [RFC8341] provides the mea
 
 ### Writable nodes section:
 
+> [!NOTE]
 > If the data model contains any writable data nodes (those are all the "config true" nodes), then include the following text:
-{.is-info}
 
 There are a number of data nodes defined in this YANG module that are writable/creatable/deletable (i.e., "config true", which is the default).  All writable data nodes are likely to be reasonably sensitive or vulnerable in some network environments.  Write operations (e.g., edit-config) and delete operations to these data nodes without proper protection or authentication can have a negative effect on network operations.  The following subtrees and data nodes have particular sensitivities/vulnerabilities:
 
@@ -42,8 +42,8 @@ There are a number of data nodes defined in this YANG module that are writable/c
 <!-- {blockquote:.is-info} -->
 
 ### Readable nodes section:
+> [!NOTE]
 > If the data model contains any readable data nodes (i.e., those that are "config false" nodes, but also all other nodes because they can also be read via operations like get or get-config), then include the following text:
-{.is-info}
 
 Some of the readable data nodes in this YANG module may be considered sensitive or vulnerable in some network environments.  It is thus important to control read access (e.g., via get, get-config, or notification) to these data nodes. Specifically, the following subtrees and data nodes have particular sensitivities/vulnerabilities:
 
@@ -53,8 +53,8 @@ Some of the readable data nodes in this YANG module may be considered sensitive 
 
 
 ### RPC/action operations section:
+> [!NOTE]
 > If the data model contains any RPC or action operations, then include the following text:
-{.is-info}
 
 Some of the RPC or action operations in this YANG module may be considered sensitive or vulnerable in some network environments. It is thus important to control access to these operations. Specifically, the following operations have particular sensitivities/ vulnerabilities:
 
@@ -64,14 +64,14 @@ Some of the RPC or action operations in this YANG module may be considered sensi
 
 
 ### Reusable groupings from other modules section:
+> [!NOTE]
 > If the data model reuses groupings from other modules and the document that specifies these groupings also includes those as data nodes, then add this text as a reminder of the specific sensitivity or vulnerability of reused nodes.
-{.is-info}
 
 This YANG module uses groupings from other YANG modules that define nodes that may be considered sensitive or vulnerable in network environments. Refer to the Security Considerations of [RFC-insert-numbers] for information as to which nodes may be considered sensitive or vulnerable in network environments.
 
 ### No data nodes section:
+> [!NOTE]
 > If the data model does not define any data nodes (i.e., none of the above sections or readable/writable data nodes or RPCs have been included), then add the following text:
-{.is-info}
 
 The YANG module defines a set of identities, types, and groupings. These nodes are intended to be reused by other YANG modules. The module by itself does not expose any data nodes that are writable, data nodes that contain read-only state, or RPCs. As such, there are no additional security issues related to the YANG module that need to be considered.
 
@@ -101,3 +101,4 @@ Modules that use the groupings that are defined in this document should identify
 &nbsp;
 
 ---
+

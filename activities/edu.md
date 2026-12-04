@@ -2,10 +2,12 @@
 title: IRTF Education
 description: Education Resources for Internet Research
 published: true
-date: 2026-08-05T14:29:40.641Z
-tags: irtf, edu
+date: '2026-08-05T14:29:41.927Z'
+tags:
+  - irtf
+  - edu
 editor: markdown
-dateCreated: 2026-08-05T13:53:17.339Z
+dateCreated: '2026-08-05T13:53:17.339Z'
 ---
 
 # Internet Research Education
@@ -318,3 +320,4 @@ Potential future activities include:
 - Educational best practices
 - AI-assisted Internet research education
 - Guidance for transforming research artifacts into reusable educational resources
+

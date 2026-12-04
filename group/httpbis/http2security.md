@@ -1,11 +1,11 @@
 ---
 title: HTTP/2.0 Security Requirement
-description: 
+description: ''
 published: true
-date: 2022-12-14T19:49:47.476Z
-tags: 
+date: '2022-12-14T19:49:47.476Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-14T19:49:43.968Z
+dateCreated: '2022-12-14T19:49:43.968Z'
 ---
 
 # HTTP/2.0 Security Requirement

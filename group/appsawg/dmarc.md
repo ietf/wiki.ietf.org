@@ -1,11 +1,11 @@
 ---
 title: DMARC
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:41:15.018Z
-tags: 
+date: '2022-11-29T19:41:15.018Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-05T14:33:24.517Z
+dateCreated: '2022-11-05T14:33:24.517Z'
 ---
 
 ``` 
@@ -175,3 +175,4 @@ References
    Internet Message Format - RFC5322
    OAR / Original Authentication Results - draft-kucherawy-original-authres
    Using DMARC -  draft-crocker-dmarc-bcp-03 ```
+

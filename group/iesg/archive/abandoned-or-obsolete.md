@@ -1,11 +1,11 @@
 ---
 title: Abandoned or Obsolete Content
-description: 
+description: ''
 published: true
-date: 2026-08-24T19:00:21.657Z
-tags: 
+date: '2026-08-24T19:00:23.085Z'
+tags: []
 editor: markdown
-dateCreated: 2026-08-24T19:00:21.657Z
+dateCreated: '2026-08-24T19:00:21.657Z'
 ---
 
 ## Some abandoned or obsolete stuff
@@ -51,3 +51,4 @@ Which is nonetheless useful to save
   Examples of massive fail when diffing documents for review.
 - [Archive of Former Work](/group/iesg/archiveformerwork)
   Archive of former projects.
+

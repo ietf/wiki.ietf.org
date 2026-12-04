@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-add-paths implementations
-description: 
+description: ''
 published: true
-date: 2023-03-16T18:50:16.788Z
-tags: 
+date: '2023-03-16T18:50:16.788Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T05:47:11.632Z
+dateCreated: '2023-03-13T05:47:11.632Z'
 ---
 
 # Implementations of draft-ietf-idr-add-paths

@@ -1,11 +1,11 @@
 ---
 title: Multipath TCP
-description: 
+description: ''
 published: true
-date: 2023-03-13T01:06:03.960Z
-tags: 
+date: '2023-03-13T01:06:03.960Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T01:03:16.724Z
+dateCreated: '2023-03-13T01:03:16.724Z'
 ---
 
 Multipath TCP is a proposed new IETF activity to add capability to use multiple connection paths in a single TCP connection. The availability of multiple connection paths and the capability to dynamically schedule traffic between them allows more flexibility and efficiency in Internet congestion control, in addition to other benefits, as discussed in the material below.

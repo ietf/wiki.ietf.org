@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Collection
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:27:49.677Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:48.426Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -37,4 +37,5 @@ A binder is one of:
 The signature of the lead Attester can bind over a broadcast nonce.
 
 A Projection is described as a topo-sorted set of `(src, dst)` tuples.
+
 

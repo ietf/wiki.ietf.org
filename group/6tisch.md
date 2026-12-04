@@ -1,15 +1,15 @@
 ---
 title: 6TISCH WG - IPv6 over the TSCH mode of IEEE 802.15.4e Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:50:13.900Z
-tags: 
+date: '2026-12-04T01:21:25.285Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-24T00:49:27.313Z
+dateCreated: '2023-01-24T00:49:27.313Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # IPv6 over the TSCH mode of IEEE 802.15.4e (6TiSCH) 
 The 6TiSCH wiki is at https://bitbucket.org/6tisch/meetings/wiki/.

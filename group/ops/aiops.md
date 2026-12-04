@@ -1,11 +1,13 @@
 ---
 title: AI in OPS
-description: Management AD guidance on what AI-driven network operations work is ready for IETF standardization, and what isn't.
+description: >-
+  Management AD guidance on what AI-driven network operations work is ready for
+  IETF standardization, and what isn't.
 published: true
-date: 2026-09-14T23:30:17.983Z
-tags: 
+date: '2026-09-14T23:30:19.465Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-10T00:28:18.971Z
+dateCreated: '2026-07-10T00:28:18.971Z'
 ---
 
 # Operations of Agentic Network Managment systems
@@ -48,3 +50,4 @@ This page reflects the current understanding of the AI/ML network operations spa
 **OPSAWG mailing list:** [opsawg@ietf.org](mailto:opsawg@ietf.org) — [archive](https://mailarchive.ietf.org/arch/browse/opsawg/)
 **NMOP mailing list:** [nmop@ietf.org](mailto:nmop@ietf.org) — [archive](https://mailarchive.ietf.org/arch/browse/nmop/)
 **AINETOPS mailing list:** [ainetops@ietf.org](mailto:ainetops@ietf.org) — [archive](https://mailarchive.ietf.org/arch/browse/ainetops/)
+

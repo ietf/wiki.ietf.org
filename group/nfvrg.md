@@ -1,11 +1,12 @@
 ---
 title: NFVRG (Concluded) Network Function Virtualization Research Group
-description: 
+description: ''
 published: true
-date: 2023-03-03T22:34:40.498Z
-tags: irtf
+date: '2023-03-03T22:34:40.498Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-03-03T22:34:33.916Z
+dateCreated: '2023-03-03T22:34:33.916Z'
 ---
 
 # Network Function Virtualization Research Group (NFVRG) (Concluded)

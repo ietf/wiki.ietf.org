@@ -1,11 +1,12 @@
 ---
 title: Hackathon Code Lounge
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:36:07.414Z
-tags: hackathon
+date: '2022-11-29T19:36:07.414Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2022-08-05T16:23:24.446Z
+dateCreated: '2022-08-05T16:23:24.446Z'
 ---
 
 # Code Lounge

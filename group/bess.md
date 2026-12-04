@@ -2,14 +2,14 @@
 title: BESS WG - BGP Enabled ServiceS
 description: This wiki is for the BESS WG.
 published: true
-date: 2026-11-11T16:32:03.501Z
-tags: 
+date: '2026-12-04T01:21:26.681Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-05T16:17:26.188Z
+dateCreated: '2022-11-05T16:17:26.188Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # BESS WG detailed Status
 
 
@@ -176,3 +176,4 @@ https://trac.ietf.org/trac/idr/wiki/Feedback%20for%20BESS%20drafts
 &nbsp;
 
 ---
+

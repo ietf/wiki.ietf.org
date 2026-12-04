@@ -1,11 +1,12 @@
 ---
 title: P2PRG (Concluded) Peer to Peer Research Group
-description: 
+description: ''
 published: true
-date: 2023-03-03T22:42:02.057Z
-tags: irtf
+date: '2023-03-03T22:42:02.057Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-03-03T22:41:56.603Z
+dateCreated: '2023-03-03T22:41:56.603Z'
 ---
 
 # Peer to Peer Research Group (P2PRG) (Concluded)
@@ -117,3 +118,4 @@ __1300-1500 P2P RG__
 1442-1457 Nano data centers - Christophe Diot
 
 1457-1500 Wrap-up
+

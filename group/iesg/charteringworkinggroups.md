@@ -1,11 +1,12 @@
 ---
 title: Chartering Working Groups
-description: 
+description: ''
 published: true
-date: 2025-04-17T22:25:25.487Z
-tags: iesg
+date: '2025-04-17T22:25:28.485Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-20T22:26:53.302Z
+dateCreated: '2022-09-20T22:26:53.302Z'
 ---
 
 # For chartering a new working group: 
@@ -93,5 +94,6 @@ If this is a brand new WG, the next page will be titled "Initiate Chartering of 
  - The IESG's current thinking is more toward having initial milestones in place for External Review, and definitely having them before final approval.
  - It would be good to steer the charter discussion to include discussion of initial milestones so there's not a mad scramble to come up with milestones in a rush.
  - Milestones are entered separately, not as part of the charter text.  See the "Edit Milestones" button on the charter submission page.
+
 
 

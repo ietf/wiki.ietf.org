@@ -1,11 +1,11 @@
 ---
 title: IETF 124 Team Schedule
-description: 
+description: ''
 published: true
-date: 2026-01-06T15:12:25.706Z
-tags: 
+date: '2026-01-06T15:12:26.954Z'
+tags: []
 editor: markdown
-dateCreated: 2025-10-20T14:27:33.503Z
+dateCreated: '2025-10-20T14:27:33.503Z'
 ---
 
 # Team Schedule

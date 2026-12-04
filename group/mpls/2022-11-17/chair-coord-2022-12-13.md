@@ -2,10 +2,10 @@
 title: Chair co-ordination meeting 2022-12-13
 description: Agenda and notes
 published: true
-date: 2022-12-13T19:02:35.880Z
-tags: 
+date: '2022-12-13T19:02:35.880Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-12T15:09:20.077Z
+dateCreated: '2022-12-12T15:09:20.077Z'
 ---
 
 # Chair co-ordination meeting 2022-12-13
@@ -85,4 +85,5 @@ Complexity (Tarek)
     https://ietf.webex.com/ietf/j.php?MTID=m8e9e0b3870e9ff1454560b5488c24689
     Meeting number (access code): 2435 602 6302
     
+
 

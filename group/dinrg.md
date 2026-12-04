@@ -2,14 +2,14 @@
 title: DIN RG - IRTF Decentralized Internet Infrastructure
 description: IRTF Decentralized Internet Infrastructure (DIN RG)
 published: true
-date: 2026-03-15T00:25:29.900Z
-tags: 
+date: '2026-12-04T01:21:28.512Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-06T22:56:28.677Z
+dateCreated: '2022-12-06T22:56:28.677Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success}
 
 #  Decentralization of the Internet Research Group (DINRG) Wiki
 
@@ -60,6 +60,7 @@ ACM Computer Communication Review 53, 2 (April 2023), 31–39. https://doi.org/1
 ### Regulation
 
 ### Economics
+
 
 
 

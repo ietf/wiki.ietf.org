@@ -1,11 +1,12 @@
 ---
 title: EME RG (concluded) End Middle End Research Group
-description: 
+description: ''
 published: true
-date: 2023-03-08T16:56:35.796Z
-tags: irtf
+date: '2026-12-04T01:21:30.647Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-03-03T19:50:13.677Z
+dateCreated: '2023-03-03T19:50:13.677Z'
 ---
 
 # End Middle End Research Group (EME) (Concluded)
@@ -37,6 +38,7 @@ Signaling based solutions to connection establishment
 
 **Abstract**
 
+> [!NOTE]
 >    This document presents a high-level design for an End-Middle-End
 >    (EME) signaling protocol called NUTSS (which stands for NAT, URI,
 >    Tunnel, Signaling, STUN).  While high-level, this document tries to
@@ -44,7 +46,6 @@ Signaling based solutions to connection establishment
 >    its pros and cons and possible alternatives.  The main attribute of
 >    NUTSS is that it couples together both path-coupled and path-
 >    decoupled signaling.
-{.is-info}
 
 
 
@@ -63,5 +64,6 @@ Signaling based solutions to connection establishment
 
 
 ## EME Requirements Document 
+
 
 

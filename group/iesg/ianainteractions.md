@@ -1,11 +1,11 @@
 ---
 title: IANA and Internet Draft processing
-description: 
+description: ''
 published: true
-date: 2026-11-06T20:17:04.590Z
-tags: 
+date: '2026-11-06T20:17:06.106Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T20:31:13.707Z
+dateCreated: '2023-02-20T20:31:13.707Z'
 ---
 
 # IANA and Internet-Draft processing

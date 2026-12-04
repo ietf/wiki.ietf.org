@@ -1,11 +1,11 @@
 ---
 title: IETF 122 PQ DNSSEC side meeting notes
-description: 
+description: ''
 published: true
-date: 2025-03-18T06:21:13.938Z
-tags: 
+date: '2025-03-18T06:21:16.445Z'
+tags: []
 editor: markdown
-dateCreated: 2025-03-18T04:58:13.998Z
+dateCreated: '2025-03-18T04:58:13.998Z'
 ---
 
 # IETF 122 PQ DNSSEC Side Meeting notes
@@ -99,3 +99,4 @@ Q: Caspar Schutijser
 
 - Short discussion on how to foster more work into attacks against PQC signature mechanisms
 - Discussion: Do we need to focus on NIST algorithms? Perhaps a non-NIST algorithm fits DNSSEC!
+

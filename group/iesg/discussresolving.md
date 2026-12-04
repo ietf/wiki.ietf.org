@@ -1,11 +1,11 @@
 ---
 title: Discuss Resolving
-description: 
+description: ''
 published: true
-date: 2023-02-20T19:13:51.633Z
-tags: 
+date: '2023-02-20T19:13:51.633Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T19:13:47.175Z
+dateCreated: '2023-02-20T19:13:47.175Z'
 ---
 
  The IESG ballot process was invented by the IESG to implement its responsibility under RFC 2026 to decide unambiguously about the publication of drafts submitted to the it. The ballot position that causes a holdup is a DISCUSS. A draft can't exit IESG consideration until all DISCUSS ballots have been cleared. Normally, that means that the AD concerned has changed to NO OBJECTION. More rarely, s/he could even upgrade to YES. If a DISCUSS can't be resolved by mutual agreement, there are four possible outcomes.

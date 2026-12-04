@@ -1,11 +1,11 @@
 ---
 title: Late Additions to the IESG Agenda
-description: 
+description: ''
 published: true
-date: 2023-02-20T18:36:39.958Z
-tags: 
+date: '2023-02-20T18:36:39.958Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T18:36:27.734Z
+dateCreated: '2023-02-20T18:36:27.734Z'
 ---
 
 # Late Additions to the IESG Agenda
@@ -23,3 +23,4 @@ The official version of this is at https://www.ietf.org/IESG/internal/TIMETABLE.
 ---
 
 *The content of this page was last updated on 2007-07-26. It was migrated from the old Trac wiki on 2023-02-17.*
+

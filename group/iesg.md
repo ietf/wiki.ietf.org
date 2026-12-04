@@ -2,10 +2,10 @@
 title: IESG Wiki
 description: IESG Quick Links and Semi-Complete Guide
 published: true
-date: 2026-08-24T19:01:19.304Z
-tags: 
+date: '2026-08-24T19:01:20.818Z'
+tags: []
 editor: markdown
-dateCreated: 2022-07-23T19:21:39.664Z
+dateCreated: '2022-07-23T19:21:39.664Z'
 ---
 
 # IESG Wiki

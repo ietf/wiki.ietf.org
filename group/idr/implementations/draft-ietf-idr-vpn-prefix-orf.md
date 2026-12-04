@@ -2,10 +2,10 @@
 title: Implementation report for draft-ietf-idr-vpn-prefix-orf
 description: Implementation report for draft-ietf-idr-vpn-prefix-orf
 published: true
-date: 2025-09-08T06:07:03.713Z
-tags: 
+date: '2025-09-08T06:07:04.925Z'
+tags: []
 editor: markdown
-dateCreated: 2024-08-23T01:55:25.072Z
+dateCreated: '2024-08-23T01:55:25.072Z'
 ---
 
 # Implementation Report for draft-ietf-idr-vpn-prefix-orf 

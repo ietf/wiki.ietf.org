@@ -1,11 +1,11 @@
 ---
 title: Past Events
-description: 
+description: ''
 published: true
-date: 2023-02-18T03:35:45.028Z
-tags: 
+date: '2023-02-18T03:35:45.028Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-30T03:09:42.479Z
+dateCreated: '2023-01-30T03:09:42.479Z'
 ---
 
 # Past Related Conferences and Workshops

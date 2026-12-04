@@ -1,11 +1,12 @@
 ---
 title: IETF Chair Timeline
-description: 
+description: ''
 published: true
-date: 2025-04-23T19:44:51.918Z
-tags: iesg
+date: '2025-04-23T19:44:54.707Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-09T20:27:38.978Z
+dateCreated: '2022-09-09T20:27:38.978Z'
 ---
 
 # Annual Timeline for the IETF Chair
@@ -100,3 +101,4 @@ IETFn+2: Presentations and draft minutes should all be uploaded by now.
 IETFn+4: Support Secretariat and other ADs in getting missing minutes from WGs.
 
 IETFn+4: Plan General Area sessions at ''next'' IETF. In particular, any likely BOF topics should be known by now. It's only three weeks until IETF(n+1)-10! Ensure the Secretariat schedule for IETF(n+1) is correct. Nobody else will check until too late.
+

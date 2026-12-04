@@ -2,10 +2,11 @@
 title: Hackdemo Happy Hour
 description: Scheduling page for Hackdemo Happy Hour
 published: true
-date: 2025-03-17T04:18:35.870Z
-tags: hackathon
+date: '2025-03-17T04:18:39.199Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2025-02-06T11:42:30.504Z
+dateCreated: '2025-02-06T11:42:30.504Z'
 ---
 
 # Hackdemo Happy Hour

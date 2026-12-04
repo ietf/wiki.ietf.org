@@ -1,15 +1,15 @@
 ---
 title: NWC RG Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:49:22.397Z
-tags: 
+date: '2026-12-04T01:21:42.474Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-30T02:42:37.747Z
+dateCreated: '2023-01-30T02:42:37.747Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IRTF Research Group.
-{.is-danger}
 
 # Network Coding IRTF Research Group 
 [Official page here](https://irtf.org/nwcrg)

@@ -1,11 +1,12 @@
 ---
 title: IRSG Dinners
-description: 
+description: ''
 published: true
-date: 2026-09-16T17:42:17.891Z
-tags: irtf
+date: '2026-09-16T17:42:19.328Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-02-27T16:52:39.142Z
+dateCreated: '2023-02-27T16:52:39.142Z'
 ---
 
 # IRSG Dinners 

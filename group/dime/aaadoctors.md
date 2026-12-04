@@ -1,11 +1,13 @@
 ---
 title: AAA Doctors Directorate
-description: The purpose of this directorate is to review documents that have a relationship to AAA 
+description: >-
+  The purpose of this directorate is to review documents that have a
+  relationship to AAA 
 published: true
-date: 2023-01-13T20:53:58.702Z
-tags: 
+date: '2023-01-13T20:53:58.702Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-06T22:24:47.993Z
+dateCreated: '2022-12-06T22:24:47.993Z'
 ---
 
 # AAA Doctors Directorate
@@ -77,3 +79,4 @@ AAA Doctors Directorate will perform IETF wide document reviews for documents th
 ---
 
 *The content of this page was last updated on 2009-01-21. It was migrated from the old Trac wiki on 2023-01-13.*
+

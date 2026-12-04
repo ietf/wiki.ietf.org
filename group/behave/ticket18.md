@@ -1,11 +1,11 @@
 ---
 title: Ticket18
-description: 
+description: ''
 published: true
-date: 2023-01-26T03:23:44.223Z
-tags: 
+date: '2023-01-26T03:23:44.223Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-26T03:23:40.900Z
+dateCreated: '2023-01-26T03:23:40.900Z'
 ---
 
 # SMI violation in nat-mib-06

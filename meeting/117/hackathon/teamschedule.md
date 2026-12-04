@@ -1,11 +1,12 @@
 ---
 title: IETF 117 Hackathon Team Schedule
-description: 
+description: ''
 published: true
-date: 2023-07-22T17:52:49.841Z
-tags: hackathon
+date: '2023-07-22T17:52:49.841Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2023-04-18T14:21:21.781Z
+dateCreated: '2023-04-18T14:21:21.781Z'
 ---
 
 # # Team Schedule

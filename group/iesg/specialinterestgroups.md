@@ -1,11 +1,12 @@
 ---
 title: Special Interest Groups
-description: 
+description: ''
 published: true
-date: 2025-07-21T06:14:16.075Z
-tags: iesg
+date: '2025-07-21T06:14:17.289Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-07T14:08:34.949Z
+dateCreated: '2022-09-07T14:08:34.949Z'
 ---
 
 # IETF Special Interest Groups

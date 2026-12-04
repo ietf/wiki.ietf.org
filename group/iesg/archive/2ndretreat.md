@@ -1,11 +1,11 @@
 ---
 title: Topics for possible 2nd retreat
-description: 
+description: ''
 published: true
-date: 2023-02-19T19:51:08.764Z
-tags: 
+date: '2023-02-19T19:51:08.764Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T19:51:03.521Z
+dateCreated: '2023-02-19T19:51:03.521Z'
 ---
 
 # Topics for possible 2nd retreat
@@ -73,3 +73,4 @@ Details
 ---
 
 *The content of this page was last updated on 2019-09-06. It was migrated from the old Trac wiki on 2023-02-17.*
+

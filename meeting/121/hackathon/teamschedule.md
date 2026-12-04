@@ -1,11 +1,12 @@
 ---
 title: IETF 121 Hackathon Team Schedule
-description: 
+description: ''
 published: true
-date: 2024-08-05T22:43:05.883Z
-tags: hackathon
+date: '2024-08-05T22:43:08.963Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2024-08-05T22:43:05.883Z
+dateCreated: '2024-08-05T22:43:05.883Z'
 ---
 
 # Team Schedule

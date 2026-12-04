@@ -1,15 +1,15 @@
 ---
 title: MULTIMOB WG (Concluded) - Multicast Mobility Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:28:24.544Z
-tags: 
+date: '2026-12-04T01:21:42.270Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-10T22:58:03.496Z
+dateCreated: '2023-01-10T22:58:03.496Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Multimob - Multicast Mobility 
 The IETF Multimob Working Group aims to provide guidance for supporting multicast in a mobile environment. The current scope is limited to Proxy Mobile IPv6, IGMPv3/MLDv2 protocols and listener mobility. The WG was formed on September 9, 2009. The work on Multimob started in March 2007 in IETF 68 in Prague, Czech Republic.
 

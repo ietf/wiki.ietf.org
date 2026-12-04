@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-flowspec-oid implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:39:01.250Z
-tags: 
+date: '2023-03-13T06:39:01.250Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:38:16.975Z
+dateCreated: '2023-03-13T06:38:16.975Z'
 ---
 
  **Implementation report for draft-ietf-idr-bgp-flowspec-oid**

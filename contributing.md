@@ -1,18 +1,20 @@
 ---
 title: Contributing to this wiki
-description: This page provides details and guides about how to contribute to this wiki, or how to transition content from other wikis.
+description: >-
+  This page provides details and guides about how to contribute to this wiki, or
+  how to transition content from other wikis.
 published: true
-date: 2025-12-08T20:41:16.127Z
-tags: 
+date: '2026-12-04T01:21:25.395Z'
+tags: []
 editor: markdown
-dateCreated: 2022-09-21T01:06:42.448Z
+dateCreated: '2022-09-21T01:06:42.448Z'
 ---
 
 # General guidance
 This wiki is for the IETF Community - any IETF participant is welcome to edit it.
 
+> [!NOTE]
 > This page covers the mechanics of *how* to contribute. When making contributions, please be aware these [guidelines for content on wiki.ietf.org](/guidelines) about *what* to contribute.
-{.is-info}
 
 To contribute to this wiki you must first log in (icon in the upper right corner) using your [Datatracker](https://datatracker.ietf.org/) credentials. Once you are logged in, you can create or edit pages on this wiki. Only administrators can delete pages, create private pages, and add custom CSS/scripts to pages.
 
@@ -78,23 +80,24 @@ If you need to add an image or other asset (PDF) for your wiki, you can do that 
 # Migrating from Trac and other legacy wikis
 If you are responsible for content on an existing IETF wiki there are a number of resources available to help transition content from an existing Wiki.
 
+> [!TIP]
 > If you are an IETF or IRTF group chair and would like to initial help or additional information about transitioning your group's wiki to this platform, please contact: support@ietf.org.
-{.is-success}
 
 **Quick start**
 1. Group pages are created on a FCFS basis using the path "/group/{{acronym}}"
+> [!NOTE]
 > If a page doesn't already exist for your group, you can create it by simply navigating to:
 > 	``https://wiki.ietf.org/group/{{group acronym}}``
 > 
 > e.g., the main wiki page for the the [6man Working Group](https://datatracker.ietf.org/group/6man/about/) is at https://wiki.ietf.org/group/6man
-{.is-info}
 
 2. Subpages for any particular group can be created using the same method as described above.
+> [!NOTE]
 > When linking to subpage from a group page, you can use the syntax: ``[link text](page_name)``
 > e.g. the markdown for linking to the main IDR page at https://wiki.ietf.org/group/idr to the subpage at https://wiki.ietf.org/group/idr/idr-draft-status looks like: ``[idr-draft-status](idr-draft-status)``
-{.is-info}
 
 3. When the new wiki is ready, you can send email to support@ietf.org for the group wiki to be added to the [index of group wikis](/group) and confirm transition from the old wiki is in place. Please also remember to update your group's "About" page in the IETF Datatracker.
 
+> [!NOTE]
 > If you are an IETF or IRTF group chair and would like additional information about transitioning your group's wiki to this platform, please contact: support@ietf.org.
-{.is-info}
+

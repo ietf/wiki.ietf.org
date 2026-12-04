@@ -1,11 +1,11 @@
 ---
 title: dns-update-over-tls
-description: 
+description: ''
 published: true
-date: 2023-03-20T04:52:02.030Z
-tags: 
+date: '2023-03-20T04:52:02.030Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-20T04:51:57.547Z
+dateCreated: '2023-03-20T04:51:57.547Z'
 ---
 
 |       VM      |           IPv6           | IPv4 (outside) | IPv4 (inside) =\| |

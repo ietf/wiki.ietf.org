@@ -2,10 +2,10 @@
 title: IETF Meetings
 description: The home for IETF meeting wikis.
 published: true
-date: 2026-11-20T23:59:57.251Z
-tags: 
+date: '2026-12-04T01:21:49.406Z'
+tags: []
 editor: markdown
-dateCreated: 2022-03-03T23:54:36.026Z
+dateCreated: '2022-03-03T23:54:36.026Z'
 ---
 
 # IETF Meeting wikis
@@ -14,22 +14,23 @@ Wikis are used by participants to share information about and coordinate around 
 
 ## Upcoming meetings 
 
-### {.tabset}
-
-
-#### IETF 128 Kuala Lumpur
+:::block-tabs
+::block-tab{label="IETF 128 Kuala Lumpur"}
 **March 6-12, 2027** - :malaysia: Kuala Lumpur, Malaysia
 - [IETF 128 Meeting Wiki *Venue info, hotels, transportation, points of interest, tips and more.*](/meeting/128)
 - [IETF 128 Side Meetings *Public side meetings held during the IETF meeting that are not part of the official agenda.*](https://sidemeetings.ietf.org/128)
 - [IETF 128 Hackathon *A collaborative event for discussing and developing practical implementations of IETF standards.*](/meeting/128/hackathon)
 {.links-list}
+::
 
-#### IETF 129 Berlin
+::block-tab{label="IETF 129 Berlin"}
 **July 17-23, 2027** - :de: Berlin, Germany
 - [IETF 129 Meeting Wiki *Venue info, hotels, transportation, points of interest, tips and more.*](/meeting/129)
 - [IETF 129 Side Meetings *Public side meetings held during the IETF meeting that are not part of the official agenda.*](https://sidemeetings.ietf.org/129)
 - [IETF 129 Hackathon *A collaborative event for discussing and developing practical implementations of IETF standards.*](/meeting/129/hackathon)
 {.links-list}
+::
+:::
 
 ## Past meetings
 
@@ -70,3 +71,4 @@ Meeting Wikis prior to IETF 101 are [here](https://web.archive.org/web/202309130
 Attachments:
 [omni.ics](/omni.ics)
 [madinas_side_meeting[1].ics.gz](/madinas_side_meeting[1].ics.gz)
+

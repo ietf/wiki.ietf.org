@@ -2,14 +2,14 @@
 title: IOTDIR - Internet-of-Things Directorate
 description: Initial landing page for IoT Directorate
 published: true
-date: 2025-11-22T02:32:54.442Z
-tags: 
+date: '2026-12-04T01:21:38.888Z'
+tags: []
 editor: markdown
-dateCreated: 2022-10-13T16:23:53.131Z
+dateCreated: '2022-10-13T16:23:53.131Z'
 ---
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 # Internet-of-Things Directorate
 
 ## Charter
@@ -170,3 +170,4 @@ Members have different areas of expertise.   These are listed here: [IotAreasOfE
 | Niklas Widell | ASDF co-chair, data models, semantic interoperability | Industry | |
 | Timothy Winters | IPv6, IoT | Industry and University | |
 | Qin Wu  | IoT, IoT Management | Industry, Technology Research | Lightweight IoT Security Framework, IoT lifecycle Management |
+

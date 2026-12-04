@@ -1,11 +1,12 @@
 ---
 title: SAMRG (Concluded) Scalable Adaptive Multicast Research Group
-description: 
+description: ''
 published: true
-date: 2023-03-03T22:49:04.010Z
-tags: irtf
+date: '2023-03-03T22:49:04.010Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-03-03T22:48:59.235Z
+dateCreated: '2023-03-03T22:48:59.235Z'
 ---
 
 # Scalable Adaptive Multicast Research Group (SAMRG) (Concluded)
@@ -119,3 +120,4 @@ Hiroshima, Japan[[BR]]
  - SamTK: [http://samtk.org/]
  - HAMcast: [http://hamcast.realmv6.org]
  - C-Cast: [http://www.ict-ccast.eu/]
+

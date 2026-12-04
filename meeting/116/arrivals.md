@@ -1,11 +1,12 @@
 ---
 title: IETF 116 Arrival Coordination
-description: 
+description: ''
 published: true
-date: 2023-03-23T04:42:22.158Z
-tags: meeting information
+date: '2026-12-04T01:21:50.801Z'
+tags:
+  - meeting-information
 editor: markdown
-dateCreated: 2022-12-05T16:24:40.223Z
+dateCreated: '2022-12-05T16:24:40.223Z'
 ---
 
 # IETF 116 Arrival Coordination

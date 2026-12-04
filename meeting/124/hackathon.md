@@ -1,11 +1,12 @@
 ---
 title: IETF 124 Hackathon
-description: 
+description: ''
 published: true
-date: 2026-01-01T06:57:51.408Z
-tags: readonly
+date: '2026-01-01T06:57:53.294Z'
+tags:
+  - readonly
 editor: markdown
-dateCreated: 2025-05-01T16:05:24.172Z
+dateCreated: '2025-05-01T16:05:24.172Z'
 ---
 
 The Internet Engineering Task Force (IETF) is holding a hackathon to encourage developers and subject matter experts to discuss, collaborate, and develop utilities, ideas, sample code, and solutions that show practical implementations of IETF standards.
@@ -1073,3 +1074,4 @@ project description
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+

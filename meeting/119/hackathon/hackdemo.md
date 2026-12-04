@@ -1,11 +1,12 @@
 ---
 title: IETF 119 Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2024-03-17T23:02:12.476Z
-tags: hackathon
+date: '2024-03-17T23:02:15.369Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2024-02-06T14:51:20.299Z
+dateCreated: '2024-02-06T14:51:20.299Z'
 ---
 
 # Hackdemo Happy Hour
@@ -25,5 +26,6 @@ Hackathon teams are welcome and encouraged to add their project in the table bel
 | HTTP Signature Authentication  |  David Oliver |  david@guardianproject.info |  https://datatracker.ietf.org/doc/draft-ietf-httpbis-unprompted-auth/  |
 |  Generating Fake Conversations | Thomas McCarthy-Howe  |  ghostofbasho@gmail.com |  https://datatracker.ietf.org/doc/draft-petrie-vcon/ https://github.com/vcon-dev/vcon_faker https://vcon-faker.streamlit.app/ |
 |   |   |   |   |
+
 
 

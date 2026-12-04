@@ -1,11 +1,11 @@
 ---
 title: Security Guidelines for IETF MIB Modules
-description: 
+description: ''
 published: true
-date: 2022-12-20T00:50:28.220Z
-tags: 
+date: '2022-12-20T00:50:28.220Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T00:50:24.308Z
+dateCreated: '2022-12-20T00:50:24.308Z'
 ---
 
 # Security Guidelines for IETF MIB Modules 

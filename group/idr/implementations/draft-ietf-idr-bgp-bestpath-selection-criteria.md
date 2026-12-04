@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-bestpath-selection-criteria
-description: 
+description: ''
 published: true
-date: 2026-08-22T19:13:24.597Z
-tags: 
+date: '2026-08-22T19:13:25.932Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:04:53.019Z
+dateCreated: '2023-03-13T07:04:53.019Z'
 ---
 
  This is a page for draft-ietf-idr-bgp-bestpath-selection-criteria.

@@ -1,11 +1,11 @@
 ---
 title: IETF Language Buttons
-description: 
+description: ''
 published: true
-date: 2025-12-05T21:54:02.857Z
-tags: 
+date: '2025-12-05T21:54:04.083Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-09T22:16:40.467Z
+dateCreated: '2023-03-09T22:16:40.467Z'
 ---
 
 # IETF Language Buttons

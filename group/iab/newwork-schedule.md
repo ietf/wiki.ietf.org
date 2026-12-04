@@ -1,11 +1,11 @@
 ---
 title: New Work "Help Desk"
-description: 
+description: ''
 published: true
-date: 2026-12-02T06:53:36.115Z
-tags: 
+date: '2026-12-02T06:53:37.441Z'
+tags: []
 editor: markdown
-dateCreated: 2024-06-28T10:06:07.006Z
+dateCreated: '2024-06-28T10:06:07.006Z'
 ---
 
 # New Work "Help Desk"
@@ -159,6 +159,7 @@ IAB members: Dhruv, Matthew, Suresh
   - Also wanted to know if we have a document describing the benefits of sending participants to the IETF.
 
 ---- 
+
 
 
 

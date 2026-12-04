@@ -1,11 +1,12 @@
 ---
 title: IRSG Teleconference Minutes
-description: 
+description: ''
 published: true
-date: 2026-10-31T12:44:13.560Z
-tags: irtf
+date: '2026-10-31T12:44:15.036Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-02-27T17:52:35.934Z
+dateCreated: '2023-02-27T17:52:35.934Z'
 ---
 
 # IRSG Teleconference Minutes 

@@ -1,11 +1,11 @@
 ---
 title: IESG & IAB Interactions
-description: 
+description: ''
 published: true
-date: 2024-02-07T23:13:27.203Z
-tags: 
+date: '2024-02-07T23:13:30.159Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T20:27:16.013Z
+dateCreated: '2023-02-20T20:27:16.013Z'
 ---
 
 # IESG Interaction with IAB
@@ -85,4 +85,5 @@ Under RFC 2850, the IAB is responsible for "oversight of the architecture for th
 &nbsp;
 
 ---
+
 

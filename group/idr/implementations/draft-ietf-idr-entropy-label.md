@@ -1,11 +1,11 @@
 ---
-title: draft-ietf-idr-entropy-label implementation report 
+title: draft-ietf-idr-entropy-label implementation report
 description: draft-ietf-idr-entropy-label  Implementations
 published: true
-date: 2025-11-14T17:59:41.714Z
-tags: 
+date: '2025-11-14T17:59:42.894Z'
+tags: []
 editor: markdown
-dateCreated: 2025-07-11T20:46:53.177Z
+dateCreated: '2025-07-11T20:46:53.177Z'
 ---
 
 # Implementation Report for draft-ietf-idr-entropy-label

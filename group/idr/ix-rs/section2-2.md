@@ -1,11 +1,11 @@
 ---
 title: IX-RS Section 2.2
-description: 
+description: ''
 published: true
-date: 2023-03-13T05:17:22.207Z
-tags: 
+date: '2023-03-13T05:17:22.207Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T05:16:37.989Z
+dateCreated: '2023-03-13T05:16:37.989Z'
 ---
 
 # IXP RS Section 2.2
@@ -74,3 +74,4 @@ Functionality: Transitive as well as non-transitive
 ---
 
 *The content of this page was last updated on 2015-07-19. It was migrated from the old Trac wiki on 2023-03-12.*
+

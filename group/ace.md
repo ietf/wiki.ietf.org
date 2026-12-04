@@ -1,15 +1,15 @@
 ---
 title: ACE WG - Authentication and Authorization for Constrained Environments
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:17:09.240Z
-tags: 
+date: '2026-12-04T01:21:25.645Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-05T14:52:59.665Z
+dateCreated: '2022-11-05T14:52:59.665Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 
 - # Welcome to the ACE Wiki
 
@@ -72,4 +72,5 @@ Additional items to compare:
 [^5]: [IPsec profile](https://tools.ietf.org/html/draft-aragon-ace-ipsec-profile)
 [^6]: [Joining OSCOAP multicast groups](https://tools.ietf.org/html/draft-tiloca-ace-oscoap-joining)
 [^7]: [Security for Low-Latency Group Communication](https://tools.ietf.org/html/draft-somaraju-ace-multicast)
+
 

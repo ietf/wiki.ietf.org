@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-ls-segment-routing-msd implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:33:08.266Z
-tags: 
+date: '2023-03-13T06:33:08.266Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:33:02.297Z
+dateCreated: '2023-03-13T06:33:02.297Z'
 ---
 
 The following lists current implementation supported, and in some cases the initial version which includes the support.

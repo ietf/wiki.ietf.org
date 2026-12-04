@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-eag-distribution implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:44:28.333Z
-tags: 
+date: '2023-03-13T06:44:28.333Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:44:23.305Z
+dateCreated: '2023-03-13T06:44:23.305Z'
 ---
 
 The following lists current implementation supported, and in some cases the initial version which includes the support.

@@ -1,15 +1,15 @@
 ---
 title: OAUTH WG - Web Authorization Protocol
-description: 
+description: ''
 published: true
-date: 2026-09-03T01:22:18.938Z
-tags: 
+date: '2026-12-04T01:21:42.583Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-19T20:41:37.425Z
+dateCreated: '2022-12-19T20:41:37.425Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 
 This wiki is for use by the IETF's OAuth WG. 
 

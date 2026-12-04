@@ -2,14 +2,14 @@
 title: V6OPS WG - IPv6 Operations
 description: Wiki for V6OPS WG
 published: true
-date: 2026-01-23T15:26:37.593Z
-tags: 
+date: '2026-12-04T01:21:49.543Z'
+tags: []
 editor: markdown
-dateCreated: 2024-11-21T00:02:34.685Z
+dateCreated: '2024-11-21T00:02:34.685Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 
 > # V6OPS WG Wiki
 

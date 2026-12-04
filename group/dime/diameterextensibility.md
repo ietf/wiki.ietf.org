@@ -2,10 +2,10 @@
 title: Design Team on Diameter Extensibility
 description: Design Team on Diameter Extensibility
 published: true
-date: 2023-01-13T20:54:41.102Z
-tags: 
+date: '2023-01-13T20:54:41.102Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-06T22:39:05.038Z
+dateCreated: '2022-12-06T22:39:05.038Z'
 ---
 
 # Design Team on Diameter Extensibility

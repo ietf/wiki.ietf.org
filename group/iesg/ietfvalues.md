@@ -1,11 +1,12 @@
 ---
 title: IETF Values
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:37:19.917Z
-tags: iesg
+date: '2022-11-29T19:37:19.917Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-07T14:21:52.988Z
+dateCreated: '2022-09-07T14:21:52.988Z'
 ---
 
 # IETF Values
@@ -52,3 +53,4 @@ To support openness and fairness, we:
 To support timeliness, we:
   * Proactively discuss and resolve issues.
   * Refine our workflow to balance speed and technical excellence.
+

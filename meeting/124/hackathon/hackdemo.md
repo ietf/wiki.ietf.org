@@ -1,11 +1,11 @@
 ---
 title: IETF 124 Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2025-11-06T18:48:34.221Z
-tags: 
+date: '2025-11-06T18:48:35.411Z'
+tags: []
 editor: markdown
-dateCreated: 2025-10-20T14:49:33.837Z
+dateCreated: '2025-10-20T14:49:33.837Z'
 ---
 
 # Hackdemo Happy Hour
@@ -27,3 +27,4 @@ Hackathon teams are welcome and encouraged to add their project in the table bel
 |  PQ in X509 | John Gray  |  john.gray@entrust.com | https://github.com/IETF-Hackathon/pqc-certificates  |
 | Identity Crisis in Attested TLS for Confidential Computing | Muhammad Usama Sardar  | muhammad_usama.sardar@tu-dresden.de  | [Description](https://mailarchive.ietf.org/arch/msg/tls/Jx_yPoYWMIKaqXmPsytKZBDq23o/)  and [Presentation](https://datatracker.ietf.org/meeting/124/materials/slides-124-hackathon-sessd-identity-crisis-in-confidential-computing-00) <br> **3 main ways to combine attestation in TLS:** <br> 1. Pre-handshake attestation ([Paper](https://www.researchgate.net/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol)) <br> 2. Intra-handshake attestation ([Internet draft](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/)) <br> 3. Post-handshake attestation ([Internet-Draft](https://datatracker.ietf.org/doc/draft-fossati-tls-exported-attestation/) and Sec. 4 in [this paper](https://www.researchgate.net/publication/367284929_SoK_Attestation_in_Confidential_Computing)) <br> **Background on Attestation:** <br> [Formal Specs](https://www.researchgate.net/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX) <br> [Formal analysis artifacts repo](https://github.com/CCC-Attestation/formal-spec-TEE)|
 |   |   |   |   |
+

@@ -1,11 +1,12 @@
 ---
 title: RRG (Concluded) Routing Research Group
-description: 
+description: ''
 published: true
-date: 2023-03-03T23:15:47.980Z
-tags: irtf
+date: '2023-03-03T23:15:47.980Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-03-03T23:15:43.611Z
+dateCreated: '2023-03-03T23:15:43.611Z'
 ---
 
 # Routing Research Group (RRG) (Concluded)
@@ -195,4 +196,5 @@ APT is part of
 ### Related Activities
 [http://www.nets-find.net/ NSF FIND]
 [http://www.ist-ring.org RiNG (Routing in Next Generation) Project] 
+
 

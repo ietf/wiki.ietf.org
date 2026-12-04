@@ -2,10 +2,10 @@
 title: IETF 117 Side Meeting Signups
 description: To sign up for side meeting rooms at IETF 117
 published: true
-date: 2023-07-28T15:25:54.922Z
-tags: 
+date: '2023-07-28T15:25:54.922Z'
+tags: []
 editor: markdown
-dateCreated: 2023-06-30T15:26:34.713Z
+dateCreated: '2023-06-30T15:26:34.713Z'
 ---
 
 # Side meetings at IETF 117
@@ -309,3 +309,4 @@ Location: Tower 1, Ballroom Level
 | 12:30 |  NOT AVAILABLE   |  NOT AVAILABLE   |
 | 13:00 |  NOT AVAILABLE   |  NOT AVAILABLE  |  
 {.dense}
+

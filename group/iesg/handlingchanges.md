@@ -1,11 +1,12 @@
 ---
 title: Handling Changes to I-Ds in the Queue
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:38:04.218Z
-tags: iesg
+date: '2026-06-18T13:12:31.612Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-09T20:35:22.020Z
+dateCreated: '2022-09-09T20:35:22.020Z'
 ---
 
 # Handling changes when the I-D is already in RFC Editor queue
@@ -22,14 +23,11 @@ Please contact <rfc-editor@rfc-editor.org> if you have any questions about your 
 
 ## Expedited processing
 
-If you think your document needs to be expedited, please consult with the IESG to ensure there are no objections.  This is usually done via email or by adding a management item to an IESG call.  If approved, the Secretariat will notify the RFC Editor.  Please be sure to indicate the date by which the document should be published and any other relevant information.  
+The IESG can prioritize the RPC Editor's handling of an approved document.  Such requests as known as "expedited processing".  They are most commonly requested when there is a time sensitive issue such as coordinating publication with another organization.
 
-Also, please consider whether your document is part of a cluster.  Does the rest of the cluster need to be expedited as well?
+To request expediated processing, the requesting AD should consult with the IESG, explain the rationale, and ensure there are no objections.  This inquiry is usually done via email or by adding a management item to an IESG call.  If approved, the Secretariat will notify the RFC Editor.  
 
-Notes:
-- Expedited processing is most often requested when there are time-sensitive issues (e.g., coordinating publication with another organization).  
-- This process should also be used when only an RFC number is needed by a specific date.
+When expediting a document:
+  * Indicate the date by which the document should be published
+  * If the document is part of a cluster, review and decide if the rest of the cluster needs to be expedited as well
 
-----
-
-*Content provided by Sandy Ginoza by email to the IESG on 2021-10-31.*

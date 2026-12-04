@@ -1,11 +1,11 @@
 ---
 title: IETF 122 Hackathon Thread Projects
-description: 
+description: ''
 published: true
-date: 2025-07-31T18:00:16.181Z
-tags: 
+date: '2025-07-31T18:00:17.378Z'
+tags: []
 editor: markdown
-dateCreated: 2025-03-06T02:15:36.611Z
+dateCreated: '2025-03-06T02:15:36.611Z'
 ---
 
 # IETF 122 Hackathon Thread Projects
@@ -72,4 +72,5 @@ Ted Lemon (Apple)
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+
 

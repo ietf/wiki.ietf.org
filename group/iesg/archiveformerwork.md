@@ -1,11 +1,12 @@
 ---
 title: Archive of Former Work
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:21:13.263Z
-tags: iesg
+date: '2023-02-19T20:21:13.263Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-27T16:01:21.991Z
+dateCreated: '2022-09-27T16:01:21.991Z'
 ---
 
 # Archive of Past IESG Projects 

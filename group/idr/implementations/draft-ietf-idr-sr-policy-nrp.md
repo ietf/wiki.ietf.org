@@ -2,10 +2,10 @@
 title: Implementatino Reprot for draft-ietf-idr-sr-policy-nrp
 description: Implementations draft-ietf-idr-sr-policy-nrp
 published: true
-date: 2026-08-22T19:13:38.207Z
-tags: 
+date: '2026-12-04T01:21:33.815Z'
+tags: []
 editor: markdown
-dateCreated: 2025-02-22T13:30:13.907Z
+dateCreated: '2025-02-22T13:30:13.907Z'
 ---
 
 # Implementation Report for draft-ietf-idr-sr-policy-nrp
@@ -37,28 +37,28 @@ WG LC: needs 2 implementations and joint WG LC with draft-ietf-idr-sr-policy-nrp
 ### H3C 
 #### Define NRP Instance:
 text
+> [!NOTE]
 > [H3C] system-view
 > [H3C] nrp-instance 100
 >[H3C-network-slice-instance100] description Slice_100
-{.is-info}
 
  
 #### Configure SR Policy with Color for NRP:
+> [!NOTE]
 > [H3C] segment-routing ipv6
 > [H3C-segment-routing-ipv6] traffic-engineering
 > [H3C-srv6-te] policy 10
 > [H3C-srv6-te-policy-10] candidate-paths
 > [H3C-srv6-te-policy-10-path] preference 20
 > [H3C-srv6-te-policy-10-path-pref20] network-slice 100
-{.is-info}
 
 #### BGP Route Target/Color Steering:
+> [!NOTE]
 > [H3C] bgp 100
 > [H3C-bgp-default] peer 2.2.2.2 as-number 100
 > [H3C-bgp-default] peer 2.2.2.2 connect-interface LoopBack0
 > [H3C-bgp-default] address-family ipv6 sr-policy
 > [H3C-bgp-default-srpolicy-ipv6] peer 2.2.2.2 enable
-{.is-info}
 
 
 
@@ -66,16 +66,17 @@ text
 ### Huawei 
 
 #### 1. Enable Global Segment Routing 
+> [!NOTE]
 > Enable SR and configure the Segment Routing Global Block (SRGB). 
 > bash
 > system-view
 > segment-routing
 >   segment-routing global-block 16000 24000
 > commit
-{.is-info}
 
 #### 2. configure SR policy 
 
+> [!NOTE]
 > bash 
 > bgp 65001
 >  peer 1.1.1.1 as-number 65001
@@ -83,11 +84,11 @@ text
 >  ipv4-family sr-policy
 >   peer 1.1.1.1 enable
 > commit
-{.is-info}
 
 
 #### 3. define NRP globally 
 
+> [!NOTE]
 > ! Define the NRP globally
 > network-resource-partition nrp-id 10
 >   description Premium_Slice
@@ -97,11 +98,11 @@ text
 > interface GigabitEthernet 0/1/0
 >   nrp 10
 > commit
-{.is-info}
 
 
 #### 4. Associate Policy SR Candidate Path with Specific NRP 
 
+> [!NOTE]
 > bash
 > segment-routing
 >  sr-te policy name NRP_Policy
@@ -112,7 +113,6 @@ text
 >    nrp 10
 >    explicit-path name PATH_01
 > commit
-{.is-info}
 
 
 #### 5. Verify it is set

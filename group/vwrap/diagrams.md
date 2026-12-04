@@ -1,11 +1,11 @@
 ---
 title: Diagrams
-description: 
+description: ''
 published: true
-date: 2023-02-26T22:53:48.473Z
-tags: 
+date: '2023-02-26T22:53:48.473Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-26T22:53:42.177Z
+dateCreated: '2023-02-26T22:53:42.177Z'
 ---
 
  VWRAP services high level message flow (preliminary diagram draft)
@@ -104,4 +104,5 @@ Looking forward to constructive comments.
 ---
 
 *The content of this page was last updated on 2011-04-08. It was migrated from the old Trac wiki on 2023-02-26.*
+
 

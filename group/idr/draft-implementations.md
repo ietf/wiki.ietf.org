@@ -1,11 +1,11 @@
 ---
 title: BGP Yang Model Implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T20:28:13.832Z
-tags: 
+date: '2023-03-13T20:28:13.832Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T20:28:09.415Z
+dateCreated: '2023-03-13T20:28:09.415Z'
 ---
 
 # BGP Yang Model Implementations

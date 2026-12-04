@@ -2,14 +2,14 @@
 title: DNSSD WG - Extensions for Scalable DNS Service Discovery
 description: Wiki for DNSSD WG
 published: true
-date: 2025-08-04T18:22:37.847Z
-tags: 
+date: '2026-12-04T01:21:28.739Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-07T00:02:07.922Z
+dateCreated: '2022-12-07T00:02:07.922Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the DNS Service Discovery WG Wiki
 
 

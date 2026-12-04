@@ -1,11 +1,12 @@
 ---
 title: IETF 127 Hackathon
-description: 
+description: ''
 published: true
-date: 2026-11-18T01:07:05.356Z
-tags: hackathon
+date: '2026-11-18T01:07:07.215Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2026-04-06T19:09:13.171Z
+dateCreated: '2026-04-06T19:09:13.171Z'
 ---
 
 The Internet Engineering Task Force (IETF) is holding a hackathon to encourage developers and subject matter experts to discuss, collaborate, and develop utilities, ideas, sample code, and solutions that show practical implementations of IETF standards.
@@ -1796,3 +1797,4 @@ project description
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+

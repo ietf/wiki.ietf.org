@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Interface
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:28:05.083Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:28:03.781Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -27,3 +27,4 @@ Input and output parameters are defined by their name and type.
 A `?` signals an optional parameter.
 
 `
+

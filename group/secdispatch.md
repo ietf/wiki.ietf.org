@@ -1,15 +1,15 @@
 ---
 title: SECDISPATCH WG - Security Dispatch
-description: 
+description: ''
 published: true
-date: 2026-08-28T21:41:14.024Z
-tags: 
+date: '2026-12-04T01:21:45.839Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T22:56:10.700Z
+dateCreated: '2022-12-21T22:56:10.700Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group. See the [DISPATCH Wiki](/en/group/dispatch) for continuing work.
-{.is-danger}
 # Secdispatch Wiki 
 *Guidelines for effective participation in the Secdispatch working group*
 
@@ -69,3 +69,4 @@ Please remember to put page numbers on your slides!
 &nbsp;
 &nbsp;
 &nbsp;
+

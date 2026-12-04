@@ -1,15 +1,18 @@
 ---
-title: IETF/IEEE Coordination 
-description: 
+title: IETF/IEEE Coordination
+description: ''
 published: true
-date: 2025-08-04T19:38:14.841Z
-tags: iab, ietf, ieee
+date: '2026-12-04T01:21:38.688Z'
+tags:
+  - iab
+  - ietf
+  - ieee
 editor: markdown
-dateCreated: 2023-01-18T19:31:39.159Z
+dateCreated: '2023-01-18T19:31:39.159Z'
 ---
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 
 # IETF / IEEE 802 coordination chairs’ guide
 
@@ -70,3 +73,4 @@ Continue to refine the agenda over the months as new issues may emerge. Ideally,
 A wiki is used to publish the logistics and agenda and to collect a list of participants. It should be initiated a couple of months before the meeting.
 
 *This wiki content was moved on January 18, 2023*
+

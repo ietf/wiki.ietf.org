@@ -1,15 +1,17 @@
 ---
 title: Groups
-description: A guide to find wikis for working groups, teams, directorates, and other groups.
+description: >-
+  A guide to find wikis for working groups, teams, directorates, and other
+  groups.
 published: true
-date: 2026-07-07T07:23:54.131Z
-tags: 
+date: '2026-12-04T01:21:25.168Z'
+tags: []
 editor: markdown
-dateCreated: 2021-06-16T01:22:07.753Z
+dateCreated: '2021-06-16T01:22:07.753Z'
 ---
 
+> [!WARNING]
 > Please contact support@ietf.org if you would like to create a page for your Working Group or Research Group
-{.is-warning}
 
 **NOTE: Not all groups maintain pages on `wiki.ietf.org`** 
 
@@ -17,8 +19,8 @@ The URLs for wiki pages of specific groups, if they exist, generally follow the 
 
 Wiki pages for any particular group are linked from the "About" tab on their IETF Datatracker page. For example the IESG wiki page is linked from: https://datatracker.ietf.org/group/iesg/about/
 
+> [!NOTE]
 > The links below are provided as assistance to find wiki pages for particular groups but are not intended to be comprehensive.
-{.is-info}
 
 
 # Leadership groups
@@ -67,3 +69,4 @@ IETF Directorates, comprised of experienced IETF participants, often serve as ad
 
 ## [IETF Administration LLC](/group/llc/)
 This contains information about projects undertaken by the IETF Administration LLC.
+

@@ -1,11 +1,11 @@
 ---
 title: catalog zones
-description: 
+description: ''
 published: true
-date: 2023-03-20T04:50:47.466Z
-tags: 
+date: '2023-03-20T04:50:47.466Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-20T04:50:42.222Z
+dateCreated: '2023-03-20T04:50:42.222Z'
 ---
 
 |       VM      |           IPv6           | (outside) IPv4 | (inside) IPv4 | implementation | producing |      consuming      |

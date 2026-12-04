@@ -1,15 +1,15 @@
 ---
 title: CFRG RG - Crypto Forum Research Group
-description: 
+description: ''
 published: true
-date: 2026-01-01T06:44:56.235Z
-tags: 
+date: '2026-12-04T01:21:27.132Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-03T16:38:41.760Z
+dateCreated: '2022-11-03T16:38:41.760Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success }
 
 
 # Crypto Forum Research Group

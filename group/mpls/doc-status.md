@@ -2,10 +2,10 @@
 title: MPLS WG Document Statuses
 description: Shows the queues for document processing
 published: true
-date: 2026-12-03T22:34:22.434Z
-tags: 
+date: '2026-12-03T22:34:23.787Z'
+tags: []
 editor: markdown
-dateCreated: 2023-11-20T17:40:21.250Z
+dateCreated: '2023-11-20T17:40:21.250Z'
 ---
 
 # MPLS WG Document Status
@@ -77,3 +77,4 @@ Working group last calls may succeed or fail. In the case of failure, the docume
 ## Post Working Group Last Call
 
 Refer to https://datatracker.ietf.org/wg/mpls/documents/ for all MPLS working group documents.
+

@@ -1,11 +1,11 @@
 ---
 title: IAB - Internet Architecture Board Wiki
-description: 
+description: ''
 published: true
-date: 2026-10-27T18:12:04.517Z
-tags: 
+date: '2026-10-27T18:12:05.871Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-26T03:27:32.408Z
+dateCreated: '2023-01-26T03:27:32.408Z'
 ---
 
 # Welcome to the IAB public wiki

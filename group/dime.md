@@ -2,14 +2,14 @@
 title: DIME WG - Diameter Maintenance and Extensions
 description: Wiki for DIME WG
 published: true
-date: 2025-08-04T18:52:03.978Z
-tags: 
+date: '2026-12-04T01:21:28.396Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-06T18:17:19.193Z
+dateCreated: '2022-12-06T18:17:19.193Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # Dime Wiki
 This page contains the Wiki's maintained by the IETF DIME working group. Here we try to keep track of document status regarding WG Last Calls, comments and alike.

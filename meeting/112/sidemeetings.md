@@ -1,11 +1,11 @@
 ---
 title: IETF 112 Side Meetings
-description: 
+description: ''
 published: true
-date: 2023-03-17T23:13:38.375Z
-tags: 
+date: '2023-03-17T23:13:38.375Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-17T23:13:33.760Z
+dateCreated: '2023-03-17T23:13:33.760Z'
 ---
 
 # Public Side Meetings at IETF 112

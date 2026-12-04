@@ -2,14 +2,14 @@
 title: SECDIR - Security Directorate
 description: IETF Security Directorate wiki
 published: true
-date: 2025-08-04T18:48:29.808Z
-tags: 
+date: '2026-12-04T01:21:45.612Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-09T15:33:28.633Z
+dateCreated: '2022-11-09T15:33:28.633Z'
 ---
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 
 
 

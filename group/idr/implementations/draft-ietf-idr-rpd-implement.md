@@ -1,11 +1,11 @@
 ---
-title: draft-ietf-idr-rpd implementation report 
+title: draft-ietf-idr-rpd implementation report
 description: draft-ietf-idr-rpd implementations
 published: true
-date: 2025-07-11T20:44:24.362Z
-tags: 
+date: '2025-07-11T20:44:25.558Z'
+tags: []
 editor: markdown
-dateCreated: 2025-07-11T20:44:24.362Z
+dateCreated: '2025-07-11T20:44:24.362Z'
 ---
 
 

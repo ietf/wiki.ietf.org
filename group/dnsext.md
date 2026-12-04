@@ -1,15 +1,15 @@
 ---
 title: DNSEXT WG (Concluded)
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:55:51.171Z
-tags: 
+date: '2026-12-04T01:21:29.043Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-24T00:41:18.968Z
+dateCreated: '2023-01-24T00:41:18.968Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # DNS Extensions Working Group 
 This is the DNS Extensions (DNSEXT) WG wiki.
 

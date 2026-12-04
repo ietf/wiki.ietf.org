@@ -1,11 +1,13 @@
 ---
 title: Applied Networking Research Prize (ANRP)
-description: 
+description: ''
 published: true
-date: 2025-01-06T22:57:47.192Z
-tags: irtf, anrp
+date: '2025-01-06T22:57:50.291Z'
+tags:
+  - irtf
+  - anrp
 editor: markdown
-dateCreated: 2023-02-27T17:29:10.492Z
+dateCreated: '2023-02-27T17:29:10.492Z'
 ---
 
 # Applied Networking Research Prize (ANRP) 
@@ -67,4 +69,5 @@ A typical timeline for the nomination and award process is as follows:
 * After IETF
   * Follow-up with winners -- thanks for attending, etc.
   * Follow-up with Greg Wood to ensure blog post is written
+
 

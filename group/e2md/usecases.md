@@ -1,11 +1,11 @@
 ---
 title: Use Cases
-description: 
+description: ''
 published: true
-date: 2023-02-26T23:49:15.744Z
-tags: 
+date: '2023-02-26T23:49:15.744Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-26T23:49:10.747Z
+dateCreated: '2023-02-26T23:49:10.747Z'
 ---
 
 # The following Use Cases have been proposed so far:

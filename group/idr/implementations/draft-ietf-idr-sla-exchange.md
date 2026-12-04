@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-sla-exchange implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:29:36.103Z
-tags: 
+date: '2023-03-13T07:29:36.103Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:29:30.379Z
+dateCreated: '2023-03-13T07:29:30.379Z'
 ---
 
 # Implementation report for Implementations and interoperability

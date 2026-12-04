@@ -1,11 +1,11 @@
 ---
 title: IESG Reorg Messages
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:05:55.835Z
-tags: 
+date: '2023-02-19T20:05:55.835Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:05:51.454Z
+dateCreated: '2023-02-19T20:05:51.454Z'
 ---
 
 # 2015-02-10 Message on the operations of affected areas
@@ -68,3 +68,4 @@ The Transport ADs will continue discussions with the community about the work lo
 ---
 
 *The content of this page was last updated on 2015-02-12. It was migrated from the old Trac wiki on 2023-02-17.*
+

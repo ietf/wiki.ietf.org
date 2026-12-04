@@ -1,11 +1,11 @@
 ---
 title: Generic and Common Textual Conventions (TCs)
-description: 
+description: ''
 published: true
-date: 2022-12-20T00:52:37.200Z
-tags: 
+date: '2022-12-20T00:52:37.200Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T00:52:32.480Z
+dateCreated: '2022-12-20T00:52:32.480Z'
 ---
 
 # Generic and Common Textual Conventions (TCs)

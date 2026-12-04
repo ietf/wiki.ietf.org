@@ -1,11 +1,11 @@
 ---
 title: Implementation report for draft-ietf-idr-flowspec-redirect-ip
-description: 
+description: ''
 published: true
-date: 2026-03-02T17:14:15.079Z
-tags: 
+date: '2026-03-02T17:14:17.066Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-29T05:50:50.566Z
+dateCreated: '2023-03-29T05:50:50.566Z'
 ---
 
 # draft-ietf-idr-flowspec-redirect-ip Implementations
@@ -85,3 +85,4 @@ Section| Description | HPE/Juniper | Huawei | Arrcus | Nokia |
 | 2.2 | Multiple communities ECMP load sharing | Implemented | Not Implemented | Not Implemented | Not Implemented | 
 | 2.2 | Redirect-to-IP in Redirect-to-VRF | Implemented | Not Implemented | Not Implemented | Not Implemented | 
 {dense}
+

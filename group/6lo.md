@@ -1,15 +1,15 @@
 ---
 title: 6lo WG - IPv6 over Networks of Resource-constrained Nodes
-description: 
+description: ''
 published: true
-date: 2026-11-03T06:13:55.657Z
-tags: 
+date: '2026-12-04T01:21:25.028Z'
+tags: []
 editor: markdown
-dateCreated: 2022-07-23T19:47:28.584Z
+dateCreated: '2022-07-23T19:47:28.584Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 
 
 # Welcome to the 6LO Working Group
@@ -66,3 +66,4 @@ TBD
 ---
 
 *The content of this page was last updated on 2015-11-12. It was migrated from the old Trac wiki in 2022.*
+

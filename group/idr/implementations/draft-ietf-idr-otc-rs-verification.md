@@ -1,11 +1,11 @@
 ---
 title: Implementation Page on report ondraft-ietf-idr-otc-rs-verification
-description: draft-ietf-idr-otc-rs-verification implementations 
+description: 'draft-ietf-idr-otc-rs-verification implementations '
 published: true
-date: 2026-11-20T14:57:28.966Z
-tags: 
+date: '2026-11-20T14:57:30.249Z'
+tags: []
 editor: markdown
-dateCreated: 2026-11-20T14:57:28.966Z
+dateCreated: '2026-11-20T14:57:28.966Z'
 ---
 
 # implementation report
@@ -25,3 +25,4 @@ Note: The implementers indicated the fix is short (less than 5 lines).
 
 ###OpenBGPD 
 - OpenBGPD (Claudio) already informed of the same, as noted in Sue's shepherd notes. 
+

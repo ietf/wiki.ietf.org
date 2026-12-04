@@ -2,14 +2,14 @@
 title: ALLDISPATCH
 description: Experiment at IETF 119/120
 published: true
-date: 2025-07-19T09:45:36.206Z
-tags: 
+date: '2026-12-04T01:21:25.862Z'
+tags: []
 editor: markdown
-dateCreated: 2023-12-15T22:08:41.992Z
+dateCreated: '2023-12-15T22:08:41.992Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded Working Group.
-{.is-danger}
 
 
 **NOTE**: The ALLDISPATCH experiment has concluded. Individual area dispatch groups ([DISPATCH](https://datatracker.ietf.org/wg/dispatch/about/), [SECDISPATCH](https://datatracker.ietf.org/wg/secdispatch/about/), [GENDISPATCH](https://datatracker.ietf.org/wg/gendispatch/about/), etc.) will meet at IETF 122 and subsequently.
@@ -83,3 +83,4 @@ There are subjective criteria for consideration at the conclusion of the ALLDISP
 3.  What is the response to post-meeting survey questions about conflicts and the ALLDISPATCH session itself?
     
 4.  Did the work presented receive feedback of quality equal to or better than might have been received at an area-specific dispatch meeting?
+

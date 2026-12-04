@@ -1,11 +1,11 @@
 ---
 title: Formal Languages - Augmented Packet Header Diagrams
-description: 
+description: ''
 published: true
-date: 2023-03-16T00:40:05.336Z
-tags: 
+date: '2023-03-16T00:40:05.336Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-16T00:40:01.081Z
+dateCreated: '2023-03-16T00:40:01.081Z'
 ---
 
 # Augmented Packet Header Diagrams

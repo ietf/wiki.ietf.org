@@ -1,11 +1,11 @@
 ---
 title: Preparing the Ballot Writeup
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:53:47.728Z
-tags: 
+date: '2023-02-19T20:53:47.728Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:52:41.885Z
+dateCreated: '2023-02-19T20:52:41.885Z'
 ---
 
 # Preparing the Ballot Writeup

@@ -1,11 +1,11 @@
 ---
 title: IPsecME charter
-description: 
+description: ''
 published: true
-date: 2022-12-16T00:37:19.729Z
-tags: 
+date: '2022-12-16T00:37:19.729Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-16T00:37:14.740Z
+dateCreated: '2022-12-16T00:37:14.740Z'
 ---
 
 # IPsecME charter

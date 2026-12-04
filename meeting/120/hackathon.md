@@ -1,11 +1,11 @@
 ---
 title: IETF 120 Hackathon
-description: 
+description: ''
 published: true
-date: 2024-10-29T08:23:54.203Z
-tags: 
+date: '2024-10-29T08:23:57.904Z'
+tags: []
 editor: markdown
-dateCreated: 2024-04-10T22:34:18.739Z
+dateCreated: '2024-04-10T22:34:18.739Z'
 ---
 
 # IETF 120 Hackathon
@@ -705,4 +705,5 @@ project description
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+
 

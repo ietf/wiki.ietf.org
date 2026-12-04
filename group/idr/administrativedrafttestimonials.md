@@ -1,11 +1,11 @@
 ---
 title: Testimonies why IDR administrative drafts are needed
-description: 
+description: ''
 published: true
-date: 2023-03-13T20:36:25.678Z
-tags: 
+date: '2023-03-13T20:36:25.678Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T20:36:21.661Z
+dateCreated: '2023-03-13T20:36:21.661Z'
 ---
 
 # Testimonies why IDR administrative drafts are needed

@@ -1,11 +1,11 @@
 ---
 title: IESG & ISOC
-description: 
+description: ''
 published: true
-date: 2023-02-20T19:29:39.280Z
-tags: 
+date: '2023-02-20T19:29:39.280Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T19:29:35.094Z
+dateCreated: '2023-02-20T19:29:35.094Z'
 ---
 
  ISOC ([The Internet Society](http://www.isoc.org/)) is often described as the IETF's legal umbrella. ISOC's Board of Directors has to formally accept (not 'approve') IETF process documents, and then IETF office-holders are covered by ISOC's Directors and Officers liability insurance. Also, the ISOC Board is the final step in the IETF appeals process, and the ISOC President appoints the Chair of the IETF Nominating Committee.

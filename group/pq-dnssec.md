@@ -2,14 +2,14 @@
 title: PQ DNSSEC Research
 description: Wiki page for the pq-dnssec@ietf.org non-wg mailing list
 published: true
-date: 2026-08-04T16:57:24.489Z
-tags: 
+date: '2026-12-04T01:21:44.426Z'
+tags: []
 editor: markdown
-dateCreated: 2024-10-15T13:50:25.960Z
+dateCreated: '2024-10-15T13:50:25.960Z'
 ---
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 
 This wiki page is designated to collecting information relevant to the non-wg mailing list pq-dnssec@ietf.org ([mailman](https://mailman3.ietf.org/mailman3/lists/pq-dnssec.ietf.org/)) on post-quantum DNSSEC research.
 
@@ -188,3 +188,4 @@ We briefly discussed some of the concerns that Colin (IRTF Chair) has voiced ear
 - The expected run-time of the proposed RG (which might be significantly shorter than the typical WG).
 
 After some discussion, we have arrived at a different approach: we'll create a non-WG mailing list at the IETF, do work in side meetings, and start tackling work as we see fit. The idea is that later, after a few meetings, we can evaluate the work that has taken place and see if it looks like an RG, or more like a WG (or neither).
+

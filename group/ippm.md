@@ -1,15 +1,15 @@
 ---
-title: IPPM WG - IP Performance Metrics 
-description: 
+title: IPPM WG - IP Performance Metrics
+description: ''
 published: true
-date: 2026-11-04T18:33:52.615Z
-tags: 
+date: '2026-12-04T01:21:39.126Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-16T00:07:54.496Z
+dateCreated: '2022-12-16T00:07:54.496Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group. 
-{.is-danger}
 
 # IPPM WG Wiki
 

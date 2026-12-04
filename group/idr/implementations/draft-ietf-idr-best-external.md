@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-best-external implementations
-description: 
+description: ''
 published: true
-date: 2026-08-22T20:06:22.254Z
-tags: 
+date: '2026-08-22T20:06:23.562Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:24:48.461Z
+dateCreated: '2023-03-13T07:24:48.461Z'
 ---
 
  draft-ietf-idr-best-external

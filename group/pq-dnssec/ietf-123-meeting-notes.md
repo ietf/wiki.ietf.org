@@ -1,11 +1,11 @@
 ---
 title: IETF 123 PQ DNSSEC Side Meeting notes
-description: 
+description: ''
 published: true
-date: 2025-08-12T11:17:41.902Z
-tags: 
+date: '2025-08-12T11:17:43.041Z'
+tags: []
 editor: markdown
-dateCreated: 2025-07-24T08:27:06.307Z
+dateCreated: '2025-07-24T08:27:06.307Z'
 ---
 
 # IETF 123 PQ DNSSEC Side Meeting notes
@@ -49,3 +49,4 @@ Presented by Joe Harvey (Verisign), [slides here](https://github.com/IQTF/pq-dns
 - Keep MTL mode in mind
 - next steps: continue discussion on low-impact algorithm; analyze resource consumption attacks; then select algorithm
 - Q&A: Swapneel Sheth asked if the group is OK with pursuing this strategy, e.g., by writing a draft; several thumbs-ups and no objections
+

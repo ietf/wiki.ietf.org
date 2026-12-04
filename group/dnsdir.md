@@ -1,15 +1,17 @@
 ---
 title: DNS Directorate
-description: DNS directorate reviewers assist Area Directors, Working Group chairs, and document authors with documents containing DNS-related content.
+description: >-
+  DNS directorate reviewers assist Area Directors, Working Group chairs, and
+  document authors with documents containing DNS-related content.
 published: true
-date: 2026-11-27T07:57:19.221Z
-tags: 
+date: '2026-12-04T01:21:27.865Z'
+tags: []
 editor: markdown
-dateCreated: 2022-09-09T06:48:33.347Z
+dateCreated: '2022-09-09T06:48:33.347Z'
 ---
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 # Charter
 
 DNS directorate reviewers assist Area Directors, Working Group chairs, and document authors with documents containing DNS-related content.
@@ -72,3 +74,4 @@ IETF drafts. Comments that are not addressed in IETF Last Call may be included i
 during the IESG review.  Document editors and WG chairs should treat these comments 
 just like any other Last Call comments. 
 ```
+

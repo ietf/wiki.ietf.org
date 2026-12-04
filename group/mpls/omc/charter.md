@@ -1,11 +1,11 @@
 ---
 title: Open MNA Calls charter, posted 2023-04-28
-description: 
+description: ''
 published: true
-date: 2023-04-29T08:52:42.000Z
-tags: 
+date: '2023-04-29T08:52:42.000Z'
+tags: []
 editor: markdown
-dateCreated: 2023-04-29T08:48:49.361Z
+dateCreated: '2023-04-29T08:48:49.361Z'
 ---
 
 # Open MNA Calls Charter ( 2023-04-28)
@@ -28,3 +28,4 @@ dateCreated: 2023-04-29T08:48:49.361Z
      MPLS working group on the working group mailing list.
    - Open MNA Call notes (including a list of participants) will be
      sent to the MPLS WG mailing list following each call.
+

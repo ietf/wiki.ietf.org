@@ -1,11 +1,11 @@
 ---
 title: Exception Times Table
-description: 
+description: ''
 published: true
-date: 2023-02-20T19:00:04.041Z
-tags: 
+date: '2023-02-20T19:00:04.041Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T19:00:00.396Z
+dateCreated: '2023-02-20T19:00:00.396Z'
 ---
 
  The IESG has some target times for cases where all goes smoothly (see [PublishPath](/group/iesg/publishpath)).

@@ -1,15 +1,15 @@
 ---
 title: UTA WG - Using TLS in Applications
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:34:37.438Z
-tags: 
+date: '2026-12-04T01:21:48.574Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T22:16:25.626Z
+dateCreated: '2022-12-21T22:16:25.626Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Using TLS in Applications WG Wiki 
 - [AcronymList](/group/uta/AcronymList) - A list of commonly used acronyms
 # Protocol-specific information

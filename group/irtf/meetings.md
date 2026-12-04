@@ -2,10 +2,10 @@
 title: IRTF Research Group Meetings
 description: Meetings of IRTF Research Groups
 published: true
-date: 2026-11-24T17:46:55.343Z
-tags: 
+date: '2026-11-24T17:47:55.721Z'
+tags: []
 editor: markdown
-dateCreated: 2026-11-24T17:46:55.343Z
+dateCreated: '2026-11-24T17:46:55.343Z'
 ---
 
 # Header

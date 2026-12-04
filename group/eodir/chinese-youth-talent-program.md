@@ -1,11 +1,11 @@
 ---
 title: Chinese Youth Talent Program
-description: 
+description: ''
 published: true
-date: 2026-07-07T06:46:23.718Z
-tags: 
+date: '2026-07-07T06:46:25.064Z'
+tags: []
 editor: markdown
-dateCreated: 2026-04-13T07:33:09.519Z
+dateCreated: '2026-04-13T07:33:09.519Z'
 ---
 
 # Chinese Youth Talent Program
@@ -88,4 +88,5 @@ We sincerely hope that the success of the CYTP will inspire other countries and 
 
 
 Note1: The Chinese Youth Talent Program (CYTP) is supported by a consortium of organizations including China Internet Network Information Center (CNNIC), Tsinghua University, Internet Society of China, China Communications Standards Association (CCSA), Huawei Technologies Co., Ltd and ZTE Corporation.
+
 

@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Protocols/APIs for conveying Reference Values
-description: 
+description: ''
 published: true
-date: 2025-04-09T14:09:22.819Z
-tags: 
+date: '2025-04-09T14:09:26.015Z'
+tags: []
 editor: markdown
-dateCreated: 2024-11-11T12:59:46.791Z
+dateCreated: '2024-11-11T12:59:46.791Z'
 ---
 
 # Protocols for Conveying Endorsements and Reference Values

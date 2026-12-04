@@ -2,10 +2,10 @@
 title: TEAS WG - Traffic Engineering Architecture And Signaling
 description: TEAS Working Group Wiki
 published: true
-date: 2026-11-25T17:51:25.997Z
-tags: 
+date: '2026-11-25T17:51:27.397Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-03T07:21:34.351Z
+dateCreated: '2022-11-03T07:21:34.351Z'
 ---
 
 > This page is related to an active IETF Working Group.
@@ -82,3 +82,4 @@ Occurs every Friday effective Friday, April 10, 2026 until Friday, July 10, 2026
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/rKBp5UeAAJQUrFJ6lTYH79lT8qA/)
 - [Add to Calendar](https://ietf.webex.com/ietf/j.php?MTID=mafd0125e9d7ab3f06e5e40252640da14)
 - [Join Meeting](https://ietf.webex.com/ietf/j.php?MTID=mb1be6c84c6dd2f2e93d36ccbf9b59d73)
+

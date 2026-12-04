@@ -2,10 +2,10 @@
 title: IRTF Meeting Report for IETF-127
 description: IRTF Research Group Meetings at IETF-127 in San Francisco
 published: true
-date: 2026-11-24T17:52:59.479Z
-tags: 
+date: '2026-11-24T17:53:01.074Z'
+tags: []
 editor: markdown
-dateCreated: 2026-11-24T17:47:53.387Z
+dateCreated: '2026-11-24T17:47:53.387Z'
 ---
 
 # IRTF Activities at IETF-127
@@ -363,3 +363,4 @@ A recurring theme was that important failures occur at boundaries: between multi
 ### Recordings
 
 [Video 1](https://youtu.be/0IGyCGou1tk)
+

@@ -1,11 +1,11 @@
 ---
-title: Implementation report for draft-ietf-idr-next-next-hop 
+title: Implementation report for draft-ietf-idr-next-next-hop
 description: Implementations draft-ietf-idr-next-next-hop
 published: true
-date: 2026-08-22T20:01:27.982Z
-tags: 
+date: '2026-08-22T20:01:29.246Z'
+tags: []
 editor: markdown
-dateCreated: 2026-08-22T20:01:27.982Z
+dateCreated: '2026-08-22T20:01:27.982Z'
 ---
 
 # draft-draft-ietf-idr-next-next-hop-nodes 
@@ -16,3 +16,4 @@ dateCreated: 2026-08-22T20:01:27.982Z
    by HPE Networking Juniper and New H3C Technologies.  Interoperation
    tests between both implementations were successfully conducted in
    2024.
+

@@ -1,11 +1,11 @@
 ---
 title: 6MAN WG - IPv6 Maintenance
-description: 
+description: ''
 published: true
-date: 2026-08-20T20:42:24.865Z
-tags: 
+date: '2026-08-20T20:42:26.207Z'
+tags: []
 editor: markdown
-dateCreated: 2022-07-23T20:36:36.339Z
+dateCreated: '2022-07-23T20:36:36.339Z'
 ---
 
 - > This page is related to an active IETF Working Group.
@@ -47,3 +47,4 @@ This consensus is being verified on the mailing list. There was consensus in the
 ---
 
 *The content of this page was last updated on 2016-07-26. It was migrated from the old Trac wiki in 2022.*
+

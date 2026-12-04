@@ -1,11 +1,11 @@
 ---
 title: IX-RS Section 2.3.2
-description: 
+description: ''
 published: true
-date: 2023-03-13T05:21:18.606Z
-tags: 
+date: '2023-03-13T05:21:18.606Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T05:21:13.500Z
+dateCreated: '2023-03-13T05:21:13.500Z'
 ---
 
 # Section 2.3 - Per-Client Policy Control in Multilateral Interconnection
@@ -58,3 +58,4 @@ Functionality: A route server SHOULD implement one of the methods described in
 ---
 
 *The content of this page was last updated on 2015-08-24. It was migrated from the old Trac wiki on 2023-03-12.*
+

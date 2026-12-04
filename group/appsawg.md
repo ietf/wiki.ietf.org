@@ -1,15 +1,17 @@
 ---
 title: APPSAWG WG (Concluded) - ART Area General Applications Working Group
-description: This is used for recording things related to the Applications Area Working Group (appsawg) specifically, and the Applications Area in general.
+description: >-
+  This is used for recording things related to the Applications Area Working
+  Group (appsawg) specifically, and the Applications Area in general.
 published: true
-date: 2025-08-04T18:54:21.519Z
-tags: 
+date: '2026-12-04T01:21:26.043Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-05T14:29:53.448Z
+dateCreated: '2022-11-05T14:29:53.448Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Applications Area Working Group Wiki
 This is used for recording things related to the Applications Area Working Group (appsawg) specifically, and the Applications Area in general.
 
@@ -189,3 +191,4 @@ Reviewers:
 ---
 
 *The content of this page was last updated on 2015-01-20. It was migrated from the old Trac wiki on 2023-01-12.*
+

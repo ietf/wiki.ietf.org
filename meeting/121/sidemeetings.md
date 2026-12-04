@@ -1,11 +1,11 @@
 ---
 title: Side Meetings at IETF 121
-description: 
+description: ''
 published: true
-date: 2025-05-30T00:23:13.461Z
-tags: 
+date: '2026-12-04T01:21:52.393Z'
+tags: []
 editor: markdown
-dateCreated: 2024-10-10T17:47:50.536Z
+dateCreated: '2024-10-10T17:47:50.536Z'
 ---
 
 
@@ -39,8 +39,8 @@ This wiki page is used to book the side meeting rooms and share details of the t
 
 * Side meeting dates and times should be listed in Dublin local time, UTC. For help converting time zones, please use a tool like [Time Zone Converter](https://www.timeanddate.com/worldclock/converter.html). Please note that Ireland will end Daylight Savings hours in October.
 
+> [!NOTE]
 > During the week of October 28, some breakfast and lunch slots will be unblocked if those rooms are not needed for other meetings.
-{.is-info}
 
 
 # Audio/visual provision for remote participation
@@ -326,3 +326,4 @@ Location: Second Floor
 | 12:00-12:30 |                       |  **NOT AVAILABLE** |  
 | 12:30-13:00 |                       |  **NOT AVAILABLE** |    
 {.dense}
+

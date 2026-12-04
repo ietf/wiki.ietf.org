@@ -1,15 +1,16 @@
 ---
 title: DetNet WG - Deterministic Networks
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:21:12.275Z
-tags: ietf rtg
+date: '2026-12-04T01:21:29.444Z'
+tags:
+  - ietf-rtg
 editor: markdown
-dateCreated: 2023-04-14T13:00:49.534Z
+dateCreated: '2023-04-14T13:00:49.534Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the IETF DetNet WG Wiki
 
 This Wiki contains additional information for the IETF DetNet working group.

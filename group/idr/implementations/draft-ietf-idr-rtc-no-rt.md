@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-rtc-no-rt implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:10:37.738Z
-tags: 
+date: '2023-03-13T07:10:37.738Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:10:32.662Z
+dateCreated: '2023-03-13T07:10:32.662Z'
 ---
 
 # draft-ietf-idr-rtc-no-rt implementations

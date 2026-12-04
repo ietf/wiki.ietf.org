@@ -1,15 +1,15 @@
 ---
 title: JOSE WG - Javascript Object Signing and Encryption
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:27:55.932Z
-tags: 
+date: '2026-12-04T01:21:40.789Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-09T22:29:48.123Z
+dateCreated: '2023-01-09T22:29:48.123Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # JOSE
 ## Current Implementations
 - NimbuDS: https://bitbucket.org/nimbusds/nimbus-jose-jwt/wiki/Home

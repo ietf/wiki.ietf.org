@@ -1,11 +1,12 @@
 ---
 title: PKNG (Concluded) Public Key Next-Generation Research Group
-description: 
+description: ''
 published: true
-date: 2023-03-03T22:45:15.492Z
-tags: irtf
+date: '2023-03-03T22:45:15.492Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-03-03T22:45:11.518Z
+dateCreated: '2023-03-03T22:45:11.518Z'
 ---
 
 # Public Key Next-Generation Research Group (PKNG) (Concluded)
@@ -34,3 +35,4 @@ The RG will work in a positive mode, namely listing the desired features. It wil
 ### We Are Doing Research, Not Engineering 
 
 Engineering is all about tradeoffs and optimizing. This RG is doing research that might end up being used in engineering exercises, but is not doing engineering itself. Thus, we are not deciding which of the desired features are "more useful" or "too hard to implement" and so on.
+

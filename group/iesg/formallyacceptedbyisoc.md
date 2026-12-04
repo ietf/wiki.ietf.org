@@ -1,11 +1,12 @@
 ---
 title: Formally Accepted by ISOC
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:37:43.641Z
-tags: iesg
+date: '2022-11-29T19:37:43.641Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-07T14:52:59.589Z
+dateCreated: '2022-09-07T14:52:59.589Z'
 ---
 
 # Process BCPs Formally Accepted by ISOC Board 
@@ -45,5 +46,6 @@ dateCreated: 2022-09-07T14:52:59.589Z
 [RFC4371]  Carpenter, B. and L. Lynch, "BCP 101 Update for IPR Trust", BCP 101, RFC 4371, January 2006.
 
 [RFC4748]  S. Bradner, Ed., "RFC 3978 Update to Recognize the  IETF Trust", BCP 78, RFC 4748, October 2006.
+
 
 

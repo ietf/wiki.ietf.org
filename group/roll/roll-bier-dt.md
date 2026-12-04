@@ -1,11 +1,11 @@
 ---
 title: Design team for bitstring addressing in RPL/ROLL
-description: 
+description: ''
 published: true
-date: 2022-12-21T04:40:50.741Z
-tags: 
+date: '2022-12-21T04:40:50.741Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T04:40:47.633Z
+dateCreated: '2022-12-21T04:40:47.633Z'
 ---
 
 # Design team for bitstring addressing in RPL/ROLL

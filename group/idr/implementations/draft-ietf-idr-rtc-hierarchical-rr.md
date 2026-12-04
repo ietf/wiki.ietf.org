@@ -2,10 +2,10 @@
 title: Implmentation report for draft-ietf-idr-rtc-hierarchical-rr
 description: draft-ietf-idr-rtc-hierarchical-rr implementations
 published: true
-date: 2026-09-02T02:11:53.526Z
-tags: 
+date: '2026-12-04T01:21:34.114Z'
+tags: []
 editor: markdown
-dateCreated: 2026-08-28T13:30:51.594Z
+dateCreated: '2026-08-28T13:30:51.594Z'
 ---
 
 # draft-ietf-idr-rtc-hierarchical-rr
@@ -39,13 +39,13 @@ bgp addpath-tx-bestpath-per-AS commands under the RTC address family daemon conf
 
 
 ### Allowing Duplicated CLUSTER_ID (section 3.2) 
+> [!NOTE]
 >    As the RT-Constrain route may be ignored due to 
 >    duplicated CLUSTER_ID in the CLUSTER_LIST
 >    of the received BGP Update, one knob can be introduced to control
 >    whether CLUSTER_ID duplication is allowed or not, and the times of
 >    duplication of any CLUSTER_ID allowed in the received CLUSTER_LIST
 >    can be configurable.
-{.is-info}
 
    
 #### Huawei 
@@ -56,4 +56,5 @@ peer xxxx allow-cluster-loop
 
 
  
+
 

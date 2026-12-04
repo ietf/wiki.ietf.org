@@ -1,11 +1,11 @@
 ---
-title: draft-ietf-idr-wide-bgp-communities Implementation Report for IDR 
+title: draft-ietf-idr-wide-bgp-communities Implementation Report for IDR
 description: draft-ietf-idr-wide-bgp-communities
 published: true
-date: 2025-07-11T20:41:58.728Z
-tags: 
+date: '2025-07-11T20:41:59.969Z'
+tags: []
 editor: markdown
-dateCreated: 2025-07-11T20:41:58.728Z
+dateCreated: '2025-07-11T20:41:58.728Z'
 ---
 
 # draft-ietf-idr-wide-communities Implementation Report
@@ -83,3 +83,4 @@ N4: [draft-ietf-idr-rpd-15](https://datatracker.ietf.org/doc/draft-ietf-idr-rpd/
 |---|---|---|---|
 | MATCH AND SET ATTR |	[draft-ietf-idr-rpd-15](https://datatracker.ietf.org/doc/draft-ietf-idr-rpd/) |	Target, Exclude, Parameter | RouteAttr_ (T), MED change (P), ASPath (P) |
 | MATCH AND do not advertise | [draft-ietf-idr-rpd-15](https://datatracker.ietf.org/doc/draft-ietf-idr-rpd/) | Target, Exclude, Parameter |	none | 
+

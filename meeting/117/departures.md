@@ -1,11 +1,12 @@
 ---
 title: IETF 117 Departure Coordination
-description: 
+description: ''
 published: true
-date: 2023-05-12T15:01:39.559Z
-tags: meeting information
+date: '2026-12-04T01:21:51.464Z'
+tags:
+  - meeting-information
 editor: markdown
-dateCreated: 2023-05-12T15:01:33.414Z
+dateCreated: '2023-05-12T15:01:33.414Z'
 ---
 
 # IETF 117 Departure Coordination

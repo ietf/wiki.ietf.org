@@ -1,11 +1,11 @@
 ---
 title: IETF 125 Hackathon
-description: 
+description: ''
 published: true
-date: 2026-07-17T21:03:57.837Z
-tags: 
+date: '2026-07-17T21:03:59.869Z'
+tags: []
 editor: markdown
-dateCreated: 2025-09-22T19:36:14.882Z
+dateCreated: '2025-09-22T19:36:14.882Z'
 ---
 
 The Internet Engineering Task Force (IETF) is holding a hackathon to encourage developers and subject matter experts to discuss, collaborate, and develop utilities, ideas, sample code, and solutions that show practical implementations of IETF standards.
@@ -1270,3 +1270,4 @@ https://github.com/Lance-Bai/fhe_processor.git
   
 - **Repository**
   https://github.com/NLnetLabs/unbound/
+

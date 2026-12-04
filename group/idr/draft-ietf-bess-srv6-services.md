@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-bess-srv6-services
-description: 
+description: ''
 published: true
-date: 2024-04-26T11:43:01.440Z
-tags: 
+date: '2024-04-26T11:43:04.228Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-15T05:37:46.928Z
+dateCreated: '2023-02-15T05:37:46.928Z'
 ---
 
 ## Review for draft-ietf-bess-srv6-services

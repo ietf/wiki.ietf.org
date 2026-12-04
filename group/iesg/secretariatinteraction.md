@@ -1,11 +1,11 @@
 ---
 title: Secretariat Interaction
-description: 
+description: ''
 published: true
-date: 2023-02-20T20:35:20.167Z
-tags: 
+date: '2023-02-20T20:35:20.167Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T20:35:15.597Z
+dateCreated: '2023-02-20T20:35:15.597Z'
 ---
 
  The Secretariat has many duties, which have been codified in a [Statement of Work](https://www.ietf.org/about/administration/rfps-and-contracts/). Formal responsibility for the business relationship with the Secretariat goes via [IASA](/group/iesg/iesgiasa).

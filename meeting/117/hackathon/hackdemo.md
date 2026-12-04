@@ -1,11 +1,12 @@
 ---
 title: IETF 117 Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2023-07-24T18:55:09.010Z
-tags: hackathon
+date: '2023-07-24T18:55:09.010Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2023-04-18T14:27:02.593Z
+dateCreated: '2023-04-18T14:27:02.593Z'
 ---
 
 # Hackdemo Happy Hour
@@ -31,4 +32,5 @@ Hackathon teams are welcome and encouraged to add their project in the table bel
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
+
 

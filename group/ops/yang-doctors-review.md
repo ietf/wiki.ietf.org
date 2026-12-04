@@ -1,11 +1,11 @@
 ---
 title: YANG Doctor Detailed Review Procedure
-description: 
+description: ''
 published: true
-date: 2026-11-17T20:02:34.955Z
-tags: 
+date: '2026-11-17T20:02:36.476Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T20:20:16.981Z
+dateCreated: '2022-12-20T20:20:16.981Z'
 ---
 
 # YANG Doctor Detailed Review Procedure
@@ -171,3 +171,4 @@ Replace draftname by draft-ietf-wg-topic (without -xx version):
 ---
 
 *The content of this page was last updated on 2026-11-17. It was migrated from the old Trac wiki on 2022-12-20.*
+

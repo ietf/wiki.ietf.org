@@ -1,11 +1,11 @@
 ---
 title: IAB Committee Model for Meetings
-description: 
+description: ''
 published: true
-date: 2026-08-17T12:01:26.867Z
-tags: 
+date: '2026-08-17T12:01:28.250Z'
+tags: []
 editor: markdown
-dateCreated: 2025-03-22T11:00:46.378Z
+dateCreated: '2025-03-22T11:00:46.378Z'
 ---
 
 # The Committee Model of IAB Operation

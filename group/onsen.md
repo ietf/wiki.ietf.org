@@ -1,15 +1,15 @@
 ---
 title: ONSEN - Operationalizing Network & SErvice abstractioNs Wiki
-description: 
+description: ''
 published: true
-date: 2026-11-19T19:55:06.386Z
-tags: 
+date: '2026-12-04T01:21:42.987Z'
+tags: []
 editor: markdown
-dateCreated: 2026-11-03T21:49:19.822Z
+dateCreated: '2026-11-03T21:49:19.822Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the ONSEN Wiki 
 
 This wiki is for the ONSEN WG. Here, we provide here information and resources related to the ONSEN WG.

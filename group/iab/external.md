@@ -2,10 +2,10 @@
 title: External Event
 description: Speaking at External Events
 published: true
-date: 2025-12-19T05:59:58.888Z
-tags: 
+date: '2026-03-26T01:07:21.169Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-19T05:59:58.888Z
+dateCreated: '2025-12-19T05:59:58.888Z'
 ---
 
 # Guidance for External (Non-IETF) Events
@@ -75,4 +75,5 @@ To support consistency and visibility:
 ## High Visibility Engagements
 
 Certain engagements—such as keynote speeches, openings, or events involving policymakers or industry consortia—may require additional consideration. These should be evaluated carefully, taking into account context, perception, and expected impact.
+
 

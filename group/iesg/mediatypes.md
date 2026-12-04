@@ -1,11 +1,12 @@
 ---
 title: Media Types
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:38:40.534Z
-tags: iesg
+date: '2022-11-29T19:38:40.534Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-14T15:15:13.990Z
+dateCreated: '2022-09-14T15:15:13.990Z'
 ---
 
 # Media Type Registration Review Practices 

@@ -1,11 +1,12 @@
 ---
 title: IRTF Document Review Process
-description: 
+description: ''
 published: true
-date: 2023-03-13T01:47:21.467Z
-tags: irtf
+date: '2023-03-13T01:47:21.467Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-02-14T15:56:42.061Z
+dateCreated: '2023-02-14T15:56:42.061Z'
 ---
 
 # IRTF Document Review Process

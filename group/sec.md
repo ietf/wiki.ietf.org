@@ -2,10 +2,10 @@
 title: Security Area
 description: IETF Security Area wiki
 published: true
-date: 2025-10-31T16:56:42.443Z
-tags: 
+date: '2025-10-31T16:56:43.706Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-09T17:54:24.798Z
+dateCreated: '2022-11-09T17:54:24.798Z'
 ---
 
 Security (SEC) is one of the [areas](https://www.ietf.org/topics/areas/) of work at the IETF.  It consists of working groups focused on security and privacy protocols, and supports the appropriate application of security mechanisms in the protocols being developed in other areas of the IETF.  The 30 [Security area working groups](https://datatracker.ietf.org/wg/#sec) and the 1 co-managed in the [Web and Internet Transport area working groups](https://datatracker.ietf.org/wg/#wit) are focused on:
@@ -56,4 +56,5 @@ The community is welcome to [subscribe](https://www.ietf.org/mailman/listinfo/sa
 Security Area leadership past and present is further described on the [Security Area Directors](/group/sec/secADs) page.
 
 &nbsp;
+
 

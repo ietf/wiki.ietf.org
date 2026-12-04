@@ -2,10 +2,10 @@
 title: Implementation report on draft-ietf-idr-otc-rs-verification-01
 description: implementation draft-ietf-idr-otc-rs-verification
 published: true
-date: 2026-11-20T14:57:41.680Z
-tags: 
+date: '2026-11-20T14:57:42.978Z'
+tags: []
 editor: markdown
-dateCreated: 2026-11-20T14:46:00.971Z
+dateCreated: '2026-11-20T14:46:00.971Z'
 ---
 
 # implementation report

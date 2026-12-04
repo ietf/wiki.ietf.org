@@ -1,11 +1,11 @@
 ---
 title: Hackathon
-description: 
+description: ''
 published: true
-date: 2023-02-06T02:49:38.024Z
-tags: 
+date: '2023-02-06T02:49:38.024Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-06T02:49:31.164Z
+dateCreated: '2023-02-06T02:49:31.164Z'
 ---
 
 # IETF 102 Hackathon

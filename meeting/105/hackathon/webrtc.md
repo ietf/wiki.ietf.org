@@ -1,11 +1,11 @@
 ---
 title: WebRTC 1.0 Improvements and testing
-description: 
+description: ''
 published: true
-date: 2023-03-15T00:27:02.968Z
-tags: 
+date: '2023-03-15T00:27:02.968Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-15T00:24:24.363Z
+dateCreated: '2023-03-15T00:24:24.363Z'
 ---
 
 # WebRTC 1.0 Improvements and testing

@@ -1,11 +1,12 @@
 ---
 title: Tips for Authors on Getting Through IESG Review
-description: 
+description: ''
 published: true
-date: 2023-02-18T03:27:44.222Z
-tags: iesg
+date: '2023-02-18T03:27:44.222Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-23T16:32:32.758Z
+dateCreated: '2022-09-23T16:32:32.758Z'
 ---
 
 # Tips for Authors on Getting Through IESG Review (obsolete)

@@ -2,10 +2,10 @@
 title: Chair Coordination meeting
 description: Discussion to folloow-up on the "complexity" discussion at IEYF 115 in London.
 published: true
-date: 2022-11-30T14:06:53.975Z
-tags: 
+date: '2022-11-30T14:06:53.975Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-29T11:23:58.994Z
+dateCreated: '2022-11-29T11:23:58.994Z'
 ---
 
 # Chair coordination meeting 2022-11-29
@@ -48,4 +48,5 @@ We'd like to solicit feedback on that statement.
     Meeting number (access code): 2435 602 6302
     
 - [Fundra](/group/mpls/2022-12-01/fundra)
+
 

@@ -1,11 +1,11 @@
 ---
 title: LiaisonPurposes
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:10:47.536Z
-tags: 
+date: '2023-02-19T20:10:47.536Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:10:43.265Z
+dateCreated: '2023-02-19T20:10:43.265Z'
 ---
 
 # Purpose and Expected Behavior of IESG liaison to IAB and IAB liaison to IESG

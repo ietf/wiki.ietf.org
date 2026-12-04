@@ -1,15 +1,15 @@
 ---
 title: SIEVE WG (Concluded) - Sieve Mail Filtering Language
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:32:26.702Z
-tags: 
+date: '2026-12-04T01:21:47.267Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-11T02:25:10.528Z
+dateCreated: '2023-01-11T02:25:10.528Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # SIEVE
 ## An Email Filtering Language
 This page is provided as an informal coordination point for activities related to the Sieve mail filtering language. Sieve is a proposed internet-standard language for filtering mail at the time of final delivery.

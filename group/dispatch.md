@@ -1,15 +1,16 @@
 ---
 title: DISPATCH WG
-description: 
+description: ''
 published: true
-date: 2026-07-11T02:28:12.491Z
-tags: wg
+date: '2026-12-04T01:21:27.538Z'
+tags:
+  - wg
 editor: markdown
-dateCreated: 2022-07-23T20:49:27.343Z
+dateCreated: '2022-07-23T20:49:27.343Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the IETF DISPATCH Working Group Wiki
 
 The DISPATCH WG is [chartered](https://datatracker.ietf.org/wg/dispatch/about/) to facilitate the introduction of new work in the Applications and Real Time (ART), Security (SEC), and non-transport (see below) aspects of the Web and Internet Transport (WIT) areas of IETF. DISPATCH provides a mailing list and has sessions at IETF meetings to recommend appropriate next steps for proposed work in those areas. Our mailing list and meetings are attended by experienced IETFers, including many workgroup chairs and area directors, with the experience to make these recommendations.
@@ -82,3 +83,4 @@ Expressions of interest to present at a Dispatch meeting are appreciated 4-8 wee
 Since internet-drafts describing Dispatch proposals are required, the internet-draft submission deadline (2 weeks prior to the start of the IETF meeting) is a hard deadline. Specific deadlines are specified at the [Important Dates](https://datatracker.ietf.org/meeting/important-dates/) webpage.
 
 Slide decks describing proposals should be sent to the chairs or posted via Datatracker by the Thursday prior to the meeting to permit review by the chairs and possible revision.
+

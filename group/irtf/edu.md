@@ -2,10 +2,10 @@
 title: Internet Research Education
 description: Resources for Internet Research Education
 published: true
-date: 2026-08-05T14:37:22.051Z
-tags: 
+date: '2026-08-05T14:37:23.399Z'
+tags: []
 editor: markdown
-dateCreated: 2026-08-05T14:37:22.051Z
+dateCreated: '2026-08-05T14:37:22.051Z'
 ---
 
 # Internet Research Education
@@ -318,3 +318,4 @@ Potential future activities include:
 - Educational best practices
 - AI-assisted Internet research education
 - Guidance for transforming research artifacts into reusable educational resources
+

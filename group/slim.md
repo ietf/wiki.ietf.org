@@ -1,15 +1,15 @@
 ---
 title: SLIM WG (Concluded) - Selection of Language for Internet Media Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:33:08.941Z
-tags: 
+date: '2026-12-04T01:21:47.767Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-15T22:44:15.511Z
+dateCreated: '2023-01-15T22:44:15.511Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the Wiki page for the SLIM WG
 Please use the following links to find the information you need:
 

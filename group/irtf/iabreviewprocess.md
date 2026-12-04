@@ -1,11 +1,12 @@
 ---
 title: IRTF RG review process & goals
-description: 
+description: ''
 published: true
-date: 2023-03-13T01:48:41.418Z
-tags: irtf
+date: '2023-03-13T01:48:41.418Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-02-27T17:27:32.427Z
+dateCreated: '2023-02-27T17:27:32.427Z'
 ---
 
 # IRTF RG review process & goals 
@@ -51,6 +52,7 @@ The review is done in person at IETF meetings, traditionally at breakfast on Thu
  * what the RG needs/wants from the IETF (and the IAB)
 
  * how the chair sees the RG's reality compared with the RG's charter
+
 
 
 

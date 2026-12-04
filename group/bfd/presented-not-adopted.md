@@ -1,11 +1,11 @@
 ---
 title: BFD WG Previously Presented Not Adopted
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:35:42.631Z
-tags: 
+date: '2022-11-29T19:35:42.631Z'
+tags: []
 editor: markdown
-dateCreated: 2022-07-23T21:08:44.810Z
+dateCreated: '2022-07-23T21:08:44.810Z'
 ---
 
 # Documents Presented but not Adopted

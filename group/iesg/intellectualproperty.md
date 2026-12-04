@@ -1,11 +1,12 @@
 ---
 title: Intellectual Property
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:37:28.102Z
-tags: iesg
+date: '2022-11-29T19:37:28.102Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-07T14:28:50.202Z
+dateCreated: '2022-09-07T14:28:50.202Z'
 ---
 
 # Intellectual Property
@@ -45,4 +46,5 @@ There are three reasons that an IPR Statement can be removed from the IETF web s
   (3) If a court orders IETF to take an IPR disclosure down, then The Secretariat should obviously do so. No further authorization is needed.
 
 In these cases, the deleted IPR disclosure is removed from the IETF web site, but the Secretariat must keep an internal, non-public record of the IPR disclosure in case it's needed later in a dispute.
+
 

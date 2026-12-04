@@ -1,15 +1,15 @@
 ---
 title: ICNRG Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T17:56:50.065Z
-tags: 
+date: '2026-12-04T01:21:33.324Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-30T03:00:02.553Z
+dateCreated: '2023-01-30T03:00:02.553Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success}
 # Information-Centric Networking Research Group (ICNRG) 
 This is the Wiki for the IRTF ICN Research Group (ICNRG).
 

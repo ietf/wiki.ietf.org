@@ -1,11 +1,14 @@
 ---
 title: IETF Administration LLC
-description: The IETF Administration LLC (IETF LLC) provides the corporate legal home for the IETF, the Internet Architecture Board (IAB), and the Internet Research Task Force (IRTF).
+description: >-
+  The IETF Administration LLC (IETF LLC) provides the corporate legal home for
+  the IETF, the Internet Architecture Board (IAB), and the Internet Research
+  Task Force (IRTF).
 published: true
-date: 2023-03-16T12:51:33.882Z
-tags: 
+date: '2023-03-16T12:51:33.882Z'
+tags: []
 editor: markdown
-dateCreated: 2022-09-20T14:13:17.813Z
+dateCreated: '2022-09-20T14:13:17.813Z'
 ---
 
 # Welcome to the IETF LLC Wiki
@@ -48,4 +51,5 @@ This set of workshops provided information about the global standards-based appr
 
 
 #### 
+
 

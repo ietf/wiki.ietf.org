@@ -1,11 +1,11 @@
 ---
-title: IDR Drafts being Deprecated 
+title: IDR Drafts being Deprecated
 description: List of Expired IDR Drafts being deprecated
 published: true
-date: 2026-06-03T02:36:59.454Z
-tags: 
+date: '2026-06-03T02:37:00.974Z'
+tags: []
 editor: markdown
-dateCreated: 2024-04-19T17:38:53.671Z
+dateCreated: '2024-04-19T17:38:53.671Z'
 ---
 
 # IDR Drafts Deprecated 
@@ -86,4 +86,5 @@ draft-ietf-idr-rifs-00 (1995)
 draft-ietf-bgp-idrp-usage-00 (1993)
 draft-ietf-bgp-multicast-02  (1992)
 draft-ietf-bgp-nexthop-01 (SNPA) (1991) 
+
 

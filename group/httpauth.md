@@ -2,14 +2,14 @@
 title: HTTPAUTH WG (Concluded) - Hypertext Transfer Protocol Authentication
 description: Welcome to the HTTP-Auth WG Wiki
 published: true
-date: 2025-08-04T19:06:12.163Z
-tags: 
+date: '2026-12-04T01:21:29.911Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-02T16:57:24.913Z
+dateCreated: '2022-12-02T16:57:24.913Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # Welcome to the HTTP-Auth WG Trac installation
 
@@ -89,3 +89,4 @@ A request was made for a simplified description of the entire mechanism. (That i
 ---
 
 *The content of this page was last updated on 2013-10-30. It was migrated from the old Trac wiki on 2023-02-14.*
+

@@ -1,11 +1,11 @@
 ---
 title: Draft IETF OSPF OSPFV3
-description: 
+description: ''
 published: true
-date: 2023-01-10T23:19:57.626Z
-tags: 
+date: '2023-01-10T23:19:57.626Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-10T23:19:54.059Z
+dateCreated: '2023-01-10T23:19:54.059Z'
 ---
 
 # Implementations of draft-ietf-ospf-ospfv3-lsa-extend 

@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-flowspec-path-redirect implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:19:32.934Z
-tags: 
+date: '2023-03-13T07:19:32.934Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:19:28.581Z
+dateCreated: '2023-03-13T07:19:28.581Z'
 ---
 
  draft-ietf-idr-flowspec-path-redirect

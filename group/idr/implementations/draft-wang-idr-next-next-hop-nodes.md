@@ -1,11 +1,11 @@
 ---
 title: Implementation Report for draft-ietf-idr-next-next-hop-nodes
-description: 
+description: ''
 published: false
-date: 2026-03-10T19:44:39.000Z
-tags: 
+date: '2026-03-10T19:44:40.759Z'
+tags: []
 editor: markdown
-dateCreated: 2026-03-09T18:19:05.525Z
+dateCreated: '2026-03-09T18:19:05.525Z'
 ---
 
 # Implementation Report for draft-ietf-idr-next-next-hop-nodes-00

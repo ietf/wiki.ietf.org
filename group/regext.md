@@ -1,15 +1,15 @@
 ---
 title: REGEXT WG - Registration Protocols Extensions
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:30:47.758Z
-tags: 
+date: '2026-12-04T01:21:45.250Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T00:48:49.318Z
+dateCreated: '2022-12-21T00:48:49.318Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # REGEXT Working Group
 
 [RDAP RFC Feature Implementation Tables](/group/regext/rdapfeaturetables)

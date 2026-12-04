@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Collection
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:27:53.949Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:52.660Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -26,3 +26,4 @@ It is represented by an arrow connector pointing from the dependent node to the 
      '---'
 ~~~
 ![Atom - Depends-On](atom-dependson.svg "Atom: Depends On")
+

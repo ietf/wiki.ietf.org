@@ -1,11 +1,11 @@
 ---
 title: HTTP/2.0 Network Efficiency
-description: 
+description: ''
 published: true
-date: 2022-12-14T19:48:17.478Z
-tags: 
+date: '2022-12-14T19:48:17.478Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-14T19:48:14.387Z
+dateCreated: '2022-12-14T19:48:14.387Z'
 ---
 
 # HTTP/2.0 Network Efficiency

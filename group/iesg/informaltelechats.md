@@ -1,11 +1,11 @@
 ---
 title: Informal Telechats
-description: 
+description: ''
 published: true
-date: 2024-04-02T23:45:44.459Z
-tags: 
+date: '2024-04-02T23:45:47.281Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T19:17:57.239Z
+dateCreated: '2023-02-20T19:17:57.239Z'
 ---
 
 # Informal Telechats
@@ -17,3 +17,4 @@ We'll often use the informal telechats to have discussions about documents that 
 The Secretariat produce narrative minutes of informal telechats. These are posted on the private wiki and not made available to the public. That's handy for reviewing what we discussed, or for ADs who couldn't be on the call.
 
 Feel free to add things to the agenda. If you see that it still has an old agenda, also feel free to clear it out and change the date appropriately, to set up for the next one.
+

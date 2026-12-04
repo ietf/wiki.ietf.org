@@ -1,15 +1,15 @@
 ---
 title: EAI WG (Concluded) - Email Address Internationalization
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:56:26.434Z
-tags: 
+date: '2026-12-04T01:21:30.746Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-24T00:47:21.968Z
+dateCreated: '2023-01-24T00:47:21.968Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # Email Address Internationalization 
 ## Terminology and references to this work

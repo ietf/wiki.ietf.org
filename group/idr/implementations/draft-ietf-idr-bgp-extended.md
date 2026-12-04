@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-extended implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T22:12:40.881Z
-tags: 
+date: '2023-03-13T22:12:40.881Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:20:35.268Z
+dateCreated: '2023-03-13T06:20:35.268Z'
 ---
 
 ## Implementation reports for draft-ietf-idr-bgp-extended-message implementations

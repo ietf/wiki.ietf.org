@@ -1,15 +1,15 @@
 ---
 title: SIDR WG (Concluded) - Secure Inter-Domain Routing
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:32:14.645Z
-tags: 
+date: '2026-12-04T01:21:46.068Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-10T23:31:21.243Z
+dateCreated: '2023-01-10T23:31:21.243Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the SIDR working group wiki page.
 ## Links
 **Pointers to useful sites for the sidr working group**
@@ -52,3 +52,4 @@ This meeting had IETF secretariat support. [More information](/group/sidr/Interi
 ---
 
 *The content of this page was last updated on 2013-06-29. It was migrated from the old Trac wiki on 2023-01-10.*
+

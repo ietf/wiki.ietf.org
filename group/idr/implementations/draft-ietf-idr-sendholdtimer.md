@@ -2,10 +2,10 @@
 title: SendHoldTimer implementation reports
 description: Implementation reports for draft-ietf-idr-sendholdtimer
 published: true
-date: 2024-03-14T00:15:55.027Z
-tags: 
+date: '2024-03-14T00:15:58.233Z'
+tags: []
 editor: markdown
-dateCreated: 2023-12-18T20:30:49.442Z
+dateCreated: '2023-12-18T20:30:49.442Z'
 ---
 
 # draft-ietf-idr-sendholdtimer

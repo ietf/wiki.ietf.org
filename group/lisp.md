@@ -1,15 +1,15 @@
 ---
 title: LISP WG - Locator/ID Separation Protocol
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:28:08.911Z
-tags: 
+date: '2026-12-04T01:21:40.080Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-16T16:22:43.152Z
+dateCreated: '2022-12-16T16:22:43.152Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Locator/ID Separation Protocol (lisp) 
 
 ## LISP WG Sessions Summaries

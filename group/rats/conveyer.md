@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Coveyer
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:27:51.828Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:50.546Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -22,3 +22,4 @@ A Conveyer is a system component that produces or relays Conceptual Messages.
 It is represented by a rectangular shape with rounded corners.
 
 The following sections describe specialised types of Conveyors.
+

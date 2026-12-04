@@ -1,11 +1,12 @@
 ---
 title: IETF 120 Code Lounge
-description: 
+description: ''
 published: true
-date: 2024-07-20T22:11:39.913Z
-tags: hackathon
+date: '2024-07-20T22:11:42.473Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2024-05-21T18:25:22.267Z
+dateCreated: '2024-05-21T18:25:22.267Z'
 ---
 
 # Code Lounge
@@ -26,3 +27,4 @@ Please sign up for a time slot below by entering your working group or Hackathon
 | 16:00 | L4S Interop  | L4S Interop     | L4S Interop | L4S Interop | **Lounge Closed** |                         
 | 18:00 | L4S Interop  | L4S Interop     | L4S Interop | L4S Interop | **Lounge Closed** |  
 | 20:00 | L4S Interop  | L4S Interop     | L4S Interop | L4S Interop | **Lounge Closed** |
+

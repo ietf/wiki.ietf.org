@@ -1,11 +1,11 @@
 ---
-title: draft-ietf-idr-bgp-sr-segtypes-ext Implementation Report for IDR 
+title: draft-ietf-idr-bgp-sr-segtypes-ext Implementation Report for IDR
 description: draft-ietf-idr-bgp-sr-segtypes-ext Implementations
 published: true
-date: 2025-07-11T20:16:18.713Z
-tags: 
+date: '2025-07-11T20:16:19.938Z'
+tags: []
 editor: markdown
-dateCreated: 2025-07-11T20:16:18.713Z
+dateCreated: '2025-07-11T20:16:18.713Z'
 ---
 
 ## Implementation report

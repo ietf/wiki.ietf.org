@@ -1,15 +1,16 @@
 ---
 title: HOMENET WG - Home Networking
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:06:00.389Z
-tags: wg
+date: '2026-12-04T01:21:30.120Z'
+tags:
+  - wg
 editor: markdown
-dateCreated: 2022-12-08T21:34:03.720Z
+dateCreated: '2022-12-08T21:34:03.720Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # IETF Homenet WG Wiki
 ## Fall 2011 Homenet Interim 
 
@@ -42,3 +43,4 @@ dateCreated: 2022-12-08T21:34:03.720Z
 ---
 
 *The content of this page was last updated on 2011-10-05. It was migrated from the old Trac wiki on 2023-01-24.*
+

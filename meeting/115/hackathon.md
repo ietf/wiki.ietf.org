@@ -1,11 +1,15 @@
 ---
 title: IETF 115 Hackathon
-description: The Internet Engineering Task Force (IETF) is holding a hackathon to encourage developers and subject matter experts to discuss, collaborate, and develop utilities, ideas, sample code, and solutions that show practical implementations of IETF standards.
+description: >-
+  The Internet Engineering Task Force (IETF) is holding a hackathon to encourage
+  developers and subject matter experts to discuss, collaborate, and develop
+  utilities, ideas, sample code, and solutions that show practical
+  implementations of IETF standards.
 published: true
-date: 2022-11-29T19:34:36.473Z
-tags: 
+date: '2022-11-29T19:34:36.473Z'
+tags: []
 editor: markdown
-dateCreated: 2022-07-23T19:06:37.548Z
+dateCreated: '2022-07-23T19:06:37.548Z'
 ---
 
 # IETF 115 Hackathon
@@ -770,3 +774,4 @@ Don’t see anything that interests you? Feel free to add a project to the list,
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going here [https://datatracker.ietf.org/accounts/create/] and requesting a new account.*
+

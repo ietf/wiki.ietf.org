@@ -1,11 +1,11 @@
 ---
 title: MinSids
-description: 
+description: ''
 published: true
-date: 2023-03-13T05:24:43.330Z
-tags: 
+date: '2023-03-13T05:24:43.330Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T05:24:37.309Z
+dateCreated: '2023-03-13T05:24:37.309Z'
 ---
 
  Some ideas for minimizing sids. 

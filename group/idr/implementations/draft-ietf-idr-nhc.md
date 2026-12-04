@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-nhc Implementation Report
-description: 
+description: ''
 published: true
-date: 2026-02-06T14:46:31.086Z
-tags: 
+date: '2026-02-06T14:46:32.894Z'
+tags: []
 editor: markdown
-dateCreated: 2025-11-07T22:55:05.682Z
+dateCreated: '2025-11-07T22:55:05.682Z'
 ---
 
 # Implementation Report for draft-ietf-idr-nhc-00

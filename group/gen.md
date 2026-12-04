@@ -2,14 +2,14 @@
 title: General Area
 description: Wiki for GEN
 published: true
-date: 2025-08-04T18:39:56.767Z
-tags: 
+date: '2026-12-04T01:21:30.220Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-09T01:06:24.204Z
+dateCreated: '2022-12-09T01:06:24.204Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Area.
-{.is-success}
 # General Area
 ## General Area Review Team (Gen-ART) Guidelines
 
@@ -144,3 +144,4 @@ All reviews are archived. They are visible in the mailing list archive, along wi
 ---
 
 *The content of this page was last updated on 2023-01-30. It was migrated from the old Trac wiki on 2023-01-24.*
+

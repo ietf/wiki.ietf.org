@@ -1,11 +1,11 @@
 ---
 title: Defer
-description: 
+description: ''
 published: true
-date: 2023-02-20T20:10:58.097Z
-tags: 
+date: '2023-02-20T20:10:58.097Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T20:10:54.053Z
+dateCreated: '2023-02-20T20:10:54.053Z'
 ---
 
  If an AD hasn't had time to review a draft but really feels the need to do so (i.e. is unwilling to state NO OBJECTION without further ado), it's possible to [Defer DEFER] the draft to the next telechat - once only.

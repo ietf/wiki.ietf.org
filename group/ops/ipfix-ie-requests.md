@@ -1,11 +1,13 @@
 ---
 title: Requesting IPFIX Information Elements
-description: When a new IPFIX Information Element needs only an IANA request, when a draft is still needed, and what a good request contains.
+description: >-
+  When a new IPFIX Information Element needs only an IANA request, when a draft
+  is still needed, and what a good request contains.
 published: true
-date: 2026-12-01T10:46:47.206Z
-tags: 
+date: '2026-12-01T10:46:48.510Z'
+tags: []
 editor: markdown
-dateCreated: 2026-11-18T19:14:55.361Z
+dateCreated: '2026-11-18T19:14:55.361Z'
 ---
 
 # Requesting IPFIX Information Elements
@@ -95,3 +97,4 @@ The experts say many requests are unclear about what the requester actually need
 - [Active drafts with "ipfix" in the name](https://datatracker.ietf.org/doc/search/?name=ipfix&activedrafts=on)
 
 Questions: [opsawg@ietf.org](mailto:opsawg@ietf.org), or the OPS ADs.
+

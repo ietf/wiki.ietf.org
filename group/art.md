@@ -1,15 +1,17 @@
 ---
 title: ART Area
-description: These pages provide information about application protocols such as email and the web.
+description: >-
+  These pages provide information about application protocols such as email and
+  the web.
 published: true
-date: 2025-08-04T18:39:43.766Z
-tags: 
+date: '2026-12-04T01:21:26.163Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-05T15:01:03.827Z
+dateCreated: '2022-11-05T15:01:03.827Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Area.
-{.is-success}
 
 # IETF Applications and Real Time (ART) Area
 
@@ -34,3 +36,4 @@ Specification authors will want to be familiar with [Typical ART Area Issues](/g
 ---
 
 *The content of this page was last updated on 2019-04-25. It was migrated from the old Trac wiki on 2023-01-12.*
+

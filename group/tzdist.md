@@ -1,15 +1,15 @@
 ---
 title: TZDIST WG (Concluded) - Time Zone Data Distribution Service Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:34:16.441Z
-tags: 
+date: '2026-12-04T01:21:48.984Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-15T22:56:41.437Z
+dateCreated: '2023-01-15T22:56:41.437Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the TZDIST Working Group Page 
 This page contains some useful information to those involved in developing the specifications or implementations.
 

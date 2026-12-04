@@ -1,11 +1,11 @@
 ---
 title: IRSG Teleconference October 24, 2023
-description: 
+description: ''
 published: true
-date: 2023-10-25T14:48:39.187Z
-tags: 
+date: '2023-10-25T14:48:39.187Z'
+tags: []
 editor: markdown
-dateCreated: 2023-10-25T14:48:35.246Z
+dateCreated: '2023-10-25T14:48:35.246Z'
 ---
 
 # IRSG Teleconference October 24, 2023
@@ -137,4 +137,5 @@ Colin asks everyone to consider nominating papers for ANRP.
 
 #### IRTF website: 
 Colin asks everyone to report any issues that anyone spots on the IRTF website.
+
 

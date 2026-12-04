@@ -1,11 +1,11 @@
 ---
 title: Outreach
-description: Various IETF Outreach activities 
+description: 'Various IETF Outreach activities '
 published: true
-date: 2026-12-02T17:51:08.526Z
-tags: 
+date: '2026-12-02T17:51:09.975Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T10:40:12.870Z
+dateCreated: '2023-02-19T10:40:12.870Z'
 ---
 
 # IETF Outreach
@@ -167,4 +167,5 @@ This table list IETFers that can potentially help for specific events and commun
 For liaison and appointments, refer [here](https://www.ietf.org/about/liaisons/). 
 
 Reach out to the EODIR mailing list if you need help with an outreach activity. You can also reach out to [Dhruv](mailto:dhruv.ietf@gmail.com) directly. 
+
 

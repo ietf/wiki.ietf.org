@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-flowspec-l2vpn implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:11:41.450Z
-tags: 
+date: '2023-03-13T07:11:41.450Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:11:36.486Z
+dateCreated: '2023-03-13T07:11:36.486Z'
 ---
 
 Implementation Report for draft-ietf-idr-flowspec-l2vpn

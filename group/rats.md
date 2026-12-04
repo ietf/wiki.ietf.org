@@ -1,15 +1,15 @@
 ---
 title: RATS WG - Remote ATtestation proceedureS
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-12-04T01:21:44.532Z'
+tags: []
 editor: markdown
-dateCreated: 2024-11-08T19:26:25.665Z
+dateCreated: '2024-11-08T19:26:25.665Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # RATS - Remote Attestation proceedureS
 RATS became a WG around 2019-02-18.
 
@@ -24,4 +24,5 @@ Drafts can be reached via the [tracker](https://datatracker.ietf.org/wg/rats/doc
 
 RATS Attesters can be complex, and there are many ways of forming composites.
 To explain the composite diagrams, a [visual language of composite building blocks](/group/rats/atomic-composites) has been created.
+
 

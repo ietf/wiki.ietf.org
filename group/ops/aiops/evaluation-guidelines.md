@@ -2,10 +2,10 @@
 title: AI(NET)OPS Evaluation Guidelines
 description: Original AI(NET)OPS discussion page from Mahesh Jethanandani
 published: true
-date: 2026-09-14T13:14:36.826Z
-tags: 
+date: '2026-09-14T13:14:38.414Z'
+tags: []
 editor: markdown
-dateCreated: 2026-09-14T13:14:36.826Z
+dateCreated: '2026-09-14T13:14:36.826Z'
 ---
 
 # AI-Driven Network Operations (Focus on Network Management): Evaluation Guidelines
@@ -299,4 +299,5 @@ Success looks different depending on outcome:
 
 - **If forming the Proposed New WG is the outcome:** The meeting ends with an agreed problem statement, a named set of deliverables and milestones, at least one willing chair candidate, and an AD commitment, made jointly with that chair candidate, to bring the proposal to IESG. Draft charter text either exists or has a named author and deadline.
 - **If WG formation is deferred to a BoF:** The meeting ends with a clear statement of what needs to be resolved before a BoF is warranted, and concrete actions — draft updates, mailing list threads, coordination with DAWN or BMWG — that move the work toward that threshold.
+
 

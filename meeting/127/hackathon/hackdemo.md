@@ -1,11 +1,12 @@
 ---
 title: Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2026-11-16T18:52:20.272Z
-tags: hackathon
+date: '2026-11-16T19:56:06.289Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2026-11-11T11:19:41.122Z
+dateCreated: '2026-11-11T11:19:41.122Z'
 ---
 
 # Hackdemo Happy Hour
@@ -29,3 +30,4 @@ Hackathon teams are welcome and encouraged to add their project in the table bel
 | IOAM Global Opaque Block (GOB) | Stefano Salsano | stefano.salsano@uniroma2.it | https://github.com/netgroup/ioam-gob-kernel-playground https://datatracker.ietf.org/doc/draft-mayer-bpm-ioam-gob/ |
 | Agent action evidence loop interop | Steven Mih | steven@actionstate.ai | https://datatracker.ietf.org/meeting/127/materials/slides-127-hackathon-sessd-agent-action-evidence-interop-results-01.pdf |
 | Agent Evidence Conformance Matrix: cross-project verification and continuous interoperability | Sankalp Gilda (remote) | sankalp.gilda@gmail.com | https://github.com/probityai/agent-evidence-matrix |
+

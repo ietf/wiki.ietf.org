@@ -1,11 +1,11 @@
 ---
 title: Quick Working Groups
-description: 
+description: ''
 published: true
-date: 2023-02-19T19:54:26.996Z
-tags: 
+date: '2023-02-19T19:54:26.996Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T19:54:22.470Z
+dateCreated: '2023-02-19T19:54:22.470Z'
 ---
 
  Chartering has been perceived as a laborious process. Some IETF areas have created an area-wide working group with an open charter to handle one-off documents that don't have a clear home, in part because chartering a working group for these efforts seems too difficult and time consuming. However, such area-wide working groups can end up being a dumping ground for efforts that really require the work of a focused group of people. As an alternative to having the Applications Area Working Group (​appsawg) handle some of this work, in 2012 the Applications ADs started working with the idea of quickly chartering small, tightly scoped, short-lived working groups. As of early 2014, we have done three working groups this way ([imapmove](https://datatracker.ietf.org/wg/imapmove/charter/), [qresync](https://datatracker.ietf.org/wg/qresync/charter/), and [jcardcal](https://datatracker.ietf.org/wg/jcardcal/charter/)), and it has worked extremely well.

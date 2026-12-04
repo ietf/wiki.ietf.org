@@ -1,11 +1,12 @@
 ---
 title: IESG Appointment to the IETF Trust
-description: 
+description: ''
 published: true
-date: 2026-08-24T17:28:19.789Z
-tags: iesg
+date: '2026-12-04T01:21:38.310Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-10-14T13:16:50.122Z
+dateCreated: '2022-10-14T13:16:50.122Z'
 ---
 
 # IESG Appointment to the IETF Trust
@@ -31,6 +32,7 @@ Appointed By: IESG (2 year term)
 
 The trustee term begins at the first IETF Meeting in a calendar year. The selection process should start no later than the beginning of January, preferrably before the winter break in December.
 
+> [!NOTE]
 > Solicitation of nominations (4 weeks): 
 > Nominations period closes: 	
 > Call for community feedback on candidates (4 weeks): 
@@ -40,13 +42,13 @@ The trustee term begins at the first IETF Meeting in a calendar year. The select
 > Announcement of selection by IESG: 	
 > Trustee Term Begins: At the first IETF meeting of the calendar year
 > 
-{.is-info}
 
 
 ### Call for Nominations
 
 Sample Text:
 
+> [!NOTE]
 > To: IETF-Announce
 > From: IETF Chair
 > Subject: Call for nominations: IESG appointment to the IETF Trust
@@ -139,13 +141,13 @@ Sample Text:
 > 
 > Lars Eggert
 > IETF Chair, for the IESG
-{.is-info}
 
 
 
 ### Call for Community Feedback 
 
 Sample text:
+> [!NOTE]
 > To: IETF-announce
 > From: IETF Chair
 > Subject: Call for feedback: IESG appointment to the IETF Trust
@@ -166,6 +168,6 @@ Sample text:
 > 
 > Lars Eggert
 > IETF Chair, on behalf of the IESG
-{.is-info}
 
 ### Call for Community Feedback on Incumbent
+

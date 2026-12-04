@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-ext-opt-param implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:42:14.433Z
-tags: 
+date: '2023-03-13T06:42:14.433Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:42:09.098Z
+dateCreated: '2023-03-13T06:42:09.098Z'
 ---
 
 # Requirements from draft-ietf-idr-ext-opt-param-09

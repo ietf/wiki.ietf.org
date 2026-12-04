@@ -2,14 +2,14 @@
 title: IMAPMOVE WG (Concluded) - IMAP MOVE extension
 description: Implementation experience for IMAP MOVE and UID MOVE commands
 published: true
-date: 2025-08-04T19:07:49.486Z
-tags: 
+date: '2026-12-04T01:21:38.578Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-01T16:16:55.382Z
+dateCreated: '2022-12-01T16:16:55.382Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 At least the following servers implemented the MOVE extension (draft-ietf-imapmove-command-05):
 
@@ -48,3 +48,4 @@ Additional text about interaction with RFC 4314 (IMAP ACL extension) and RFC 516
 ---
 
 *The content of this page was last updated on 2013-01-16. It was migrated from the old Trac wiki in 2023.*
+

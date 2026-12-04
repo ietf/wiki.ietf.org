@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Example CCA Delegation
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:27:56.164Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:54.864Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -26,3 +26,4 @@ This is part of the [RATS Atomic Composite](atomic-composites) visual language.
  | AK: CPAK |
  '----------'
 ~~~
+

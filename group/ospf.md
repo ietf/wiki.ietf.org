@@ -1,15 +1,15 @@
 ---
 title: OSPF WG (Concluded) - Open Shortest Path First IGP
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:29:34.326Z
-tags: 
+date: '2026-12-04T01:21:43.775Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-10T23:12:07.954Z
+dateCreated: '2023-01-10T23:12:07.954Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the OSPF Working Group Web page
 OSPF working group (WG) advances the Open Shortest Path First (OSPF) protocol.
 

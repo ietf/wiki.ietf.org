@@ -1,15 +1,15 @@
 ---
 title: MAP RG Wiki
-description: 
+description: ''
 published: true
-date: 2026-11-19T22:11:20.567Z
-tags: 
+date: '2026-12-04T01:21:41.149Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-30T00:30:29.448Z
+dateCreated: '2023-01-30T00:30:29.448Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success}
 # Measurement and Analysis for Protocols (MAP) - Research Group 
 The Measurement and Analysis for Protocols (MAP) Research Group (RG) explores Internet conditions by measurement with the aim to inform protocol engineering and operator practice.
 
@@ -329,3 +329,4 @@ Two previous meeting of the Proposed How Ossified is the Protocol Stack? Researc
 ## Current Chairs <maprg-chairs@…>
 - Dave Plonka <dave@…>
 - Mirja Kühlewind <mirja.kuehlewind@…>
+

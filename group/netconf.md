@@ -1,15 +1,15 @@
 ---
 title: NETCONF WG - Network Configuration
-description: 
+description: ''
 published: true
-date: 2026-10-27T17:22:21.255Z
-tags: 
+date: '2026-12-04T01:21:41.353Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-16T19:44:45.932Z
+dateCreated: '2022-12-16T19:44:45.932Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # The NETCONF Wiki
 
 

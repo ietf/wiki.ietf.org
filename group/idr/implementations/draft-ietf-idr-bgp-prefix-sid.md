@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-prefix-sid implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:09:35.960Z
-tags: 
+date: '2023-03-13T06:09:35.960Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:09:29.504Z
+dateCreated: '2023-03-13T06:09:29.504Z'
 ---
 
  Implementations for BGP Prefix-SID

@@ -1,15 +1,15 @@
 ---
 title: MEXT WG (Concluded) - Mobility EXtensions for IPv6
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:27:24.755Z
-tags: 
+date: '2026-12-04T01:21:40.998Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-21T04:29:00.965Z
+dateCreated: '2023-01-21T04:29:00.965Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the MEXT Wiki 
 [FirstMextInterim](/group/mext/FirstMextInterim)
 

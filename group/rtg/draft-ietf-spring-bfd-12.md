@@ -2,10 +2,10 @@
 title: RTG-DIR Last Call review of draft-ietf-spring-bfd-12
 description: RTG-DIR Last Call review of draft-ietf-spring-bfd-12 in December 2024
 published: true
-date: 2024-12-20T11:48:46.611Z
-tags: 
+date: '2024-12-20T11:48:50.576Z'
+tags: []
 editor: markdown
-dateCreated: 2024-12-13T17:50:09.593Z
+dateCreated: '2024-12-13T17:50:09.593Z'
 ---
 
 # RTG-DIR LC review of draft-ietf-spring-bfd
@@ -299,3 +299,4 @@ s/(BFD) is expected to/(BFD) is used to/
 I think there is a need to clean up the language in this document, but for easily understandle reasons I'm not the person to do this.
 
 I can point at some problems, for example I find that articles (the, a and an) are often missing. However, my English is not good enough.
+

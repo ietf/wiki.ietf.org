@@ -1,11 +1,11 @@
 ---
 title: Sending a Document Back to the WG
-description: 
+description: ''
 published: true
-date: 2026-08-18T17:50:37.296Z
-tags: 
+date: '2026-08-18T17:50:38.575Z'
+tags: []
 editor: markdown
-dateCreated: 2026-08-18T17:50:37.295Z
+dateCreated: '2026-08-18T17:50:37.295Z'
 ---
 
 # Background

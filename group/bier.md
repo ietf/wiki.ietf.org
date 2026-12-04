@@ -1,15 +1,15 @@
 ---
 title: BIER WG - Bit Indexed Explicit Replication
-description: 
+description: ''
 published: true
-date: 2026-10-20T07:38:20.976Z
-tags: 
+date: '2026-12-04T01:21:26.800Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-05T16:35:42.289Z
+dateCreated: '2022-11-05T16:35:42.289Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to BIER(Bit Indexed Explicit Replication) working group
 
 ## Description of BIER working group
@@ -100,5 +100,6 @@ This page will be updated with more details as we figure things out.
 |  |  |  |  |  |  |  |  |  |  |       |
 |  |  |  |  |  |  |  |  |  |  |       |
 |  |  |  |  |  |  |  |  |  |  |       |
+
 
 

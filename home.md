@@ -1,11 +1,11 @@
 ---
 title: Home
-description: 
+description: ''
 published: true
-date: 2026-08-04T20:42:12.532Z
-tags: 
+date: '2026-12-04T01:21:48.359Z'
+tags: []
 editor: markdown
-dateCreated: 2022-03-03T23:49:27.329Z
+dateCreated: '2022-03-03T23:49:27.329Z'
 ---
 
 # Welcome to the IETF Community Wiki
@@ -52,5 +52,5 @@ The other IETF websites where relevant information can be found are:
 - [rfc-editor.org *The authoritative site for RFCs and the publication process*](https://rfc-editor.org)
 {.links-list}
 
+> [!NOTE]
 > If you want to contribute to any of those sites, then please do so following the process described on each site.
-{.is-info}

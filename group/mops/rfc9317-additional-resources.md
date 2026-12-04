@@ -1,11 +1,11 @@
 ---
 title: rfc9317-additional-resources
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:39:49.002Z
-tags: 
+date: '2022-11-29T19:39:49.002Z'
+tags: []
 editor: markdown
-dateCreated: 2022-09-26T14:23:46.469Z
+dateCreated: '2022-09-26T14:23:46.469Z'
 ---
 
 # Introduction
@@ -216,4 +216,5 @@ WebRTC is increasingly being used for streaming of time-sensitive content such a
 
 - DASH-IF WebRTC Discussions: <https://dashif.org/webRTC/>
 - Overview of WebRTC: <https://webrtc.org/>
+
 

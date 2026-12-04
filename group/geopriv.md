@@ -1,15 +1,15 @@
 ---
 title: GEOPRIV WG (Concluded) - Geographic Location/Privacy Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:56:50.563Z
-tags: 
+date: '2026-12-04T01:21:30.846Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-24T00:56:42.797Z
+dateCreated: '2023-01-24T00:56:42.797Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # GEOPRIV implementations 
 We try to maintain a list of software tools that implement the GEOPRIV protocols: [GeoprivTools](/group/geopriv/GeoprivTools).

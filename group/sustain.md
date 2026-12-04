@@ -1,15 +1,15 @@
 ---
 title: SUSTAIN PRG - Sustainability and the Internet Proposed Research Group
-description: 
+description: ''
 published: true
-date: 2026-10-30T06:10:52.977Z
-tags: 
+date: '2026-12-04T01:21:46.538Z'
+tags: []
 editor: markdown
-dateCreated: 2025-01-23T17:32:33.956Z
+dateCreated: '2025-01-23T17:32:33.956Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success}
 
 # SUSTAIN
 
@@ -58,3 +58,4 @@ This is meant to make it easier for people to find their way around the IETF reg
 
 - Sustainability Considerations for Networking Protocols and Applications: [draft-pignataro-enviro-sustainability-consid-01](https://datatracker.ietf.org/doc/draft-pignataro-enviro-sustainability-consid/)
 - An Overview of Energy-related Effort within the IETF: [draft-eckert-ietf-and-energy-overview-07](https://datatracker.ietf.org/doc/draft-eckert-ietf-and-energy-overview/)
+

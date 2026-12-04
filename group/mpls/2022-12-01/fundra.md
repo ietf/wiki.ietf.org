@@ -2,10 +2,10 @@
 title: A page there I take a look at "back to MPLS approach"
 description: Describing label stack and functions
 published: true
-date: 2022-12-01T20:56:00.635Z
-tags: 
+date: '2022-12-01T20:56:00.635Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-30T14:06:48.460Z
+dateCreated: '2022-11-30T14:06:48.460Z'
 ---
 
 # Back to traditional MPLS design 
@@ -38,3 +38,4 @@ Please find examples of the normal label and the MNA/modifier label stack.
                           
 test line to see what happens, becomes a normal paragraph.
       
+

@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Coveyer
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:27:47.586Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:46.314Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -32,3 +32,4 @@ An Attester exposes the following Interface (see {{interface}}):
 | IN | `ClaimsSelection` | A parameter that allows the user to select which claims should appear in the Evidence. The format is attester-specific (e.g., PCR selection for TPM-like attesters) | N |
 | OUT | `Evidence` | The Evidence signed by the AK.  It contains either the full set of claims or a subset thereof, as well as the nonce supplied by the caller and any user data. | Y |
 | OUT | `OtherData` | Related Conceptual Messages, such as Attestation Results, Endorsement, etc. | N |
+

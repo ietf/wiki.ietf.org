@@ -1,11 +1,11 @@
 ---
 title: Arrival Coordination
-description: 
+description: ''
 published: true
-date: 2023-03-16T00:12:28.560Z
-tags: 
+date: '2023-03-16T00:12:28.560Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-16T00:12:23.451Z
+dateCreated: '2023-03-16T00:12:23.451Z'
 ---
 
 # IETF 107 Arrival Coordination
@@ -62,3 +62,4 @@ For ease of taxi-sharing or having companions to take the public transport from 
 |        |          |        |                 |           |            |                |
 |        |          |        |                 |           |            |                |
 |        |          |        |                 |           |            |                |
+

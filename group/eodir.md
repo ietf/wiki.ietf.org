@@ -1,15 +1,18 @@
 ---
 title: EODIR - Education and Outreach Directorate
-description: IETF Education and Outreach Directorate strives to enhance the productivity of IETF work, expand the diversity and inclusiveness of the IETF, and enable the IETF to facilitate technical development and innovation in the Internet.
+description: >-
+  IETF Education and Outreach Directorate strives to enhance the productivity of
+  IETF work, expand the diversity and inclusiveness of the IETF, and enable the
+  IETF to facilitate technical development and innovation in the Internet.
 published: true
-date: 2026-03-31T06:34:48.736Z
-tags: 
+date: '2026-12-04T01:21:30.014Z'
+tags: []
 editor: markdown
-dateCreated: 2022-03-03T23:58:08.742Z
+dateCreated: '2022-03-03T23:58:08.742Z'
 ---
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 # Education and Outreach Directorate
 The IETF Education and Outreach Directorate ([eodir](https://datatracker.ietf.org/group/eodir)) strives to enhance the productivity of IETF work, expand the diversity and inclusiveness of the IETF, and enable the IETF to facilitate technical development and innovation in the Internet.
 
@@ -29,7 +32,6 @@ Success is measured through activity-specific assessments, as well as overall as
 | :---        |    :----:  
 | Karen O'Donoghue	| eodir co-coordinator
 | Greg Wood	| eodir co-coordinator
-| Dhruv Dhody | eodir co-coordinator
 | Roman Danyliw	| Responsible Area Director & IETF Chair
 | Deb Cooley, Ketan Talaulikar, Mahesh Jethanandani | IESG Liason
 | Warren Kumari | IAB Liason 
@@ -118,3 +120,4 @@ The IETF Administration LLC has organized an initial round of online training ge
 ### (concluded) Education (EDU) Team
 
 Now concluded Education (EDU) Team used to organize tutorials, that can be found at [DT](https://datatracker.ietf.org/group/edu/materials/). 
+
