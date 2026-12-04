@@ -2,7 +2,7 @@
 title: IAB Appointments
 description: ''
 published: true
-date: '2026-12-04T01:52:39.700Z'
+date: '2026-12-04T01:52:57.663Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-05T20:10:17.002Z'
@@ -165,7 +165,7 @@ The IAB appoints one member to the ICANN RZERC on behalf of the IETF. It is a on
 
 
 ## Nomcom
-See [IAB_Nomcom](/group/iab/IAB_Nomcom)
+See [IAB_Nomcom](/group/iab/iab-nomcom)
 
 &nbsp;
 &nbsp;
