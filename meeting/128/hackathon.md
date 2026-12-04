@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-04T22:23:07.737Z'
+date: '2026-12-04T22:25:43.547Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
@@ -153,7 +153,7 @@ If you received the email but the link to create an account has expired, please 
 **Access to the IETF network**
 The NOC team has an ongoing experiment that allows you to join the IETF network remotely as well as at an IETF meeting venue. 
 
-* [How to Instructions](/meeting/125/hackathon/hacknet_instructions)
+* [How to Instructions](/meeting/125/hackathon/hacknet-instructions)
 
 Requests for networking capabilities beyond wireless access to the IETF network (e.g., wired ports, L2 access, prefix delegation) can be sent to <support@ietf.org>. 
 All requests are addressed on a best effort basis. Advance notice is appreciated and improves the odds of your request being fulfilled.
