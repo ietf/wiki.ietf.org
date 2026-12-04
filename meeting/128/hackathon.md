@@ -2,18 +2,21 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-04T19:53:54.723Z'
+date: '2026-12-04T20:28:55.535Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
 ---
 
-The Internet Engineering Task Force (IETF) is holding a hackathon to encourage developers and subject matter experts to discuss, collaborate, and develop utilities, ideas, sample code, and solutions that show practical implementations of IETF standards.
+::block-infobox{name="Hackathon"}
+```yaml
+When: 06-07 March 2027 (Saturday - Sunday)
+Where: Kuala Lumpur Convention Centre
+Room: TBD
+```
+::
 
-* :spiral_calendar: **When**: 06-07 March 2027 (Saturday - Sunday)
-* :hotel: **Where**: Kuala Lumpur Convention Centre
-* :cityscape: **Room**: TBD
-{.grid-list}
+The Internet Engineering Task Force (IETF) is holding a hackathon to encourage developers and subject matter experts to discuss, collaborate, and develop utilities, ideas, sample code, and solutions that show practical implementations of IETF standards.
 
 **Sign up for the Hackathon**
 ::block-links-grid
