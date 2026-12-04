@@ -2,7 +2,7 @@
 title: Home
 description: Welcome to the IETF Community Wiki
 published: true
-date: '2026-12-04T03:24:04.610Z'
+date: '2026-12-04T19:38:49.306Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:49:27.329Z'
@@ -88,13 +88,29 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 # Other IETF websites
 
 The other IETF websites where relevant information can be found are:
-- [www.ietf.org *The public-facing front door for the IETF.*](https://www.ietf.org)
-- [datatracker.ietf.org *The day-to-day front-end to the IETF database for people who work on IETF standards.*](https://datatracker.ietf.org)
-- [mailarchive.ietf.org *A searchable repository for all IETF mailing lists.*](https://mailarchive.ietf.org)
-- [authors.ietf.org *The Internet-Draft/RFC author resources site*](https://authors.ietf.org)
-- [chairs.ietf.org *The IETF Working Group resources site*](https://chairs.ietf.org)
-- [rfc-editor.org *The authoritative site for RFCs and the publication process*](https://rfc-editor.org)
-{.links-list}
+
+::block-links-grid{minWidth="30%"}
+```yaml
+- title: IETF Website
+  url: https://www.ietf.org
+  description: The public-facing front door for the IETF
+- title: Datatracker
+  url: https://datatracker.ietf.org
+  description: The day-to-day front-end to the IETF database for people who work on IETF standards
+- title: Mail Archive
+  url: https://mailarchive.ietf.org
+  description: A searchable repository for all IETF mailing lists
+- title: Authors Wiki
+  url: https://authors.ietf.org
+  description: The Internet-Draft/RFC author resources site
+- title: Chairs Wiki
+  url: https://chairs.ietf.org
+  description: The IETF Working Group resources site
+- title: RFC-Editor
+  url: https://rfc-editor.org
+  description: The authoritative site for RFCs and the publication process
+```
+::
 
 > [!NOTE]
 > If you want to contribute to any of those sites, then please do so following the process described on each site.
