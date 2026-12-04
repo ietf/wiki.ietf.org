@@ -2,7 +2,7 @@
 title: Liaison Coordinator Job Description
 description: ''
 published: true
-date: '2026-12-04T01:49:35.237Z'
+date: '2026-12-04T01:49:53.019Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-05T17:38:05.685Z'
@@ -76,7 +76,7 @@ The IAB sponsors three standing coordination support groups:
 
 The Liaison Coordinators are recommended to divide responsibility for supporting these groups among themselves. That means selecting one coordinator as the primary contact point of contact who participates in coordination calls/meetings, potentially reports back to the IAB and specifically supports the liaison manager, when needed.
 
-##  Useful resources (see also [Important resources and links](/group/iab/liaison_resources))
+##  Useful resources (see also [Important resources and links](/group/iab/liaison-resources))
 - RFC 4052: IAB Processes for Management of IETF Liaison Relationships https://datatracker.ietf.org/doc/rfc4052/
 - RFC 4053: Procedures for Handling Liaison Statements to and from the IETF https://datatracker.ietf.org/doc/rfc4053/
 - RFC 4691: Guidelines for Acting as an IETF Liaison to Another Organization https://datatracker.ietf.org/doc/rfc4691/
