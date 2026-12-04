@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: '2026-12-04T20:01:42.986Z'
+date: '2026-12-04T20:02:11.567Z'
 tags:
   - iesg
 editor: markdown
@@ -60,7 +60,6 @@ Note that this page is public.
 
 ### Executive Sessions
 
-- "Gated Access" Email
 ### AOB
 
 
