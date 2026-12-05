@@ -4,7 +4,7 @@ description: >-
   This page provides details and guides about how to contribute to this wiki, or
   how to transition content from other wikis.
 published: true
-date: '2026-12-04T20:43:32.517Z'
+date: '2026-12-05T03:43:40.358Z'
 tags: []
 editor: markdown
 dateCreated: '2022-09-21T01:06:42.448Z'
@@ -41,18 +41,8 @@ Not all pages can be directly edited, to prevent vandalism. Those that can be di
 
 * All pages under /group/ but not the Group Index itself.
 * All pages under /meeting/ but not the top level meetings page
-* All pages under /sandbox/ but not the top level sandbox page
 
 If you wish to edit a page that is not on the list above, then please do that as a PR on the GitHub repository.
-
-## Known limitations
-The wiki product we are using has the following known limitations:
-1. The page menu (the one that appears in the middle when the screen is wide enough, is auto-generated and auto-placed and this cannot be changed.
-1. The code highlighting library uses a low contrast theme by default and currently this cannot be changed.
-1. The URL of all pages starts /en/ (the language code) and this cannot be changed.
-
-## Sandbox
-If you want to try out the new wiki platform without creating a page of your own, there's a [sandbox](/sandbox) to play in.
 
 # Step-by-step instructions
 ## Editing a page
