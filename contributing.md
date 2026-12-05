@@ -4,7 +4,7 @@ description: >-
   This page provides details and guides about how to contribute to this wiki, or
   how to transition content from other wikis.
 published: true
-date: '2026-12-05T04:15:41.559Z'
+date: '2026-12-05T04:17:46.749Z'
 tags: []
 editor: markdown
 dateCreated: '2022-09-21T01:06:42.448Z'
@@ -50,9 +50,8 @@ You can edit a page in one of two ways:
 1.  By clicking **Edit** button in the top-right corner. If you can't see that button then you are not logged in.
 1.  By submitting a pull request against the [GitHub repository](https://github.com/ietf/wiki.ietf.org).
 
-Some online tools ease the initial creation of tables in Markdown ([Table generator](https://www.tablesgenerator.com/markdown_tables); [for copy/paste from spreadsheets](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/)).
-
-TIP: If you are editing a very long page then you can turn off live rendering to speed up page editing, with the split screen icon above the live render.
+> [!TIP]
+> If you are editing a very long page then you can turn off live rendering to speed up page editing, via the :mdi:dots-horizontal: menu above the **Render Preview** pane.
 
 ## Creating a page
 To create a page, you use the :mdi:plus-circle-outline: icon in the upper right. If you cannot see it then you are not logged in.
