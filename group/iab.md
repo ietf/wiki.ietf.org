@@ -2,7 +2,7 @@
 title: IAB - Internet Architecture Board Wiki
 description: ''
 published: true
-date: '2026-12-04T01:50:58.487Z'
+date: '2026-12-05T03:47:17.015Z'
 tags: []
 editor: markdown
 dateCreated: '2023-01-26T03:27:32.408Z'
