@@ -4,7 +4,7 @@ description: >-
   This page provides details and guides about how to contribute to this wiki, or
   how to transition content from other wikis.
 published: true
-date: '2026-12-05T04:15:14.885Z'
+date: '2026-12-05T04:15:41.559Z'
 tags: []
 editor: markdown
 dateCreated: '2022-09-21T01:06:42.448Z'
@@ -39,8 +39,8 @@ Generally, this is one of the following forms:
 ## What pages can be edited
 Not all pages can be directly edited, to prevent vandalism. Those that can be directly edited are:
 
-* All pages under /group/ but not the Group Index itself.
-* All pages under /meeting/ but not the top level meetings page
+* All pages under `/group/` but not the Group Index itself.
+* All pages under `/meeting/` but not the top level meetings page
 
 If you wish to edit a page that is not on the list above, then please do that as a PR on the GitHub repository.
 
