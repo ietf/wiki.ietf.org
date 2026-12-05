@@ -4,7 +4,7 @@ description: >-
   This page provides details and guides about how to contribute to this wiki, or
   how to transition content from other wikis.
 published: true
-date: '2026-12-05T03:43:40.358Z'
+date: '2026-12-05T04:15:14.885Z'
 tags: []
 editor: markdown
 dateCreated: '2022-09-21T01:06:42.448Z'
@@ -16,14 +16,14 @@ This wiki is for the IETF Community - any IETF participant is welcome to edit it
 > [!NOTE]
 > This page covers the mechanics of *how* to contribute. When making contributions, please be aware these [guidelines for content on wiki.ietf.org](/guidelines) about *what* to contribute.
 
-To contribute to this wiki you must first log in (icon in the upper right corner) using your [Datatracker](https://datatracker.ietf.org/) credentials. Once you are logged in, you can create or edit pages on this wiki. Only administrators can delete pages, create private pages, and add custom CSS/scripts to pages.
+To contribute to this wiki you must first log in (**Login** button in the upper right corner) using your [Datatracker](https://datatracker.ietf.org/) credentials. Once you are logged in, you can create or edit pages on this wiki. Only administrators can delete pages, create private pages, and add custom CSS/scripts to pages.
 
 # Basics
 ## Editing language
-All pages are written in the WikiJS [flavour](https://docs.js.wiki/guide/markdown) of **Markdown**.
+All pages are written in the Wiki.js [flavour](https://docs.js.wiki/guide/markdown) of **Markdown**.
 
 Please aim for a consistent style as follows:
-1. Start your headings at level 1 (single #).
+1. Start your headings at level 1 (single `#`).
 2. Use backticks for code blocks - single backticks for inline and triple backticks for a standalone block.
 
 ## Page and path naming convention
@@ -32,9 +32,9 @@ Generally, this is one of the following forms:
 /group/{{group acronym}}/{{additional structure}}/{{page name}}
 /meeting/{{meeting number}}//{{additional structure}}/{{page name}}
 ```
-* The **{{group acronym}}** is the same as that assigned by Datatracker. This ensures there are no name collisions and that we use a consistent naming scheme.
-* You can optionally add one or more path elements as **{{additional structure}}**.
-* The **{{page name}}** should be reasonably descriptive and consistent with the title that you will later give the page. 
+* The **`{{group acronym}}`** is the same as that assigned by Datatracker. This ensures there are no name collisions and that we use a consistent naming scheme.
+* You can optionally add one or more path elements as **`{{additional structure}}`**.
+* The **`{{page name}}`** should be reasonably descriptive and consistent with the title that you will later give the page. 
 
 ## What pages can be edited
 Not all pages can be directly edited, to prevent vandalism. Those that can be directly edited are:
@@ -47,7 +47,7 @@ If you wish to edit a page that is not on the list above, then please do that as
 # Step-by-step instructions
 ## Editing a page
 You can edit a page in one of two ways:
-1.  By selecting Edit from the Page Actions menu. If you can't see that menu then you are not logged in.
+1.  By clicking **Edit** button in the top-right corner. If you can't see that button then you are not logged in.
 1.  By submitting a pull request against the [GitHub repository](https://github.com/ietf/wiki.ietf.org).
 
 Some online tools ease the initial creation of tables in Markdown ([Table generator](https://www.tablesgenerator.com/markdown_tables); [for copy/paste from spreadsheets](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/)).
@@ -55,17 +55,19 @@ Some online tools ease the initial creation of tables in Markdown ([Table genera
 TIP: If you are editing a very long page then you can turn off live rendering to speed up page editing, with the split screen icon above the live render.
 
 ## Creating a page
-To create a page, you use the new Page icon in the upper right.  If you cannot see it then you are not logged in.
+To create a page, you use the :mdi:plus-circle-outline: icon in the upper right. If you cannot see it then you are not logged in.
 
-The first question you are asked is to provide a path for the page - please see the Page and path naming convention above.
+Select the **New Markdown Page** option from the menu.
 
-Then you are asked what Editor type you want to use - please choose a new **Markdown** page not one of the other types (code, wysiwyg, etc).
+Enter the title and description for the page and start adding content.
 
-Finally you are asked for a title for the page. Please make this consistent with the page name you chose earlier.
+When ready, click the **Create Page** button to save the page. You'll be prompted to provide a path for the page - please see the Page and path naming convention above.
 
 ## Adding an asset
-If you need to add an image or other asset (PDF) for your wiki, you can do that by using the "Insert Asset" folder icon in the left side of the editor view. From there you will be prompted to browse for the file to upload. After uploading, you will be able to perform various actions on the asset using the '...' link in the Action column of the asset list.
+If you need to add an image or other asset (PDF) for your wiki, you can do that by either:
 
+- Pasting the image into the editor directly. It will be uploaded upon saving the page.
+- Using the File Manager, which is accessible via the :mdi:image-plus-outline: **Insert Assets** icon in the left side of the editor view. From there you can upload assets (or select existing ones). After uploading / selecting the asset, click the **Insert Asset** button.
 
 # Migrating from Trac and other legacy wikis
 If you are responsible for content on an existing IETF wiki there are a number of resources available to help transition content from an existing Wiki.
