@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: '2026-12-04T20:02:11.567Z'
+date: '2026-12-05T03:54:34.685Z'
 tags:
   - iesg
 editor: markdown
@@ -39,9 +39,9 @@ Joint discussion with IAB: [BOFs and Charter reviews](https://docs.google.com/pr
 
 ## Agenda
 
-> When you add an agenda item, please change the line at the top to indicate that there *is* a meeting scheduled (remove "**NOT**"). Please enter agenda items in the appropriate sections below.
-Note that this page is public.
-{.is-info}
+> [!NOTE]
+> - When you add an agenda item, please change the line at the top to indicate that there *is* a meeting scheduled (remove "**NOT**"). Please enter agenda items in the appropriate sections below.
+> - Note that this page is public.
 
 ### Administrivia
 
