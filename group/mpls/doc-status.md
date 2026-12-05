@@ -2,7 +2,7 @@
 title: MPLS WG Document Statuses
 description: Shows the queues for document processing
 published: true
-date: '2026-12-03T22:34:23.787Z'
+date: '2026-12-05T15:05:56.975Z'
 tags: []
 editor: markdown
 dateCreated: '2023-11-20T17:40:21.250Z'
@@ -27,7 +27,6 @@ This is generally a FIFO queue, but special cases may arise and the chairs may i
 
 | Date | Draft | IPR Poll done | WG Adoption Poll | Remarks | Responsible Chair |
 | --- | --- | --- | --- | --- | --- |
-| 2026-08-25 | draft-beeram-mpls-rsvp-sr | Completed | Pending revision update  | | Tarek |
 
 ## In Adoption Poll
 
@@ -40,6 +39,7 @@ Adoption polls may succeed or fail. In the case of failure, the document moves b
 
 | Draft | Date | Action Needed | Responsible Chair | Notes |
 | --- | --- | --- | --- | -- |
+| draft-beeram-mpls-rsvp-sr | 2026-12-05 | No action required from authors | Tarek | Pending architectural decision by SPRING and possible transfer to TEAS |
 
 ## MPLS WG Documents
 
@@ -51,7 +51,6 @@ The authors have indicated to the chairs that they consider these documents read
 
 | Date | Draft | Remarks | Shepherd |
 | --- | --- | --- | --- |
-| 2026-09-28 | draft-ietf-mpls-stamp | Plan presentation at IETF-127 | Tony |
 
 ## Queued for WG Last Call
 
@@ -66,6 +65,7 @@ This is generally a FIFO queue, but special cases may arise and the chairs may i
 
 | Draft | Date Started | Date Ends | IPR Poll complete? | Shepherd | Notes |
 |---|---|---|---|---|---|
+| draft-ietf-mpls-stamp | 2026-11-24 | 2026-12-08 | No explicit poll | Tony | |
 
 ## Working Group Last Call Completed Pending Action
 
