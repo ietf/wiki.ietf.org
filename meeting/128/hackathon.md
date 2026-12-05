@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-04T22:25:43.547Z'
+date: '2026-12-05T07:38:28.354Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
@@ -193,13 +193,24 @@ For inspiration and examples of previous Hackathon projects see the [previous Ha
 Vitaly Kuzyaev, vitkuz573@gmail.com
 - **Project Info**
 Implement the MLP fragment + TLV wire codec in any language and pass the
-public Level 0 suite. About 2000 generated wire cases, one codec; no
-sessions, pacing, or FEC. 1-2 days if you have written a binary codec
-before, longer if not. Remote participation welcome.
+public Level 0 suite. About 2000 generated wire cases; one codec; no
+sessions, pacing, or FEC. No prior MLP knowledge needed.
+
+First milestone: pass `scripts/adapter-smoke.mjs` in ~30–60 minutes.
+Full Level 0: 1–2 days if you have written a binary codec before, longer if not.
+
+Remote-first: no travel required. Work asynchronously before the weekend or
+join onsite/remote on 6–7 March.
+
+What you get: a public conformance report, a row in the interop table, credit
+in the hackathon results, and a listing in the draft's implementation status.
+Your implementation stays in your repo; any language, any license.
+
 Start: https://gitlab.com/medialaneprotocol/mlp-conformance/-/blob/main/START.md
 Corpus: https://gitlab.com/medialaneprotocol/mlp-conformance
 Spec: https://datatracker.ietf.org/doc/draft-kuzyaev-medialane/
 Gate: node scripts/run.mjs --level 0 --require-level 0
+Questions: IETF Hackathon Zulip #hackathon or vitkuz573@gmail.com.
 
 ---
 
