@@ -1,8 +1,8 @@
 ---
 title: IRTF Wiki
-description: ''
+description: Internet Research Task Force
 published: true
-date: '2026-12-04T03:28:28.627Z'
+date: '2026-12-05T03:48:12.191Z'
 tags: []
 editor: markdown
 dateCreated: '2022-12-21T15:42:30.650Z'
