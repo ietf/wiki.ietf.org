@@ -2,7 +2,7 @@
 title: IAB's Role in BoFs
 description: ''
 published: true
-date: '2023-12-05T20:57:42.889Z'
+date: '2026-12-07T12:52:13.376Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-05T20:57:37.560Z'
@@ -62,7 +62,7 @@ Beyond this, IAB members who are "covering a BOF" may include any information an
 ### Mechanics for BOF Evaluation Reports
 IAB members who "covered" a BOF should send BOF evaluation reports to the IESG, copying the IAB. IAB members providing BOF coverage may also send BOF evaluation reports to BOF chairs, other BOF proponents, or the BOF community of interest, if that seems helpful, and if an IAB member providing the report is willing to remain engaged (for example, helping to refine proposed charter text) after the BOF itself.
 
-The IESG may share any or all of the contents of BOF evaluation reports with the BOF proponents and/or the larger BOF community, as seems helpful.
+The IESG member may share any or all of the contents of BOF evaluation reports with the BOF proponents and/or the larger BOF community, as seems helpful.
 
 If an IAB member "covering a BOF" needs to make private observations, the IAB member will make these observations in a separate e-mail that goes only to the IESG and IAB. This report will be clearly marked "PRIVATE:". This separate marking might be appropriate if (for example) the IAB member's BOF evaluation includes observations about the BOF proponents or BOF community itself.
 
