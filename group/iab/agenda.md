@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-04T01:21:32.241Z'
+date: '2026-12-08T02:41:22.235Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -22,7 +22,10 @@ dateCreated: '2023-12-04T23:35:41.632Z'
 ### 1. IGF Prep 
 [Gdoc](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
 
-### 2. Executive Session: Appeal
+### 2. RETN Order
+[Blog](https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/) 
+
+### 3. Executive Session: Appeal
 [Gdoc](https://docs.google.com/document/d/1gB4NcZltZvTfXxSOLtWYNilRQz5_2T5i3w6rGZXd6aI/edit?usp=sharing)
 
 ## Regrets
