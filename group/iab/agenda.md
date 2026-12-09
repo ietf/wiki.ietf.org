@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-09T05:40:31.026Z'
+date: '2026-12-09T10:29:55.137Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -43,6 +43,7 @@ dateCreated: '2023-12-04T23:35:41.632Z'
 - [Architecture Principle Document](https://github.com/mnot/draft-iab-arch-principles)
 - RG Reviews
 - PQWS Workshop report
+- IAB Public List Moderation 
 
 
 
