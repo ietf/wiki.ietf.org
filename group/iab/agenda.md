@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-09T10:29:55.137Z'
+date: '2026-12-09T20:18:13.531Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -29,7 +29,8 @@ dateCreated: '2023-12-04T23:35:41.632Z'
 [Gdoc](https://docs.google.com/document/d/1gB4NcZltZvTfXxSOLtWYNilRQz5_2T5i3w6rGZXd6aI/edit?usp=sharing)
 
 ## Regrets
-
+Ali
+Yaroslav
 
 ### Potential Additional Topic for this or future meeting
 - Executive Session: IESG Confirmation
