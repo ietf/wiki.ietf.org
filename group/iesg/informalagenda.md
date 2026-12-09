@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: '2026-12-09T23:03:45.177Z'
+date: '2026-12-09T23:44:36.316Z'
 tags:
   - iesg
 editor: markdown
@@ -50,9 +50,11 @@ Joint discussion with IAB: [BOFs and Charter reviews](https://docs.google.com/pr
 ### Management Issues
 1. [IESG Inquiry #1](https://docs.google.com/presentation/d/1SLZ2zQE4T8sL9_iD72tuHVc3xf5q3S1hbLEZbrMBD-k/edit?slide=id.h5fada33f2653caa5_0_18#slide=id.h5fada33f2653caa5_0_18) (Roman)
 
-2. Appeal Processing (Roman)
+2. [STPA of the AI Use In Standards Process](https://docs.google.com/spreadsheets/d/1y7R82u6UeBKNz5QfiPDi-NHbmxsjTRiYd_wnPhLkBq4/edit?gid=0#gid=0) (Roman)
 
-3. [Normative references that haven't passed WGLC](https://docs.google.com/presentation/d/1wKHFR91V4WtdGMckMLmbtXpquWjbC8jvIoWgyi3FdVc/edit?usp=sharing) (Mahesh)
+3. Appeal Processing (Roman)
+
+4. [Normative references that haven't passed WGLC](https://docs.google.com/presentation/d/1wKHFR91V4WtdGMckMLmbtXpquWjbC8jvIoWgyi3FdVc/edit?usp=sharing) (Mahesh)
 
 ### WG News 
 
