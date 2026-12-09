@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-08T07:36:17.627Z'
+date: '2026-12-09T05:40:31.026Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -19,10 +19,10 @@ dateCreated: '2023-12-04T23:35:41.632Z'
 
 * Webex Link: https://ietf.webex.com/ietf/j.php?MTID=m8ef32e2a781eff7b7fd60c10cc1672ce
 
-### 1. IGF Prep 
+### 1. IGF Prep (Dhruv/Yaroslav)
 [Gdoc](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
 
-### 2. RETN Order
+### 2. RETN Order (Jason)
 [Blog](https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/) 
 
 ### 3. Executive Session: Appeal
