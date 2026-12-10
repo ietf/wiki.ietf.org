@@ -2,35 +2,60 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-09T20:18:13.531Z'
+date: '2026-12-10T00:19:41.979Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
 ---
 
-# IAB Informal Meeting Agenda: 2026-12-09, 23:00 UTC (1 hour)
+# IAB Formal Meeting Agenda: 2026-12-16, 14:00 UTC (2 hours)
 
 
-## There WILL be a meeting on 2026-12-09
+## There WILL be a meeting on 2026-12-16
 
 > [!NOTE]
 > When you add an agenda item, please change the line at the top to indicate that there *is* a meeting scheduled (remove "**NOT**"). Please enter agenda items below.
 ## Details
 
-* Webex Link: https://ietf.webex.com/ietf/j.php?MTID=m8ef32e2a781eff7b7fd60c10cc1672ce
+* Webex Link: https://ietf.webex.com/ietf/j.php?MTID=mee6d2cc34e2ac480d40cb192ff604fc9
 
-### 1. IGF Prep (Dhruv/Yaroslav)
-[Gdoc](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
 
-### 2. RETN Order (Jason)
-[Blog](https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/) 
+## 1. Administrivia (Cindy) 
 
-### 3. Executive Session: Appeal
-[Gdoc](https://docs.google.com/document/d/1gB4NcZltZvTfXxSOLtWYNilRQz5_2T5i3w6rGZXd6aI/edit?usp=sharing)
+### 1.1. Attendance
+
+### 1.2. Agenda bash and announcements
+
+### 1.3. Meeting Minutes
+
+For approval
+
+- 2026-10-21 business meeting - (submitted 2026-10-22)
+    OK from: Dhruv
+
+- 2026-11-15 business meeting - (submitted 2026-11-16)
+    OK from: Dhruv
+
+- 2026-11-17 business meeting - (submitted 2026-11-20)
+    OK from: Dhruv
+
+- 2026-11-19 business meeting - (submitted 2026-11-19)
+    OK from: Dhruv
+
+## 2. Monthly Reports (Liaisons, etc.)
+
+- IRTF Chair
+- IESG Liaison
+- ICANN Board Liaison
+- IANA Liaison
+- IAB Outreach Coordinator
+- Internet Society Liaison
+- Liaison Coordinators
+- NomCom Liaison
+
 
 ## Regrets
-Ali
-Yaroslav
+- Mark
 
 ### Potential Additional Topic for this or future meeting
 - Executive Session: IESG Confirmation
