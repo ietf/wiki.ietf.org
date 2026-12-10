@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: '2026-12-10T07:40:38.407Z'
+date: '2026-12-10T13:13:33.874Z'
 tags:
   - iesg
 editor: markdown
@@ -54,9 +54,9 @@ Joint discussion with IAB: [BOFs and Charter reviews](https://docs.google.com/pr
 
 3. Appeal Processing (Roman)
 
-4. [Normative references that haven't passed WGLC](https://docs.google.com/presentation/d/1wKHFR91V4WtdGMckMLmbtXpquWjbC8jvIoWgyi3FdVc/edit?usp=sharing) (Mahesh)
+4. Request for document removal, cfr email request (Éric but not a stakeholder)
 
-5. Request for document removal, cfr email request (Éric but not a stakeholder)
+5. [Normative references that haven't passed WGLC](https://docs.google.com/presentation/d/1wKHFR91V4WtdGMckMLmbtXpquWjbC8jvIoWgyi3FdVc/edit?usp=sharing) (Mahesh)
 
 6. [Update on simplified IESG Statement on References](https://docs.google.com/document/d/1E_k9mLQYtL-HQ7vgGqaGXPS6eKxUWQqX/edit) (Med)
 
