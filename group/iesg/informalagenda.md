@@ -2,7 +2,7 @@
 title: Informal Telechat Agenda
 description: Topics for the next IESG Informal Telechat
 published: true
-date: '2026-12-10T13:13:33.874Z'
+date: '2026-12-10T14:43:10.692Z'
 tags:
   - iesg
 editor: markdown
@@ -52,7 +52,7 @@ Joint discussion with IAB: [BOFs and Charter reviews](https://docs.google.com/pr
 
 2. [STPA of the AI Use In Standards Process](https://docs.google.com/spreadsheets/d/1y7R82u6UeBKNz5QfiPDi-NHbmxsjTRiYd_wnPhLkBq4/edit?gid=0#gid=0) (Roman)
 
-3. Appeal Processing (Roman)
+3. [Appeal Processing](https://docs.google.com/presentation/d/1PR0_5W7zdVi4XkVjqEewYJNu-V1eBlVXozHVZlVO0QE/edit?slide=id.p#slide=id.p) (Roman)
 
 4. Request for document removal, cfr email request (Éric but not a stakeholder)
 
