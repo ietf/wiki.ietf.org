@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-10T00:19:41.979Z'
+date: '2026-12-11T19:42:10.609Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -52,6 +52,51 @@ For approval
 - Internet Society Liaison
 - Liaison Coordinators
 - NomCom Liaison
+
+## 3. Mid-Term Internet Area Director Confirmation
+
+  Via e-vote, the IAB confirmed the mid-term Internet Area Director 
+  Appointment. Roman Danyliw (IETF Chair) and Warren Kumari were recused 
+  from this confirmation.
+
+## 4. Response to "Complaint to IAB regarding payment requirements"
+
+  Via e-vote, the IAB approved a response to this appeal.
+
+
+## 5. Updated IAB Statement on Submitting Appeals to the IAB.
+
+  Via e-vote, the IAB approved an updated statement on submitting 
+  appeals to the IAB.
+
+
+## 6. Updates from IGF
+
+  Goal: Updates from the team at IGF.
+
+
+## 7. ISE Survey
+
+  Goal: Finish/record e-vote
+
+
+## 8. Follow-up from Discussion with IESG on BOFs and Charter Reviews
+
+  Goal: Any follow-up discussions or actions needed?
+
+
+## 9. Review of Open Issues for Responsibilities (Dhruv)
+
+  GitHub: https://github.com/orgs/intarchboard/projects/7/views/1
+
+
+## 10. Executive Session: IESG Slate Confirmation
+
+  Goal: Confirm slate (if it has been presented to the IAB by this 
+  meeting)
+
+
+## 11. Executive Session: Appeal (Complaint regarding draft-ietf-tls-mldsa)
 
 
 ## Regrets
