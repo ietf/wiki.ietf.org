@@ -2,7 +2,7 @@
 title: CATS Virtual Interim 2026-12-10
 description: ''
 published: true
-date: '2026-12-11T09:59:03.042Z'
+date: '2026-12-11T10:13:05.413Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T20:13:09.804Z'
@@ -74,31 +74,52 @@ Yixuan Yang
 Peng Liu: The problem is good. We need more description of the problem to help understanding. Don't hurry to propose a protocol solution - you might contribute to the Protocol Applicabilty draft.
 
 ### CATS Control Plane
-#### 3.1. draft-zhangb-cats-centralized-control-plane
-A Centralized Control Plane for Computing-Aware Traffic Steering
+#### 3.2. draft-zhang-cats-clients-request-packet
+Carriage of CATS Service Identification and Request Constraints
 Bowen Shen
 12 mins [12 : 77]
 
-Adrian: I see two things
+Adrian: I see two things: 
+- Control Plane: Does the Protocol Applicability already cover that?
+- Forwarding Plane: Which could be managed by different control planes.
+I think it would be very helpful to separate the two.
 
-#### 3.2. draft-zhang-cats-clients-request-packet
-Carriage of CATS Service Identification and Request Constraints
+Cheng Li: What is the thing that we could standardise?
+
+Bowen: The CPS
+
+Bin: This draft is Informational. We will need to standardise the messages between C-PS to C-MS.
+
+Mengfei Zhu: C-PS is responsible for making selections. Are you splitting PCE from C-PS or dividing the responsiblity?
+
+Bin: PCE is a component of C-PS. Let's talk more on the mailng list.
+
+#### 3.1. draft-zhangb-cats-centralized-control-plane
+A Centralized Control Plane for Computing-Aware Traffic Steering
+Yina Dai
 12 mins [12 : 89]
 
-
+Adrian: Please think very carefully about the per-packet overhead. Keep it small, and discuss it in the draft.
 
 ### Relationship to AI Agents (see also 2.1)
 #### 4.1. draft-mo-cats-agent-state-affinity
 State, Storage, and Compute Affinity for AI Agent Service Selection in Computing-Aware Traffic Steering
+Dewei Yang
 10 mins [12 : 99]
 
 #### 4.2. draft-mo-cats-agent-selection-mapping
 A Selection Mapping Framework for AI Agent Services in Computing-Aware Traffic Steering
 10 mins [10 : 109]
+> Presentation skipped. Please see slides and read draft.
 
 #### 4.3. draft-zhang-cats-token-aware-ts
 A Token-aware Traffic Steering Solution for Agent Service
+Naihan Zhang
 10 mins [10 : 119]
+
+Guanming: Really interesting. Tokens are important.
+
+Cheng: I think it is a good discussion. I am not sure that a solution can be made scalable.
 
 ### Any Other Business
 1 min [1 : 120]
