@@ -2,7 +2,7 @@
 title: CATS Virtual Interim 2026-12-10
 description: ''
 published: true
-date: '2026-12-10T20:13:09.804Z'
+date: '2026-12-11T09:59:03.042Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T20:13:09.804Z'
@@ -18,32 +18,74 @@ Adrian: Presenters please make a big effort to keep to your time slot. The chair
 ### CATS Services
 #### 2.1. draft-mo-cats-agent-service-characteristics
 AI Agent Service Characteristics and Their Implications for Computing-Aware Traffic Steering
+Yijun Mo
 12 mins [12 : 17]
+
+Adrian: Presentation ran out of time. Please think about how these characteristics are different from or a superset of regular CATS characteristics.
 
 #### 2.2. draft-zhangb-cats-cmas
 Public Service Platform for Computing-Aware Traffic Steering (CATS)
+Yina Dai
 12 mins [12 : 29]
+
+Adrian: The word "service" is used a lot for different meanings. It is tricky to solve this problem, but it may be a bit confusing.
+
+Bin Zhang: Next version will update to make "service" more clear. We want to make computing unit visible as a service.
+
+Guanming Zeng: I think you define a service platform for CATS. Is this in conflict with the CATS Framework?
+
+Yina: I don't think it conflicts
+
+Guanming: It is a kind of registration platform. So it is an additional component?
+
+Bin: It is a complement to the Framework.
+
+Adrian: Maybe make the relationship to the Framework clearer in next revision.
 
 #### 2.3. draft-zhangb-cats-service-metrics-op
 Computing Service Metric Definitions and Operation under CATS
+Yina Dai
 12 mins [12 : 41]
+
+Adrian: Is there material that should merge into the Metrics draft?
+
+Yina: Unsure. We think it is different.
+
+Bin: We have a different design mechanism.
+
+Meihui Liu: Question about Join Seclection Function. Selection is made according to compute time and delay. In a deployment, is it possible that many requests are attracted to one site. Is there scope for load balancing?
+
+Bin: Yes, but different clients may have different service requirements.But we can balance load based on GAS value.
+
+Guanming: I don't think it is suitable to merge into the Metrics draft because CMS is an application of the customisation definition - it is just an implementation option.
 
 #### 2.4. draft-zhangb-cats-csma-implementation
 CATS C-SMA Service-Metrics Snapshots and C-SMA-to-C-PS Transport Bindings
+Yixuan Yang
 12 mins [12 : 53]
+
+Adrian: It is good that you have looked into Security and that you are identifying the next steps for the draft.
 
 #### 2.5. draft-zhangb-cats-sci-implementation
 Metric Snapshot Exchange between SCI and C-SMA in CATS
+Yixuan Yang
 12 mins [12 : 65]
+
+Peng Liu: The problem is good. We need more description of the problem to help understanding. Don't hurry to propose a protocol solution - you might contribute to the Protocol Applicabilty draft.
 
 ### CATS Control Plane
 #### 3.1. draft-zhangb-cats-centralized-control-plane
 A Centralized Control Plane for Computing-Aware Traffic Steering
+Bowen Shen
 12 mins [12 : 77]
+
+Adrian: I see two things
 
 #### 3.2. draft-zhang-cats-clients-request-packet
 Carriage of CATS Service Identification and Request Constraints
 12 mins [12 : 89]
+
+
 
 ### Relationship to AI Agents (see also 2.1)
 #### 4.1. draft-mo-cats-agent-state-affinity
