@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-11T19:43:56.579Z'
+date: '2026-12-14T16:55:22.443Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -155,7 +155,7 @@ See [2026-2027 Schedule](https://wiki.ietf.org/group/iab/2026-schedule)
 <!--
 ### Alternate Zoom info:
 
-* [Zoom link](https://ietf.zoom.us/j/2649121587?pwd=dVJXTHRoQ2RqeE5tY2huWFFDdTFpdz09)
+* [Zoom link](https://ietf.zoom.us/j/2649121587?pwd=dVJXTHRoQ2RqeE5tY2huWFDdTFpdz09)
 * Passcode: 1234
 -->
 
