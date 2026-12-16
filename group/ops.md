@@ -2,7 +2,7 @@
 title: OPS Area (Operations & Management)
 description: ''
 published: true
-date: '2026-11-25T20:45:46.875Z'
+date: '2026-12-16T09:11:33.406Z'
 tags: []
 editor: markdown
 dateCreated: '2022-12-20T00:25:37.192Z'
@@ -138,6 +138,8 @@ List of [YANG typedefs](http://www.netconfcentral.org/typedeflist).
 
  * [Directorates](/group/ops/Directorates)
  * [OPS Directorate](https://datatracker.ietf.org/group/opsdir/about/)
+   - [OPSDIR review template](https://github.com/IETF-OPS-DIR/Review-Template/blob/main/opsdir-review-template.md)
+   - [OPSDIR review checklist](https://github.com/IETF-OPS-DIR/Review-Template/blob/main/review-checklist.md)
  * [AAA-Doctors](/group/dime/aaadoctors)
  * [YANG Doctors Page](https://datatracker.ietf.org/group/yangdoctors/about/)
  * [MIB Doctors Page](https://datatracker.ietf.org/group/mibdoctors/about/)
