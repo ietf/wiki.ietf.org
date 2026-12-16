@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-14T16:55:22.443Z'
+date: '2026-12-16T08:41:29.056Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -103,20 +103,16 @@ For approval
 - Mark
 
 ### Potential Additional Topic for this or future meeting
-- Executive Session: IESG Confirmation
-- Executive Session: Appeals
-- ITU-PP-26 Recap
+- PQ Workshop report 
 - [Proposed RIR Admin Support Group](https://docs.google.com/document/d/1PJyHlPyaX6o6is9mINItR-RjVC3Y3yZnGK7Qw_LyXIY/edit?usp=sharing)
 - [De-Facto Vs Open Standards](https://docs.google.com/document/d/1tGbZ2LwCwGneB7FwsHBPBdMzaSqwputt_bwBaUB_1r4/edit?usp=sharing)
-- [Topics for future IAB+IESG discussions](https://wiki.ietf.org/group/iab/iab-iesg)
-- ISE Survey Report, blog, wiki
 - Year 2038 (and other years) problems
 - [Architecture Principle Document](https://github.com/mnot/draft-iab-arch-principles)
 - RG Reviews
-- PQWS Workshop report
 - IAB Public List Moderation 
+- IGF & ITU-PP-26 Recap
 
-
+- [Topics for future IAB+IESG discussions](https://wiki.ietf.org/group/iab/iab-iesg)
 
 
 
