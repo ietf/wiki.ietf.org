@@ -2,7 +2,7 @@
 title: YANG module security considerations
 description: ''
 published: true
-date: '2026-12-04T01:21:43.460Z'
+date: '2026-12-16T08:49:01.619Z'
 tags: []
 editor: markdown
 dateCreated: '2022-12-20T00:44:50.512Z'
@@ -18,6 +18,27 @@ In particular, writable data nodes that could be especially disruptive if abused
 Similarly, readable data nodes that contain especially sensitive information or that raise significant privacy concerns MUST be explicitly listed by name and the reasons for the sensitivity/privacy concerns MUST be explained.
 
 Further, if new RPC operations have been defined, then the security considerations of each new RPC operation MUST be explained.
+
+## Particularly sensitive nodes
+
+The template asks authors to list any particularly sensitive writable data nodes, readable data nodes, and RPC or action operations. This section explains what "particularly sensitive" means.
+
+"Particularly sensitive" data nodes and operations are of two kinds:
+
+* **Security**: nodes or operations whose disclosure or misuse lets an attacker do more than change the device's configuration. For example, they could let the attacker gain access to the device or to other systems, read or alter protected traffic, or change who is allowed to manage the device. Examples are credentials, passwords, cryptographic keys, and the NACM configuration itself.
+* **Privacy**: nodes that contain personal data or identities, as defined in [RFC6973](https://www.rfc-editor.org/info/rfc6973). Examples are customer or subscriber names, subscriber identifiers, and per-session information.
+
+A practical test is whether an operator would redact the node when archiving device configurations, or would keep it in a keystore rather than in a configuration generator.
+
+Most other configuration is sensitive only in the general sense that the template already describes. An attacker with write access can disrupt the device. If the attacker misconfigures items such as routing policy, VLANs, MTUs, or timers, the disruption can spread to the network around the device. Such nodes do not need to be listed individually.
+
+Particularly sensitive nodes are normally protected by a "nacm:default-deny-write" or "nacm:default-deny-all" extension statement. Such a statement is a strong signal, but it is not the test itself. If a node meets the test but has no such statement, either add one or explain in the Security Considerations why it is not used.
+
+The test is meant to guide authors and reviewers, not to settle every case. If a node is borderline, a warning in its "description" statement may be more useful than an entry in the Security Considerations.
+
+> This guidance does not change the template text below. It will be carried into the next update of [RFC9907](https://www.rfc-editor.org/info/rfc9907).
+{.is-info}
+
 
 ## X.  Security Considerations
 
@@ -39,6 +60,9 @@ There are a number of data nodes defined in this YANG module that are writable/c
 
 > If the data model contains any particularly sensitive data nodes, e.g., ones that are protected by a "nacm:default-deny-write" or a "nacm:default-deny-all" extensions statement, then those subtrees and data nodes must be listed, with an explanation of the associated security risks with a focus on how they can be disruptive if abused. Otherwise, replace "The following subtrees and data nodes have particular sensitivities/vulnerabilities:" with:
 > "There are no particularly sensitive writable data nodes."
+
+> See [Particularly sensitive nodes](#particularly-sensitive-nodes) for what counts as particularly sensitive.
+
 <!-- {blockquote:.is-info} -->
 
 ### Readable nodes section:
@@ -49,6 +73,9 @@ Some of the readable data nodes in this YANG module may be considered sensitive 
 
 > You must evaluate whether the data model contains any readable data nodes (those are all the "config false" nodes, but also all other nodes because they can also be read via operations like get or get-config) that are particularly sensitive or vulnerable (e.g., if they might reveal customer information or violate personal privacy laws). Typically, particularly sensitive readable data nodes are ones that are protected by a "nacm:default-deny-read" or a "nacm:default-deny-all" extensions statement. Otherwise, replace "Specifically, the following subtrees and data nodes have particular sensitivities/vulnerabilities:" with: 
 > "There are no particularly sensitive readable data nodes."
+
+> See [Particularly sensitive nodes](#particularly-sensitive-nodes) for what counts as particularly sensitive.
+
 <!-- {blockquote:.is-info} -->
 
 
@@ -60,6 +87,9 @@ Some of the RPC or action operations in this YANG module may be considered sensi
 
 > If the data model contains any particularly sensitive RPC or action operations, then those operations must be listed here, along with an explanation of the associated specific sensitivity or vulnerability concerns. Otherwise, replace "Specifically, the following operations have particular sensitivities/ vulnerabilities:": 
 >"There are no particularly sensitive RPC or action operations."
+
+> See [Particularly sensitive nodes](#particularly-sensitive-nodes) for what counts as particularly sensitive.
+
 <!-- {blockquote:.is-info} -->
 
 
@@ -93,6 +123,7 @@ Modules that use the groupings that are defined in this document should identify
   * Nit: clarified instructions about particulalry sensitive nodes [Med:2026-07-15]
   * Updated reference to RFC 8446 to RFC 9846 (published July 2026) [SG: 2026-08-27]
   * Corrected SSH transport reference (RFC4252 → RFC4253) and cited RFC4252 for mutual authentication [MJ:2026-10-16]
+  * Added "Particularly sensitive nodes" guidance, after NETMOD discussion (closed 2026-12-14); under SAAG review until 2027-01-11 [MJ:2026-12-16]
   
   
 
