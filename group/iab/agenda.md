@@ -2,7 +2,7 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: '2026-12-16T08:41:29.056Z'
+date: '2026-12-16T08:42:54.804Z'
 tags: []
 editor: markdown
 dateCreated: '2023-12-04T23:35:41.632Z'
@@ -111,6 +111,7 @@ For approval
 - RG Reviews
 - IAB Public List Moderation 
 - IGF & ITU-PP-26 Recap
+- Architecture Radar
 
 - [Topics for future IAB+IESG discussions](https://wiki.ietf.org/group/iab/iab-iesg)
 
