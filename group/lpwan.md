@@ -1,15 +1,15 @@
 ---
 title: LPWAN WG - IPv6 over Low Power Wide-Area Networks
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:52:55.380Z
-tags: 
+date: '2026-12-04T01:21:39.885Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-16T16:43:23.252Z
+dateCreated: '2022-12-16T16:43:23.252Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the LPWAN Working Group
 
 Participation at the IETF, online meetings and mailing list discussions are publicly available and subject to the [IETF Note Well](https://www.ietf.org/about/note-well.html).
@@ -28,3 +28,4 @@ In addition to the WG documents, you can find some related readings in the follo
 ---
 
 *The content of this page was last updated on 2016-12-13. It was migrated from the old Trac wiki on 2022-12-16.*
+

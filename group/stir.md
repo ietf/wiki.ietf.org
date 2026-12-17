@@ -1,15 +1,15 @@
 ---
 title: STIR WG - Secure Telephone Identity Revisited
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:33:28.026Z
-tags: 
+date: '2026-12-04T01:21:47.163Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T22:44:55.928Z
+dateCreated: '2022-12-21T22:44:55.928Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # STIR Working Group 
 This Wiki page is to support the STIR WG.
 

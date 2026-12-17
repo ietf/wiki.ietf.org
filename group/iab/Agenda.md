@@ -2,37 +2,46 @@
 title: Agenda
 description: Agenda and information for IAB Meetings
 published: true
-date: 2026-07-23T13:22:11.133Z
+date: 2026-12-03T17:03:34.010Z
 tags: 
 editor: markdown
 dateCreated: 2023-12-04T23:35:41.632Z
 ---
 
-# IAB Informal Meeting Agenda: 2026-08-05, 06:00 UTC (1 hour)
+# IAB Informal Meeting Agenda: 2026-12-09, 23:00 UTC (1 hour)
 
 
-## There WILL be a meeting on 2026-08-05
+## There WILL be a meeting on 2026-12-09
 
 > When you add an agenda item, please change the line at the top to indicate that there *is* a meeting scheduled (remove "**NOT**"). Please enter agenda items below.
 {.is-info}
 ## Details
 
-* Webex Link: https://ietf.webex.com/ietf/j.php?MTID=m46aa6544da712caf5f976f5c47ae393f
+* Webex Link: https://ietf.webex.com/ietf/j.php?MTID=m8ef32e2a781eff7b7fd60c10cc1672ce
 
+### 1. IGF Prep 
+[Gdoc](https://docs.google.com/document/d/17Vdj0dgv1VyoblRrRL1ewZPNz9u3YqPjnUOtS6O9bc8/edit?usp=sharing)
 
-
-
-## Agenda
-
-### 1. IAB statement on Age-Based Restrictions (Mark)
-
-Context: [Document](https://docs.google.com/document/d/1RL3C24TRsocxDaG6uNKeT2F3V6L6FC5i6vuIMLkxwlE/edit?usp=sharing) 
-
-### 2. ISE Survey
-
-Context: [Document](https://docs.google.com/document/d/1eR72hBv1TZTAJONVVfmmRxQ9zRsMIG01JLlCtZrGG9Y/edit?tab=t.0)
+### 2. Executive Session: Appeal
+[Gdoc](https://docs.google.com/document/d/1gB4NcZltZvTfXxSOLtWYNilRQz5_2T5i3w6rGZXd6aI/edit?usp=sharing)
 
 ## Regrets
+
+
+### Potential Additional Topic for this or future meeting
+- Executive Session: IESG Confirmation
+- Executive Session: Appeals
+- ITU-PP-26 Recap
+- [Proposed RIR Admin Support Group](https://docs.google.com/document/d/1PJyHlPyaX6o6is9mINItR-RjVC3Y3yZnGK7Qw_LyXIY/edit?usp=sharing)
+- [De-Facto Vs Open Standards](https://docs.google.com/document/d/1tGbZ2LwCwGneB7FwsHBPBdMzaSqwputt_bwBaUB_1r4/edit?usp=sharing)
+- [Topics for future IAB+IESG discussions](https://wiki.ietf.org/group/iab/iab-iesg)
+- ISE Survey Report, blog, wiki
+- Year 2038 (and other years) problems
+- [Architecture Principle Document](https://github.com/mnot/draft-iab-arch-principles)
+- RG Reviews
+- PQWS Workshop report
+
+
 
 
 
@@ -40,28 +49,8 @@ Context: [Document](https://docs.google.com/document/d/1eR72hBv1TZTAJONVVfmmRxQ9
 
 See [2026-2027 Schedule](https://wiki.ietf.org/group/iab/2026_Schedule)
     
-### 2026-07-18 - 2026-07-24: [IETF 126 Vienna](https://wiki.ietf.org/en/group/iab/Agenda126)
-
-- 2026-08-05 Informal 0600-0700 UTC
-- 2026-08-12 Informal 1400-1500 UTC
-- 2026-08-19 Informal 2300-0000 UTC
-- **2026-08-26 Formal 1300-1500 UTC**
-- 2026-09-02 Informal 0600-0700 UTC
-- 2026-09-09 Informal 1400-1500 UTC
-- 2026-09-16 Informal 2300-0000 UTC
-- **2026-09-23 Formal 1300-1500 UTC**
-- 2026-09-30 Informal 0600-0700 UTC
-- 2026-10-07 Informal 1400-1500 UTC
-- 2026-10-14 Informal 2300-0000 UTC
-- **2026-10-21: Formal 1300-1500 UTC**
-- 2026-10-28 Informal 0600-0700 UTC
-- 2026-11-04 Informal 1400-1500 UTC
-
-### 2026-11-14 - 2026-11-20: IETF 127 
-
-- 2026-12-02 Informal 1600-1700 UTC
 - 2026-12-09 Informal 2300-0000 UTC
-- **2026-12-16 Formal 1400-1600 UTC**
+- **2026-12-16 Formal 1400-1600 UTC** (Nomcom IESG Confirmation)
 
 ### 2026-12-23 - 2027-01-06 Holiday Break 
 
@@ -77,8 +66,6 @@ See [2026-2027 Schedule](https://wiki.ietf.org/group/iab/2026_Schedule)
 
 ## Future Unscheduled Topics 
 
-
-- ISE Survey 
 - ETSI liaison discussion
 - WBA liaison discussion
 
@@ -88,7 +75,7 @@ See [2026-2027 Schedule](https://wiki.ietf.org/group/iab/2026_Schedule)
 
 ## Past Teleconferences 
 
-* [Past IAB Teleconferences - Datatracker](https://datatracker.ietf.org/group/iab/meetings/)
+* [Past Formal IAB Business Meetings - Datatracker](https://datatracker.ietf.org/group/iab/meetings/)
 
 
 <!--

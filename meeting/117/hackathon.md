@@ -1,11 +1,13 @@
 ---
 title: IETF 117 Hackathon
-description: 
+description: ''
 published: true
-date: 2023-07-24T20:36:20.661Z
-tags: meeting information, hackathon
+date: '2026-12-04T01:21:51.328Z'
+tags:
+  - meeting-information
+  - hackathon
 editor: markdown
-dateCreated: 2023-04-05T18:18:15.719Z
+dateCreated: '2023-04-05T18:18:15.719Z'
 ---
 
 # IETF 117 Hackathon 
@@ -624,4 +626,5 @@ Don’t see anything that interests you? Feel free to add a project to the list,
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+
 

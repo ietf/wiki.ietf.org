@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-ls-flex-algo implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:54:56.249Z
-tags: 
+date: '2023-03-13T06:54:56.249Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:54:49.995Z
+dateCreated: '2023-03-13T06:54:49.995Z'
 ---
 
 The following lists current implementation supported, and in some cases the initial version which includes the support.

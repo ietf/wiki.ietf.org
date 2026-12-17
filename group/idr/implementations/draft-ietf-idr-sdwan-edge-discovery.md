@@ -1,11 +1,11 @@
 ---
-title: SDWAN Implementation Page 
-description: 
+title: SDWAN Implementation Page
+description: ''
 published: true
-date: 2026-07-19T16:47:15.654Z
-tags: 
+date: '2026-07-19T16:47:17.143Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-29T03:28:02.241Z
+dateCreated: '2023-03-29T03:28:02.241Z'
 ---
 
 # SDWAN Implementation Page 
@@ -65,4 +65,5 @@ This implementation has both controller and router clients. The feature support 
 none [1]: https://eos.arista.com/eos-4-26-2f/dps-vpn-scaling-using-bgp
 BGP TEN = BGP tunnel encapsulation attribute 
 {.dense}
+
 

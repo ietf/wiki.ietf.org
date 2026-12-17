@@ -1,11 +1,11 @@
 ---
 title: Section 6.1 BGP base systems
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:41:33.143Z
-tags: 
+date: '2023-03-13T07:41:33.143Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:41:27.585Z
+dateCreated: '2023-03-13T07:41:27.585Z'
 ---
 
 # Section 6.1 BGP base sytems

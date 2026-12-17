@@ -1,11 +1,11 @@
 ---
 title: Mailing List Archiving
-description: 
+description: ''
 published: true
-date: 2023-02-19T19:56:54.627Z
-tags: 
+date: '2023-02-19T19:56:54.627Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T19:56:50.544Z
+dateCreated: '2023-02-19T19:56:50.544Z'
 ---
 
 # Proposed IESG Statement regarding mailing list archiving
@@ -34,3 +34,4 @@ IETF mailing lists are currently archived on our servers in FTP files containing
 ---
 
 *The content of this page was last updated on 2014-07-04. It was migrated from the old Trac wiki on 2023-02-17.*
+

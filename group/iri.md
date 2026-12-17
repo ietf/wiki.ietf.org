@@ -1,15 +1,15 @@
 ---
 title: IRI WG (Concluded)
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:08:01.698Z
-tags: 
+date: '2026-12-04T01:21:39.333Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-09T22:27:49.276Z
+dateCreated: '2023-01-09T22:27:49.276Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # Issue Tracker for IRI documents
 This is the issue tracker for the [IRI working group](http://tools.ietf.org/wg/iri/)

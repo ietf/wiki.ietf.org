@@ -1,15 +1,15 @@
 ---
 title: CCAMP WG - Common Control and Measurement Plane
-description: 
+description: ''
 published: true
-date: 2026-07-23T22:56:17.752Z
-tags: 
+date: '2026-12-04T01:21:26.920Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-05T16:44:49.242Z
+dateCreated: '2022-11-05T16:44:49.242Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the IETF CCAMP WG Wiki
 
 This Wiki contains additional information for the IETF CCAMP working group.
@@ -405,3 +405,4 @@ Contributors
 ---
 
 *The content of this page was last updated on 2014-10-22. It was migrated from the old Trac wiki on 2023-01-12.*
+

@@ -1,15 +1,15 @@
 ---
 title: RTGWG - Routing Area Working Group Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:31:56.309Z
-tags: 
+date: '2026-12-04T01:21:45.947Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-22T00:43:20.094Z
+dateCreated: '2022-12-22T00:43:20.094Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the RTGWG Wiki 
 The charter of the Routing Area working group (RTGWG) can be found at https://datatracker.ietf.org/wg/rtgwg/charter/. This charter gives the RTGWG two main functions.
 

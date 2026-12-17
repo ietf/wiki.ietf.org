@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Example Class 2 Attester
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-08-31T15:36:20.854Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:28:01.509Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -13,10 +13,10 @@ This is part of the [RATS Atomic Composite](atomic-composites) visual language.
 ~~~ aasvg
 .-----------.
 | Verifier  |
-'-+---------'
-  |       ^             |   .-.
-  v       |       .---->+--+ B |
-.---------+-.     |     |   '-'
+'---------+-'
+  ^       |             |   .-.
+  |       V       .---->+--+ B |
+.-+-------+-.     |     |   '-'
 |    RP     +-----+
 +-----------+     |     |   .-.
 | Conveyer  |     '---->+--+ C |
@@ -49,3 +49,4 @@ Besides, there are further questions:
 
 1. a question whether a lead attester is in front of B and C
 2. a question about unnecessary conflation of RP/Verifier and Lead attester -- they probably need to be modelled as separate entities
+

@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-model
-description: 
+description: ''
 published: true
-date: 2023-03-29T03:15:05.313Z
-tags: 
+date: '2023-03-29T03:15:05.313Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:16:56.448Z
+dateCreated: '2023-03-13T07:16:56.448Z'
 ---
 
 ## Implementation report for draft-ietf-idr-bgp-model
@@ -49,3 +49,4 @@ This web page has the following sections
 ---
 
 *The content of this page was last updated on 2016-07-06. It was migrated from the old Trac wiki on 2023-03-12.*
+

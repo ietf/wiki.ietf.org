@@ -1,11 +1,11 @@
 ---
 title: IETF 123 Hackathon Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2025-07-21T15:08:22.346Z
-tags: 
+date: '2025-07-21T15:08:23.568Z'
+tags: []
 editor: markdown
-dateCreated: 2025-07-18T12:23:08.243Z
+dateCreated: '2025-07-18T12:23:08.243Z'
 ---
 
 # Hackdemo Happy Hour

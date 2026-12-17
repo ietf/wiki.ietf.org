@@ -1,11 +1,11 @@
 ---
 title: IETF 120 Side Meetings
-description: 
+description: ''
 published: true
-date: 2024-07-26T17:16:21.925Z
-tags: 
+date: '2024-07-26T20:52:45.113Z'
+tags: []
 editor: markdown
-dateCreated: 2024-06-27T13:01:35.173Z
+dateCreated: '2024-06-27T13:01:35.173Z'
 ---
 
 # Side Meetings at IETF 120
@@ -308,3 +308,4 @@ Location: Third Floor
 | 12:00-12:30 | **NOT AVAILABLE**   | **NOT AVAILABLE**  |   
 | 12:30-13:00 | **NOT AVAILABLE**   | **NOT AVAILABLE**  |  
 {.dense}
+

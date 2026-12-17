@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-tunnel-encaps implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:31:03.945Z
-tags: 
+date: '2023-03-13T06:31:03.945Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:30:58.968Z
+dateCreated: '2023-03-13T06:30:58.968Z'
 ---
 
 # Implementations of draft-ietf-idr-tunnel-encaps
@@ -52,3 +52,4 @@ Recognition and parsing of the tunnel encap attribute as described in sections 2
 ---
 
 *The content of this page was last updated on 2019-10-11. It was migrated from the old Trac wiki on 2023-03-12.*
+

@@ -1,11 +1,11 @@
 ---
 title: RPP - Hackathon
-description: 
+description: ''
 published: true
-date: 2025-03-17T09:24:38.515Z
-tags: 
+date: '2025-03-17T09:24:41.681Z'
+tags: []
 editor: markdown
-dateCreated: 2025-03-17T09:24:38.515Z
+dateCreated: '2025-03-17T09:24:38.515Z'
 ---
 
 # Hackathon Overview

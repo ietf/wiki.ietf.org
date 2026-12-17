@@ -1,15 +1,15 @@
 ---
-title: CATS: Computing-Aware Traffic Steering
+title: 'CATS: Computing-Aware Traffic Steering'
 description: Wiki Page of CATS WG
 published: true
-date: 2025-08-04T18:18:33.730Z
-tags: 
+date: '2026-12-04T01:21:27.374Z'
+tags: []
 editor: markdown
-dateCreated: 2023-05-24T06:51:07.631Z
+dateCreated: '2023-05-24T06:51:07.631Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # CATS
 
 # Welcome to the CATS WG Wiki

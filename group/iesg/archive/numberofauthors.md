@@ -1,11 +1,11 @@
 ---
 title: Number of Authors
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:18:27.013Z
-tags: 
+date: '2023-02-19T20:18:27.013Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:18:22.348Z
+dateCreated: '2023-02-19T20:18:22.348Z'
 ---
 
 # IESG Statement on the Number of Authors in an IETF Document and the AUTH48 process

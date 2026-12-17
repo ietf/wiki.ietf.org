@@ -1,11 +1,12 @@
 ---
 title: IETF 118 Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2023-11-06T03:06:26.233Z
-tags: hackathon
+date: '2023-11-06T03:06:26.233Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2023-10-19T20:56:22.040Z
+dateCreated: '2023-10-19T20:56:22.040Z'
 ---
 
 # Hackdemo Happy Hour
@@ -30,4 +31,5 @@ Hackathon teams are welcome and encouraged to add their project in the table bel
 | SCION  | Nicola Rustignoli, Matthias Frei  |  <nic@scion.org> , <matzf@scion.org> |  https://github.com/scionproto/scion/tree/connectrpc https://github.com/scionproto/scion/pull/4435 |
 | NTS & Roughtime  | Christer Weinigel  |  <christer@weinigel.se> | https://www.netnod.se/nts/ https://vadarklockan.readthedocs.io/ |
 | L4S & AccECN | Greg White | <g.white@cablelabs.com> | https://www.rfc-editor.org/rfc/rfc9330.html |
+
 

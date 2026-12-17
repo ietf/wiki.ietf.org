@@ -1,15 +1,15 @@
 ---
 title: MPTCP WG (Concluded) - Multipath TCP Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:28:12.872Z
-tags: 
+date: '2026-12-04T01:21:42.155Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-10T00:31:58.089Z
+dateCreated: '2023-01-10T00:31:58.089Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # wiki pages for Multipath TCP
 - WG call, Monday 20th June, 3pm GMT/UTC [Interim_June_2016](/group/mptcp/Interim_June_2016)
 - WG call, Thursday 10th September, 3pm GMT/UTC [Interim_Sept_2015](/group/mptcp/Interim_Sept_2015)
@@ -30,4 +30,5 @@ Atachments: [chswitch.pdf](/chswitch.pdf)
 ---
 
 *The content of this page was last updated on 2016-06-05. It was migrated from the old Trac wiki on 2023-01-09.*
+
 

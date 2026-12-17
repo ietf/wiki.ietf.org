@@ -2,10 +2,10 @@
 title: Implementation Report for draft-ietf-idr-bgp-car
 description: report on implementations
 published: true
-date: 2024-03-13T05:03:39.239Z
-tags: 
+date: '2024-03-13T05:03:42.457Z'
+tags: []
 editor: markdown
-dateCreated: 2023-06-09T11:17:21.968Z
+dateCreated: '2023-06-09T11:17:21.968Z'
 ---
 
 # Implementation Report for draft-ietf-idr-bgp-car
@@ -56,3 +56,4 @@ swaagraw@cisco.com
 dhrao@cisco.com
 kalyanir@arrcus.com
 manoharan@arrcus.com
+

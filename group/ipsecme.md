@@ -1,15 +1,15 @@
 ---
 title: IPSECME WG - IP Security Maintenance and Extensions
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:24:17.951Z
-tags: 
+date: '2026-12-04T01:21:39.015Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-16T00:32:04.339Z
+dateCreated: '2022-12-16T00:32:04.339Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the IPSECME WG Wiki
 
 IPsec is the leading IETF security architecture, providing layer-3 protection for IP traffic. It consists of traffic security protocols (the most important nowadays is ESP) and a key management protocol (IKE, the Internet Key Exchange protocol). Modern IPsec is specified in a series of RFCs, RFC 4301 through RFC 4309. The most important addition is IKEv2, initially specified in RFC 4306, and as full internet standard in RFC7296. Many implementations still follow the previous version of IPsec and IKE version 1, as specified in RFC 2401-2412; it is our goal to ensure smooth transition to the new specifications.
@@ -75,3 +75,4 @@ If you have any questions about the IPsec suite of standards, please refer them 
 ---
 
 *The content of this page was last updated on 2017-11-15. It was migrated from the old Trac wiki on 2022-12-14.*
+

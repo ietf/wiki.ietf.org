@@ -1,11 +1,12 @@
 ---
 title: Document Language Editing
-description: 
+description: ''
 published: true
-date: 2023-02-19T07:58:02.618Z
-tags: iesg
+date: '2023-02-19T07:58:02.618Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-16T15:24:29.104Z
+dateCreated: '2022-09-16T15:24:29.104Z'
 ---
 
 # Document Language Editing Session for IETF 89 in London 
@@ -33,4 +34,5 @@ This draft has been mostly drafted by Chinese co-authors and obviously need impr
 ## MPL Parameter Configuration Option for DHCPv6 (Yusuke DOI) 
 
 https://datatracker.ietf.org/doc/draft-doi-roll-mpl-parameter-configuration/
+
 

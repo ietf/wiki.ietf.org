@@ -1,11 +1,13 @@
 ---
 title: Speaking for the IETF
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:38:26.839Z
-tags: iesg, leadership
+date: '2022-11-29T19:38:26.839Z'
+tags:
+  - iesg
+  - leadership
 editor: markdown
-dateCreated: 2022-09-14T14:38:37.829Z
+dateCreated: '2022-09-14T14:38:37.829Z'
 ---
 
 # Speaking For or About the IETF

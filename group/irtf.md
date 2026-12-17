@@ -1,14 +1,13 @@
 ---
 title: IRTF Wiki
-description: 
+description: Internet Research Task Force
 published: true
-date: 2026-03-26T21:07:43.315Z
-tags: 
+date: '2026-12-05T03:50:36.354Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T15:42:30.650Z
+dateCreated: '2022-12-21T15:42:30.650Z'
 ---
 
-# IRTF Wiki
 You have found the IRTF Wiki. The IRTF home page is [here](http://irtf.org).
  
 The detailed IRTF Research Group guidelines and procedures are described in RFC 2014. In RFC 4440, the Internet Architecture Board (IAB) further details the role of the IRTF.
@@ -42,15 +41,20 @@ The IRTF follows the IETF [Intellectual Property Rights (IPR)](http://irtf.org/p
 <!-- ## Pages for IRTF Non-RG-Intending Activities 
  * [AI and ML Discussions]() -->
 
+## IRTF Activities
+
+* [Internet Research Education](/group/irtf/edu)
+* [IRTF Research Group Meetings](/group/irtf/meetings)
+
 ## Status of IRTF Documents 
 
 * [Active and Expired IRTF Internet Drafts](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=56)
 * [Internet Drafts In RG Last Call](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=58)
 * [Internet Drafts Waiting for Document Shepard](https://datatracker.ietf.org/doc/search?name=&sort=&rfcs=on&activedrafts=on&olddrafts=on&by=irtfstate&irtfstate=59)
-* [Internet Drafts Waiting for IRTF Chair](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=60)
 * [Internet Drafts Awaiting IRSG Review](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=61)
 * [Internet Drafts In IRSG Review](https://datatracker.ietf.org/doc/search?name=&sort=&rfcs=on&activedrafts=on&olddrafts=on&by=irtfstate&irtfstate=156)
 * [Internet Drafts In IRSG Poll](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=62)
+* [Internet Drafts Waiting for IRTF Chair](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=60)
 * [Internet Drafts In IESG Review](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=63)
 * [Internet Drafts In RFC Editor Queue](https://datatracker.ietf.org/doc/search?name=&sort=&activedrafts=on&by=irtfstate&irtfstate=64)
 

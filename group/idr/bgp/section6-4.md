@@ -1,11 +1,11 @@
 ---
 title: Section 6.4 BGP multiprotocol items
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:45:21.324Z
-tags: 
+date: '2023-03-13T07:45:21.324Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:45:15.475Z
+dateCreated: '2023-03-13T07:45:15.475Z'
 ---
 
 # Section 6.4 BGP multiprotocol items

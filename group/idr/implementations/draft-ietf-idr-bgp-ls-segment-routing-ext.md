@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-ls-segment-routing-ext implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:18:09.885Z
-tags: 
+date: '2023-03-13T06:18:09.885Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:18:03.864Z
+dateCreated: '2023-03-13T06:18:03.864Z'
 ---
 
 Cisco IOS-XR and Cisco IOS/XE support the TLVs as described in the table below listing respective initial versions (and greater).

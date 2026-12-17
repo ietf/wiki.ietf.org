@@ -1,15 +1,15 @@
 ---
 title: SIPREC WG (Concluded) - SIP Recording
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:32:55.772Z
-tags: 
+date: '2026-12-04T01:21:47.578Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-15T22:38:09.251Z
+dateCreated: '2023-01-15T22:38:09.251Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the IETF SIPREC WG Wiki
 The Session Recording Protocol (SIPREC) working group is chartered to define a SIP-based protocol for controlling a session (media) recorder.
 

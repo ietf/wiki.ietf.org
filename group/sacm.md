@@ -1,15 +1,15 @@
 ---
 title: SACM WG - Security Automation and Continuous Monitoring
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:32:03.951Z
-tags: 
+date: '2026-12-04T01:21:45.723Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T21:15:14.733Z
+dateCreated: '2022-12-21T21:15:14.733Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the IETF SACM Working Group Wiki 
 
 This is a page for general information about the SACM Working Group that is not represented in published documents. 
@@ -36,5 +36,6 @@ Also see the [SacmGitHubIssueStats](/group/sacm/SacmGitHubIssueStats) page for i
 ---
 
 ***The content of this page was last updated on 2017-05-16. It was migrated from the old Trac wiki on 2022-12-21.***
+
 
 

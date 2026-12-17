@@ -1,11 +1,16 @@
 ---
 title: NASR(non-WG)-Network Attestation for Secured foRwarding
-description: The aim of Network Attestation for Secured FoRwarding is to address the challenges associated with proving state and characteristics of a network path are compliant to a set of claims, so as to achieve predictable and verifiable forwarding behavior. 
+description: >-
+  The aim of Network Attestation for Secured FoRwarding is to address the
+  challenges associated with proving state and characteristics of a network path
+  are compliant to a set of claims, so as to achieve predictable and verifiable
+  forwarding behavior. 
 published: true
-date: 2025-07-21T06:31:55.975Z
-tags: nasr
+date: '2025-07-21T06:31:57.178Z'
+tags:
+  - nasr
 editor: markdown
-dateCreated: 2025-04-10T03:07:00.098Z
+dateCreated: '2025-04-10T03:07:00.098Z'
 ---
 
 # NASR
@@ -103,4 +108,5 @@ https://www.gesetze-im-internet.de/ttdsg/
 
 China: Data Security Law (DSL)
 https://www.gov.cn/xinwen/2021-06/11/content_5616919.htm
+
 

@@ -1,15 +1,15 @@
 ---
 title: SIPCORE WG - Session Initiation Protocol Core
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:32:43.244Z
-tags: 
+date: '2026-12-04T01:21:46.950Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T21:49:04.773Z
+dateCreated: '2022-12-21T21:49:04.773Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to SIPCORE 
 This page is somewhat sparse right now. We'll be filling it in with more content as time allows.
 

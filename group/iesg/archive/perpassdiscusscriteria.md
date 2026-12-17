@@ -1,11 +1,11 @@
 ---
 title: PerpassDiscussCriteria
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:03:06.266Z
-tags: 
+date: '2023-02-19T20:03:06.266Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:03:00.874Z
+dateCreated: '2023-02-19T20:03:00.874Z'
 ---
 
  Proposed IESG statement on Perpass and DISCUSSes

@@ -1,15 +1,15 @@
 ---
 title: RIFT WG - Routing In Fat Trees
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:31:02.040Z
-tags: 
+date: '2026-12-04T01:21:45.355Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T21:37:49.588Z
+dateCreated: '2022-12-21T21:37:49.588Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # RIFT Wiki Page
 
 RIFT is specialized, dynamic routing protocol for Clos and fat-tree networks and its' variants. The protocol

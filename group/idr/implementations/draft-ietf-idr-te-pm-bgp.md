@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-te-pm-bgp implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:13:59.086Z
-tags: 
+date: '2023-03-13T06:13:59.086Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:13:53.061Z
+dateCreated: '2023-03-13T06:13:53.061Z'
 ---
 
  The following lists current implementations and the TLVs supported, and in some cases the initial version which includes the support.

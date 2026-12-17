@@ -1,11 +1,11 @@
 ---
 title: Implementation report for draft-idr-sr-epe-over-l2bundle
-description: draft-idr-sr-epe-over-l2bundle implementations 
+description: 'draft-idr-sr-epe-over-l2bundle implementations '
 published: true
-date: 2026-06-04T20:03:37.728Z
-tags: 
+date: '2026-06-04T20:03:39.649Z'
+tags: []
 editor: markdown
-dateCreated: 2026-06-03T21:11:28.746Z
+dateCreated: '2026-06-03T21:11:28.746Z'
 ---
 
 # draft-idr-sr-epe-over-l2bundle

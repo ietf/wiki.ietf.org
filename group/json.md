@@ -1,15 +1,15 @@
 ---
 title: JSON WG (Concluded)
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:08:28.174Z
-tags: 
+date: '2026-12-04T01:21:40.282Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-09T22:32:13.425Z
+dateCreated: '2023-01-09T22:32:13.425Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Process for Discussing Changes to the Spec
 (From http://www.ietf.org/mail-archive/web/json/current/msg00293.html)
 
@@ -37,3 +37,4 @@ If a WG member has proposed a change with specific wording and the WG chairs hav
 ---
 
 *The content of this page was last updated on 2013-05-31. It was migrated from the old Trac wiki on 2023-01-09.*
+

@@ -1,11 +1,12 @@
 ---
 title: IETF 119 Code Lounge
-description: 
+description: ''
 published: true
-date: 2024-03-11T15:12:42.689Z
-tags: hackathon
+date: '2024-03-11T15:12:45.916Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2024-02-06T14:55:28.935Z
+dateCreated: '2024-02-06T14:55:28.935Z'
 ---
 
 # Code Lounge
@@ -26,3 +27,4 @@ Please sign up for a time slot below by entering your working group or Hackathon
 | 16:00 |   |      |      |      | **Lounge Closed** |                         
 | 18:00 |   |      |      |      | **Lounge Closed** |  
 | 20:00 |   |      |      |     | **Lounge Closed** |
+

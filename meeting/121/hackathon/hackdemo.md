@@ -2,10 +2,10 @@
 title: Hackdemo Happy Hour
 description: Scheduling page for Hackdemo Happy Hour
 published: true
-date: 2024-11-04T18:54:49.075Z
-tags: 
+date: '2024-11-04T18:54:51.631Z'
+tags: []
 editor: markdown
-dateCreated: 2024-10-10T19:10:47.281Z
+dateCreated: '2024-10-10T19:10:47.281Z'
 ---
 
 # Hackdemo Happy Hour

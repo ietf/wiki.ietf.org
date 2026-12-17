@@ -1,11 +1,11 @@
 ---
 title: Formal Languages
-description: 
+description: ''
 published: true
-date: 2023-03-15T22:27:02.607Z
-tags: 
+date: '2023-03-15T22:27:02.607Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-15T22:26:55.374Z
+dateCreated: '2023-03-15T22:26:55.374Z'
 ---
 
 # Formal Languages

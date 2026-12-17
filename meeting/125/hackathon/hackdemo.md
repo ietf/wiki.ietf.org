@@ -1,11 +1,11 @@
 ---
 title: Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2026-07-20T07:10:52.126Z
-tags: 
+date: '2026-07-20T07:10:53.591Z'
+tags: []
 editor: markdown
-dateCreated: 2026-01-06T17:56:30.483Z
+dateCreated: '2026-01-06T17:56:30.483Z'
 ---
 
 # Hackdemo Happy Hour
@@ -29,3 +29,4 @@ Hackathon teams are welcome and encouraged to add their project in the table bel
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
+

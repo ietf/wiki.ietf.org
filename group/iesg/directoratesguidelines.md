@@ -1,11 +1,12 @@
 ---
 title: Directorates Guidelines
-description: 
+description: ''
 published: true
-date: 2023-02-19T07:38:59.356Z
-tags: iesg
+date: '2023-02-19T07:38:59.356Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-27T15:54:06.234Z
+dateCreated: '2022-09-27T15:54:06.234Z'
 ---
 
 #  Directorates and Area Review Teams Guidelines  

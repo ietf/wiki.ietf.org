@@ -1,11 +1,11 @@
 ---
 title: ANSI TCC
-description: 
+description: ''
 published: true
-date: 2026-03-30T11:05:51.316Z
-tags: 
+date: '2026-03-30T11:05:52.958Z'
+tags: []
 editor: markdown
-dateCreated: 2026-03-30T11:04:01.782Z
+dateCreated: '2026-03-30T11:04:01.782Z'
 ---
 
 # ANSI Technology Consortium Council (TCC)

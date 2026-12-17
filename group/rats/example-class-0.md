@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Example Class 0 Attester
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:27:58.356Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:57.060Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -38,3 +38,4 @@ Or
                  '---------' '----------'
 ~~~
 ![Example Class 0B - Attester](class-0-exampleB.svg "Class 0B Example")
+

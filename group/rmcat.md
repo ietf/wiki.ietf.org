@@ -1,15 +1,15 @@
 ---
 title: RMCAT WG - RTP Media Congestion Avoidance Techniques
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:31:45.833Z
-tags: 
+date: '2026-12-04T01:21:44.802Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T03:09:13.025Z
+dateCreated: '2022-12-21T03:09:13.025Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Welcome to the RMCAT Wiki
 
 We're putting various thing related to the [RMCAT WG](https://datatracker.ietf.org/wg/rmcat/about/) here. At the moment, these are:
@@ -55,3 +55,4 @@ IETF-85, Nov 2012, Atlanta: [Agenda](/group/rmcat/Agenda85), [Minutes](http://ww
 ---
 
 *The content of this page was last updated on 2015-06-19. It was migrated from the old Trac wiki on 2022-12-20.*
+

@@ -1,11 +1,11 @@
 ---
 title: BGP Yang Model Section 6 Detailed Implementation Report
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:47:04.838Z
-tags: 
+date: '2023-03-13T07:47:04.838Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:46:59.754Z
+dateCreated: '2023-03-13T07:46:59.754Z'
 ---
 
 # BGP Yang Model Section 6 Detailed Implementation Report

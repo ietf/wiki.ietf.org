@@ -1,11 +1,11 @@
 ---
 title: IETF 125 PQ DNSSEC Side Meeting notes
-description: 
+description: ''
 published: true
-date: 2026-03-17T03:05:29.452Z
-tags: 
+date: '2026-03-17T03:05:31.511Z'
+tags: []
 editor: markdown
-dateCreated: 2026-03-17T03:05:29.452Z
+dateCreated: '2026-03-17T03:05:29.452Z'
 ---
 
 # IETF 125 PQ DNSSEC Side Meeting notes
@@ -58,3 +58,4 @@ Questions:
 - Paul Hoffman: I put a question on the mailing list some time ago. There will be some social pressure to pick an algorithm. I would love to see research that supports which algorithm would work for us. Probably we will choose for ML-DSA, just because it works good enough. I'd like more discussion on that. Some people say signatures are not as urgent so we may get a bit more time.
 - Paul Hoffman: we don't necessarily need wait with these presentations until these in-person meetings, what about presenting at dnsop interims for example?
   - Ondřej Surý and Benno Overeinder agree
+

@@ -1,11 +1,11 @@
 ---
-title: Format for RFCs in the IAB Stream 
-description: 
+title: Format for RFCs in the IAB Stream
+description: ''
 published: true
-date: 2025-04-03T03:57:02.125Z
-tags: 
+date: '2025-04-03T03:57:04.636Z'
+tags: []
 editor: markdown
-dateCreated: 2025-04-02T08:34:11.655Z
+dateCreated: '2025-04-02T08:34:11.655Z'
 ---
 
 # Format for RFCs in the IAB Stream 

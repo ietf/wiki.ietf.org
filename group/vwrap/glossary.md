@@ -1,11 +1,11 @@
 ---
 title: Glossary
-description: 
+description: ''
 published: true
-date: 2023-02-26T22:48:26.394Z
-tags: 
+date: '2023-02-26T22:48:26.394Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-26T22:48:21.640Z
+dateCreated: '2023-02-26T22:48:21.640Z'
 ---
 
 # VWRAP Glossary
@@ -59,3 +59,4 @@ Virtual Worlds Region Agent Protocol. [VWRAP Draft Charter: 2009 08 28 revision]
 ---
 
 *The content of this page was last updated on 2011-03-30. It was migrated from the old Trac wiki on 2023-02-26.*
+

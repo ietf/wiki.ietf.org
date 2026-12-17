@@ -1,17 +1,17 @@
 ---
 title: European Multi Stakeholder Platform on ICT Standardisation
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:39:35.828Z
-tags: 
+date: '2026-12-04T01:21:32.797Z'
+tags: []
 editor: markdown
-dateCreated: 2022-09-21T19:08:47.725Z
+dateCreated: '2022-09-21T19:08:47.725Z'
 ---
 
 # European Multi Stakeholder Platform on ICT Standardisation 
 
+> [!WARNING]
 > **This is a public working draft that has not been reviewed by the IAB or the IETF**
-{.is-warning}
 
 
 ### Purpose of this Page 
@@ -233,8 +233,8 @@ The [Computing in the Network Research Group (coinrg)](https://datatracker.ietf.
 >
 > Standardisation at different levels (such as metadata schemata, data representation formats and licensing conditions of open data) is essential to enable broad data integration, data exchange and interoperability with the overall goal of fostering innovation based on data. This refers to all types of (multilingual) data, including both structured and unstructured data, and data from different domains as diverse as geospatial data, statistical data, weather data, public sector information (PSI) and research data (see also the rolling plan contribution on 'e-Infrastructures for data and computing-intensive science'), to name just a few.
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.1.4. Internet of Things
@@ -320,8 +320,8 @@ The [Automated Certificate Management Environment (ACME) WG](https://datatracker
 
 ### 3.1.6 e-Infrastructures for research data and computing intensive science
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.1.7 Broadband infrastructure mapping
@@ -385,8 +385,8 @@ Autonomic networking refers to the self-managing characteristics (configuration,
 
 ### 3.1.10 European Global Navigation Satellite System (EGNSS)
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 ### 3.1.11 Quantum Technologies
 
@@ -411,13 +411,13 @@ Since quantum networks are so different when compared to classical networking, t
 
 ### 3.2.1 eHealth, healthy living and ageing
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 ### 3.2.2 Education, digital skills and digital learning
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 ### 3.2.3 Emergency communications and public warning systems
 
@@ -459,8 +459,8 @@ The [Secure Telephone Identity Revisited (STIR) WG](https://datatracker.ietf.org
 
 ### 3.2.4 eGovernment
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 ### 3.2.5 eCall
 
@@ -484,13 +484,13 @@ The application-specific working groups in the IETF (for example, the [Session I
 
 ### 3.2.6 Covid-19
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 ### 3.2.7 Safety, transparency and due process online
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 ---
 
@@ -498,26 +498,26 @@ The application-specific working groups in the IETF (for example, the [Session I
 
 ### 3.3.1 e-Procurement – Pre and Post award
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.3.2 e-Invoicing
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.3.3 Retail Payments
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.3.4 Preservation of digital cinema
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.3.5 Fin-Tech and Reg-Tech standardisation
@@ -532,8 +532,8 @@ The application-specific working groups in the IETF (for example, the [Session I
 >
 >In parallel, and in relation to the need for more harmonised supervisory reporting, in its Communication on the CfE: “EU regulatory framework for financial services" the Commission committed to investigate and address the concerns around the costs and complexity of reporting by undertaking a review of reporting requirements in the financial sector. This work is performed within the ongoing financial data standardisation (FDS) project which will produce a comprehensive mapping of reporting requirements and aims to develop a common language on financial data. This initiative forms a key contribution to the Commission's Better Regulation agenda and the Regulatory Fitness and Performance (REFIT) programme, which ensures that EU Legislation delivers results for citizens and businesses effectively, efficiently and at minimum cost.
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 ### 3.3.6 Blockchain and Distributed Digital Ledger Technologies
 
@@ -611,8 +611,8 @@ A recently published standards track specification ([RFC7603](https://tools.ietf
 
 ### 3.4.4. European Electronic Toll Service (EETS)
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.4.5. Intelligent Transport Systems (ITS) - Cooperative, Connected and Automated Mobility (ITS-CCAM) and Electromobility
@@ -635,38 +635,38 @@ This group's primary deliverable (and the only Standards track item) will be a d
 
 ### 3.4.6 Digitisation of European Industry
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.4.7. Robotics and autonomous systems
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.4.8 Construction - Building Information Modelling
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.4.9 Common Information Sharing Environment (CISE) for the EU maritime domain
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.4.10 Water Management Digitisation
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.4.11 Single European Sky
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ### 3.4.12 U-Space
@@ -687,8 +687,8 @@ The working group will primarily leverage Internet standards (including HIP, EPP
 
 ### 3.4.13 Circular economy
 
+> [!NOTE]
 > Editor's note: No specific work identified in the IETF or IRTF
-{.is-info}
 
 
 ----
@@ -727,4 +727,5 @@ The working group will primarily leverage Internet standards (including HIP, EPP
 -   2021-09-24: Archived RP2021, updates to reflect RP2022 changes from MSP, added text on asdf, iotops and madinas WGs.
 - 
 -   2022-09-21: Archived RP2022, updates to reflect RP2023 changes from MSP, added text on qirg, ohai, ppm, httpapi, and tigress WGs.
+
 

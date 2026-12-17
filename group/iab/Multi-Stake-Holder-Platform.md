@@ -2,7 +2,7 @@
 title: Multi Stake Holder Platform Wiki
 description: 
 published: true
-date: 2026-03-25T10:38:46.769Z
+date: 2026-08-21T13:32:02.541Z
 tags: 
 editor: markdown
 dateCreated: 2023-01-26T04:05:43.693Z
@@ -70,9 +70,7 @@ Action 5: SDOs to establish an exchange with relevant open source developing fou
 
 The following IETF Working Groups are active in this area:
 
-The [JSON Schema (jsonschema)](https://datatracker.ietf.org/wg/jsonschema/about/) Working Group will produce a stable, reference specification of JSON Schema as a
-Proposed Standard. JSON Schema is a JSON language for describing the data structures of other JSON documents. JSON Schema is widely referenced within the IETF and by other organizations such as 3GPP, W3C, HR Open Standards, OpenBanking UK, OpenAPI Initiative, ETSI, C2PA, and more. JSON Schema is widely used in many open source projects
-and commercial offerings. The working group will liaise with other organizations, including but not limited to, ETSI, 3GPP, and OpenAPI Initiative regarding known uses of JSON Schema mechanisms.
+The [JSON Schema (jsonschema)](https://datatracker.ietf.org/wg/jsonschema/about/) Working Group will produce a stable, reference specification of JSON Schema as a Proposed Standard. JSON Schema is a JSON language for describing the data structures of other JSON documents. JSON Schema is widely referenced within the IETF and by other organizations such as 3GPP, W3C, HR Open Standards, OpenBanking UK, OpenAPI Initiative, ETSI, C2PA, and more. JSON Schema is widely used in many open source projects and commercial offerings. The working group will liaise with other organizations, including but not limited to, ETSI, 3GPP, and OpenAPI Initiative regarding known uses of JSON Schema mechanisms.
 
 The [Building Blocks for HTTP APIs (httpapi)](https://datatracker.ietf.org/wg/httpapi/about/) Working Group will standardise HTTP protocol extensions for use when HTTP is used for machine-to-machine communication, facilitated by HTTP APIs. Output can include the following:
 
@@ -114,10 +112,11 @@ The Security Area intersects with all other IETF Areas, and the participants are
 
 With specific reference to Commission Recommendation (EU) C(2024) 2393 of 11 April 2024 on a Coordinated Implementation Roadmap for the transition to Post-Quantum Cryptography (PQC), the IETF has established the [Post-Quantum Use In Protocols (pquip)](https://datatracker.ietf.org/wg/pquip/about/) Working Group which provides a standing venue to discuss PQC (operational and engineering) transition issues and experiences to date relevant to work in the IETF. The WG will document operational and design guidance which supports PQC transition.
 
-Newly chartered Security Area working groups since the last edition of the Rolling Plan are the [PKI, Logs and Tree Signatures (plants)](https://datatracker.ietf.org/wg/plants/about/) Working Group which is working to reduce the costs of large post-quantum signatures on PKIs with Certificate Transparency, and the [Secure Evidence and Attestation Transport (seat)](https://datatracker.ietf.org/wg/seat/about/) Working Group, which is standardising a protocol that enables peer or mutual attestation for (D)TLS using the
-extension and/or exporter features of D(TLS). Mutual attestation will be supported with and without client TLS authentication to faciliate anonymous client attestation.
+Newly chartered Security Area working groups since the last edition of the Rolling Plan are the [PKI, Logs and Tree Signatures (plants)](https://datatracker.ietf.org/wg/plants/about/) Working Group which is working to reduce the costs of large post-quantum signatures on PKIs with Certificate Transparency, and the [Secure Evidence and Attestation Transport (seat)](https://datatracker.ietf.org/wg/seat/about/) Working Group, which is standardising a protocol that enables peer or mutual attestation for (D)TLS using the extension and/or exporter features of D(TLS). Mutual attestation will be supported with and without client TLS authentication to faciliate anonymous client attestation.
 
 The full list of IETF Working Groups in the Security Area is [available here](https://datatracker.ietf.org/wg#SEC).
+
+Relevant [Internet Research Task Force (IRTF)](https://irtf.org/) efforts include the [Crypto Forum Research Group (CFRG)](https://www.irtf.org/cfrg.html) that develops and reviews cryptographic techniques for use in Internet protocols, providing research input that has informed IETF security protocols. The [Privacy Enhancements and Assessments Research Group (PEARG)](https://www.irtf.org/pearg.html) studies privacy-enhancing technologies and privacy considerations for Internet protocols and systems. The [Usable Formal Methods Research Group (UFMRG)](https://www.irtf.org/ufmrg.html) works to make formal methods and verification techniques more accessible and applicable to Internet protocol design and implementation.
 
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-302-cybersecurity-network-and-information-security
 
@@ -219,9 +218,7 @@ The following IETF Working Group is active in this area:
 
 The [A Semantic Definition Format for Data and Interactions of Things (asdf) Working Group](https://datatracker.ietf.org/wg/asdf/about/) is tasked with developing [Semantic Definition Format (SDF)](https://datatracker.ietf.org/doc/draft-onedm-t2trg-sdf/) into a standards-track specification for thing interaction and data modelling. In the process of developing this specification, further functional requirements that emerge in the usage of SDF for model harmonization will be addressed.
 
-The [JSON Schema (jsonschema)](https://datatracker.ietf.org/wg/jsonschema/about/) Working Group will produce a stable, reference specification of JSON Schema as a
-Proposed Standard. JSON Schema is a JSON language for describing the data structures of other JSON documents. JSON Schema is widely referenced within the IETF and by other organizations such as 3GPP, W3C, HR Open Standards, OpenBanking UK, OpenAPI Initiative, ETSI, C2PA, and more. JSON Schema is widely used in many open source projects
-and commercial offerings. The working group will liaise with other organizations, including but not limited to, ETSI, 3GPP, and OpenAPI Initiative regarding known uses of JSON Schema mechanisms.
+The [JSON Schema (jsonschema)](https://datatracker.ietf.org/wg/jsonschema/about/) Working Group will produce a stable, reference specification of JSON Schema as a Proposed Standard. JSON Schema is a JSON language for describing the data structures of other JSON documents. JSON Schema is widely referenced within the IETF and by other organizations such as 3GPP, W3C, HR Open Standards, OpenBanking UK, OpenAPI Initiative, ETSI, C2PA, and more. JSON Schema is widely used in many open source projects and commercial offerings. The working group will liaise with other organizations, including but not limited to, ETSI, 3GPP, and OpenAPI Initiative regarding known uses of JSON Schema mechanisms.
 
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-313-data-interoperability
 
@@ -299,10 +296,9 @@ Security aspects of the IoT are being addressed in the following Working Groups:
 - The [DTLS In Constrained Environments (dice)](https://datatracker.ietf.org/wg/dice/about/) Working Group focused on supporting the use of DTLS Transport-Layer Security in these environments. Such constrained environments, including constrained devices (e.g. memory, algorithm choices) and constrained networks (e.g. PDU sizes, packet loss), are typical for the IoT, Smart grids, etc.
 - The [Lightweight Authenticated Key Exchange (lake)](https://datatracker.ietf.org/wg/lake/about/) Working Group is developing a ‘lightweight’ authenticated key exchange (LAKE) that enables forward security. 'Lightweight' refers to:
 	- resource consumption, measured by number of round-trips to complete, bytes on the wire, wall-clock time to complete, or power consumption
-	- the amount of new code required on end systems which already have an OSCORE stack
-but the LAKE must still provide the security properties expected of IETF protocols, e.g., providing confidentiality protection, integrity protection, and authentication with strong work factor.
+	- the amount of new code required on end systems which already have an OSCORE stack but the LAKE must still provide the security properties expected of IETF protocols, e.g., providing confidentiality protection, integrity protection, and authentication with strong work factor.
 
-While the IoT-oriented IETF working groups have already produced the first wave of mature standards for IoT, new research questions are emerging based on the use of those standards. The IRTF [Thing-to-Thing Research Group (t2trg)](https://irtf.org/t2trg) was chartered in 2015 to investigate open research issues in IoT, focusing on issues that exhibit standardisation potential at the IETF.
+While the IoT-oriented IETF working groups have already produced the first wave of mature standards for IoT, new research questions are emerging based on the use of those standards. The IRTF [Thing-to-Thing Research Group (t2trg)](https://irtf.org/t2trg) was chartered in 2015 and investigates open research issues in the Internet of Things, including IoT architecture, interoperability, security, constrained environments, and interactions between IoT, edge, and cloud systems. Its work provides research input on architectural and protocol issues that may inform future Internet and IoT standardisation.
 
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-314-internet-of-things
 
@@ -417,6 +413,12 @@ The [AI Preferences (aipref)](https://datatracker.ietf.org/wg/aipref/about/) Wor
 
 The [Web Bot Auth (webbotauth)](https://datatracker.ietf.org/wg/webbotauth/about/) Working Group is developing methods for cryptographically authenticating automated clients and providing additional information about their operators to Web sites.
 
+The [Workload Identity in Multi System Environments (wimse)](https://datatracker.ietf.org/wg/wimse/about/) Working Group is chartered to address the challenges associated with implementing fine-grained, least privilege access control for workloads deployed across multiple service platforms, spanning both public and private clouds. AI agents can be viewed as workloads in this context. The work will build on existing standards, open source projects, and community practices, focusing on combining them in a coherent manner to address multi-service workload identity use cases.
+
+AI/ML training/inference and cloud services, require networks with various combinations of high bandwidth, low loss, low delay, and low jitter. To maintain service continuity and experience, these networks must rapidly adapt to adverse conditions like link faults, degradation, and congestion. However, existing routing technologies often face limitations in reacting in a timely manner to such network conditions, especially in large-scale, high-bandwidth data center (DC) and data center interconnect (DCI) networks. The [Fast Network Notifications (fann)](https://datatracker.ietf.org/wg/fann/about/) Working Group is chartered to investigate the need and develop a comprehensive solution to convey locally detected adverse conditions (and their recovery) to remote nodes that can then react to them for enabling efficient and timely handling of traffic flows.
+
+The [Internet Research Task Force](https://irtf.org/) [Network Management Research Group (nmrg)](https://www.irtf.org/nmrg.html) investigates the application of AI and machine learning to network management and automation, including intent-based networking and autonomous networking. More broadly, the IRTF provides a venue for research into emerging interactions between AI systems and Internet architecture and protocols, including distributed AI systems and communication involving AI agents.
+
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-319-artificial-intelligence
 
 ### 3.1.10 European Global Navigation Satellite System (EGNSS)
@@ -465,7 +467,7 @@ The [PKI, Logs and Tree Signatures (plants)](https://datatracker.ietf.org/wg/pla
 The Internet Research Task Force (IRTF) has hosted the [Quantum Internet Research Group (QIRG)](https://irtf.org/qirg) since the IETF 101 meeting in March 2018. The QIRG has no official membership and participation is open to everybody. The Research Group communicates primarily through its [mailing list](https://www.irtf.org/mailman/listinfo/qirg) which can be freely subscribed and posted to. The entire mailing list archive is [publicly available online](https://mailarchive.ietf.org/arch/browse/qirg/). The QIRG also holds two or three meetings per year, virtually or in-person, usually at the IETF meetings. The scope of the QIRG’s work is defined in its [charter](https://irtf.org/qirg). A key goal of the QIRG is the development of an architectural framework delineating network node roles and definitions that will serve as the first step toward a quantum network architecture. However, it is important to note that the QIRG focuses on fully entanglement-based quantum networks. QKD and trusted repeater networks are also often discussed, but usually in the context of being a stepping stone towards such a full quantum internet. The QIRG, just like all the other IRTF Research Groups, does not work on standards. It is instead focused on developing research collaborations and teamwork in exploring research issues related to the Internet. Nevertheless, the Research Group does also work on producing [technical documents on quantum networks](https://datatracker.ietf.org/rg/qirg/documents/). The research group has produced two documents:
 
 - [Architectural Principles for a Quantum Internet](https://www.rfc-editor.org/rfc/rfc9340.html) - now published as [RFC9340](https://www.rfc-editor.org/rfc/rfc9340.html).
-- [Application Scenarios for the Quantum Internet](https://www.rfc-editor.org/rfc/rfc9340.html) - now published as [RFC9583](https://www.rfc-editor.org/rfc/rfc9583.html).
+- [Application Scenarios for the Quantum Internet](https://www.rfc-editor.org/rfc/rfc9583.html) - now published as [RFC9583](https://www.rfc-editor.org/rfc/rfc9583.html).
 
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-3111-quantum-technologies
 
@@ -497,6 +499,8 @@ Action 4: SDOs should consider the conclusions of the 2025 Global Multistakehold
 
 #### IETF/IAB input to Rolling Plan
 
+The [Internet Research Task Force](https://irtf.org/) conducts longer-term research on the evolution of Internet architecture, protocols, and technologies. Relevant activities include path-aware networking (PANRG), information-centric networking (ICNRG), Internet decentralization (DINRG), global Internet access (GAIA), empirical Internet measurement (MAPRG), human-rights considerations in Internet protocols (HRPC), and sustainability and resilience (SUSTAIN). The Research and Analysis of Standard-Setting Processes Research Group (RASPRG) complements this technical research with empirical and interdisciplinary research on Internet standard-setting processes, including participation and diversity, decision-making, and interactions between research and standards communities. Together, these activities can provide research evidence, identify architectural and technical gaps, and inform future Internet standardisation priorities.
+
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-3113-internet
 
 ### 3.1.14 Open Source and Standardisation
@@ -517,7 +521,9 @@ Action 7: Encourage European and national funding programmes to explicitly suppo
 
 #### IETF/IAB input to Rolling Plan
 The IETF has created a non-working group mailing list for [Open Source at IETF Team (opensource)](https://datatracker.ietf.org/group/opensource/about/)
-There is also a [routing open source mailing list](https://mailarchive.ietf.org/arch/browse/rtg-open-source/) to facilitate the discussion among those working or using Open Source and participating or interested in participating in the IETF Routing Area. The intention is to share experiences, what works, where interactions could be better, and - of course - share pointers to each others work to improve collaboration. 
+There is also a [routing open source mailing list](https://mailarchive.ietf.org/arch/browse/rtg-open-source/) to facilitate the discussion among those working or using Open Source and participating or interested in participating in the IETF Routing Area. The intention is to share experiences, what works, where interactions could be better, and - of course - share pointers to each others work to improve collaboration.
+
+[IETF Hackathons](https://www.ietf.org/meeting/hackathons/) are held in conjunction with IETF meetings three times per year. IETF Hackathons encourage developers and subject matter experts to collaborate and develop utilities, ideas, sample code and solutions that show practical implementations of IETF standards. The IETF Hackathons aim to advance the pace and relevance of IETF standards activities by bringing the speed and collaborative spirit of open source development into the IETF; and, bring developers and young people into the IETF community. IETF Hackathons are free to attend and open to everyone. They are collaborative events, not competitions. 
 
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-3114-open-source-and-standardisation
 
@@ -568,7 +574,10 @@ https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-325-ecall
 Editor's note: No relevant ongoing work identified in the IETF or IRTF
 
 ### 3.2.7 Safety, transparency and due process online
-Editor's note: No relevant ongoing work identified in the IETF or IRTF
+
+Relevant [Internet Research Task Force (IRTF)](https://irtf.org/) efforts include the [Human Rights Protocol Considerations Research Group (HRPC)](https://www.irtf.org/hrpc.html) studies the relationship between Internet protocols, architecture, and human rights, including freedom of expression, freedom of association, and privacy. The [Privacy Enhancements and Assessments Research Group (PEARG)](https://www.irtf.org/pearg.html) investigates privacy risks and privacy-enhancing technologies for Internet protocols and systems. This research can inform consideration of the technical implications of measures addressing online safety, transparency, and accountability.
+
+https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-327-safety-transparency-and-due-process-online
 
 ### 3.2.8 Emergency communications and public warning systems
 **RP:** 
@@ -644,12 +653,15 @@ Action 10: ESOs to develop standards in line with the EUDI Framework regulation,
 
 The [Decentralized Internet Infrastructure Research Group (DINRG)](https://datatracker.ietf.org/rg/dinrg/about/) investigates open research issues in decentralizing infrastructure services such as trust management, identity management, name resolution, resource/asset ownership management, and resource discovery. The focus of DINRG is on infrastructure services that can benefit from decentralization or that are difficult to realize in local, potentially connectivity-constrained networks. Other topics of interest are the investigation of economic drivers and incentives and the development and operation of experimental platforms. DINRG will operate in a technology- and solution-neutral manner, i.e., while the RG has an interest in distributed ledger technologies, it is not limited to specific technologies or implementation aspects.
 
-https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-336-blockchain-and-distributed-digital-ledger-technologies
+https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-335-blockchain-and-distributed-digital-ledger-technologies
 
-### 3.3.7 Web 4.0 and virtual worlds
-Editor's note: No relevant ongoing work identified in the IETF or IRTF
+### 3.3.6 Web 4.0 and virtual worlds
 
-### 3.3.8 Media
+In the [Internet Research Task Force](https://irtf.org/) research on information-centric networking (ICNRG) and Internet decentralization (DINRG) explores alternative approaches to naming, data access, trust, and decentralized Internet architectures that may be relevant to the evolution of future Web and distributed application environments.
+
+https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-336-web-40-and-virtual-worlds
+
+### 3.3.7 Media
 Editor's note: No relevant ongoing work identified in the IETF or IRTF
 
 ## 3.4 Sustainable growth
@@ -706,21 +718,11 @@ Action 8: SDOs to intensify the work on standardisation of resource efficiency a
 
 #### IETF/IAB input to Rolling Plan
 
-The [Energy Management (EMAN) Working Group](https://datatracker.ietf.org/wg/eman/about/) produced several specifications for an energy management framework, for power/energy monitoring and configuration. See http://datatracker.ietf.org/wg/eman/documents/ for the details. The framework focuses on energy management for IP-based network equipment (routers, switches, PCs, IP cameras, phones and the like).
+The [Energy Management (EMAN) Working Group](https://datatracker.ietf.org/wg/eman/about/) produced several specifications for an energy management framework, for power/energy monitoring and configuration. See http://datatracker.ietf.org/wg/eman/documents/ for the details. The framework focuses on energy management for IP-based network equipment (routers, switches, PCs, IP cameras, phones and the like). A standards track specification ([RFC7603](https://tools.ietf.org/html/rfc7603)) presents the applicability of the EMAN information model in a variety of scenarios with cases and target devices. These use cases are useful for identifying requirements for the framework and MIBs. Further, it describes the relationship of the EMAN framework to other relevant energy monitoring standards and architectures. The EMAN Working Group previously worked on a closely related technology area, but the standards didn’t achieve wide industry adoption, and as illustrated in RFC 9547, the absence of standardized interfaces for measuring, reporting, and managing energy consumption across diverse network setups remains a significant challenge.
 
-A standards track specification ([RFC7603](https://tools.ietf.org/html/rfc7603)) presents the applicability of the EMAN information model in a variety of scenarios with cases and target devices. These use cases are useful for identifying requirements for the framework and MIBs. Further, it describes the relationship of the EMAN framework to other relevant energy monitoring standards and architectures.
+The [Getting Ready for Energy Efficient Networking (green)](https://datatracker.ietf.org/wg/green/about/) Working Group will examine the EMAN work to re-use where applicable but also consider updated operator input and requirements over those previously documented in RFC 6988. Similarly, it will examine the framework previously described in RFC 7326. It will develop new data models, specified in YANG rather than as MIBs. It is necessary to support heterogeneous deployment where energy-related statistics and management may be provided via other models and mechanisms. Guidance will be provided to operators in these heterogeneous environments to cover the incremental deployment of energy-efficient features in both network devices and the management of energy-efficient networks. The GREEN Working Group is chartered to explore use cases, derive requirements, and provide solutions for identifying and characterizing energy efficiency metrics, methods related to energy consumption of network devices, and optimizing energy efficiency across the network.
 
-The EMAN Working Group previously worked on a closely related technology area, but the standards didn’t achieve wide industry adoption, and as illustrated in RFC 9547, the absence of standardized interfaces for measuring, reporting, and managing energy consumption across diverse network setups remains a significant challenge.
-
-The [Getting Ready for Energy Efficient Networking (green)](https://datatracker.ietf.org/wg/green/about/) Working Group will examine the EMAN work to re-use where applicable but also consider updated operator input and requirements over those previously documented in RFC 6988. Similarly, it will examine the framework previously described in RFC 7326.
-
-It will develop new data models, specified in YANG rather than as MIBs.
-
-It is necessary to support heterogeneous deployment where energy-related statistics and management may be provided via other models and mechanisms. Guidance will be provided to operators in these heterogeneous environments to cover the incremental deployment of energy-efficient features in both network devices and the management of energy-efficient networks.
-
-The GREEN Working Group is chartered to explore use cases, derive requirements, and provide solutions for identifying and characterizing energy efficiency metrics, methods related to energy consumption of network devices, and optimizing energy efficiency across the network.
-
-The [Internet Architecture Board](https://www.iab.org/) has recently established the [Environmental Impacts of Internet Technology (E-Impact)](https://datatracker.ietf.org/group/eimpact/about/) program as a venue for discussing environmental impacts and sustainability of Internet technology. Within this scope, the program looks at trends, issues, improvement opportunities, ideas, best practices, and subsequent direction of work related to Internet technology, architecture, and operations, including visibility and efficiency on energy and other environmentally-impacting attributes. In particular, the group focuses on Internet architecture's role in these topics.
+The [Internet Research Task Force](https://irtf.org/) have established the [Sustainability and the Internet Research Group (SUSTAIN)](https://www.irtf.org/sustain.html) that investigates how Internet technologies and systems can contribute to environmentally sustainable and resilient societies. Its multidisciplinary research considers sustainability and resilience across Internet architecture, protocols, infrastructure, and operation, providing evidence and research perspectives that can inform future standards development.
 
 https://wiki.ietf.org/en/group/iab/Multi-Stake-Holder-Platform#h-343-ict-environmental-impact
 
@@ -752,6 +754,12 @@ Editor's note: No relevant ongoing work identified in the IETF or IRTF
 Editor's note: No relevant ongoing work identified in the IETF or IRTF
 
 ## Document Editing History
+2026-08-21: Incorporating feedback from IRTF chair to add references to IRTF work where appropriate.
+
+2026-08-20: Editorial fixes
+
+2026-08-18: Incorporating feedback from IAB to include reference to relevant IETF and IRTF work including §3.4.3 remove reference to e-Impact IAB program, add reference to SUSTAIN research group, §3.1.14 add reference to IETF Hackathons, §3.1.9 add references to wimse, fann and nmrg
+
 2026-07-21: Updated to reflect RP2027 changes from MSP, added updated text on RP Actions, updated references to relevant IETF work including §3.0.1 jsonschema, §3.0.2 plants, seat, §3.1.2 ocm, §3.1.3 jsonschema, §3.1.4 seat, §3.1.9 webbotauth, §3.1.11 plants
 
 2025-08-19: Updated to reflect RP2026 changes from MSP, added updated text on RP Actions, updated references to relevant IETF work including §3.0.1 wimse, §3.1.5 diem, §3.1.9 aipref, §3.4.3 green

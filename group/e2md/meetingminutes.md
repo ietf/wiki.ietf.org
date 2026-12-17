@@ -1,11 +1,11 @@
 ---
 title: Meeting Minutes
-description: 
+description: ''
 published: true
-date: 2023-02-26T23:52:36.416Z
-tags: 
+date: '2023-02-26T23:52:36.416Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-26T23:52:32.690Z
+dateCreated: '2023-02-26T23:52:32.690Z'
 ---
 
 Non-exhaustive list of minutes:

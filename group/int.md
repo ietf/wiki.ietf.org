@@ -1,11 +1,11 @@
 ---
-title: INT Area 
+title: INT Area
 description: Wiki for the Internet Area
 published: true
-date: 2025-06-13T17:32:03.297Z
-tags: 
+date: '2025-06-13T17:32:04.503Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-09T21:25:33.087Z
+dateCreated: '2022-12-09T21:25:33.087Z'
 ---
 
 # Welcome to the Internet Area Wiki 
@@ -56,4 +56,5 @@ Specification authors will want to be familiar with [Typical Internet Area Issue
  ---
  
  *The content on this page was last updated on 2019-07-02. It was migrated from the old Trac wiki on 2022-12-14.*
+
 

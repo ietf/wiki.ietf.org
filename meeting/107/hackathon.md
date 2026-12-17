@@ -1,11 +1,11 @@
 ---
 title: Hackathon
-description: 
+description: ''
 published: true
-date: 2023-03-16T00:44:06.785Z
-tags: 
+date: '2023-03-16T00:44:06.785Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-16T00:24:00.632Z
+dateCreated: '2023-03-16T00:24:00.632Z'
 ---
 
 

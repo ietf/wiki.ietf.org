@@ -1,11 +1,11 @@
 ---
 title: Requirements List
-description: 
+description: ''
 published: true
-date: 2023-02-26T23:44:57.594Z
-tags: 
+date: '2023-02-26T23:44:57.594Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-26T23:44:50.069Z
+dateCreated: '2023-02-26T23:44:50.069Z'
 ---
 
 # Requirements for E.164 To MetaData

@@ -2,14 +2,14 @@
 title: PMOL WG (Concluded) - Performance Metrics for Other Layers
 description: Performance Metrics for Other Layers Working Group Wiki
 published: true
-date: 2025-08-04T19:30:01.697Z
-tags: 
+date: '2026-12-04T01:21:43.160Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-01T16:29:11.873Z
+dateCreated: '2022-12-01T16:29:11.873Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # pm-dir drafts tracking:
 
@@ -53,4 +53,5 @@ dateCreated: 2022-12-01T16:29:11.873Z
 |draft-ietf-xrblock-rtcp-xr-qoe-03                 |Active
 |draft-ietf-xrblock-rtcp-xr-summary-stat-06        |In IESG processing - ID Tracker state <Waiting for AD Go-Ahead>
 |draft-ietf-xrblock-rtcp-xr-synchronization-02     |Active
+
 

@@ -1,15 +1,15 @@
 ---
 title: RTCWEB WG - Real-Time Communication in WEB-browsers
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:53:21.581Z
-tags: 
+date: '2026-12-04T01:21:45.146Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T04:44:23.147Z
+dateCreated: '2022-12-21T04:44:23.147Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 ## Note
 

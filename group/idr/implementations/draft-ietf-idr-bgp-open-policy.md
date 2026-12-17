@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-open-policy
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:53:09.005Z
-tags: 
+date: '2023-03-13T06:53:09.005Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:53:03.307Z
+dateCreated: '2023-03-13T06:53:03.307Z'
 ---
 
  Implementation report for draft-ietf-idr-bgp-open-policy

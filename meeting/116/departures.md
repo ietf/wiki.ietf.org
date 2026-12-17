@@ -1,11 +1,12 @@
 ---
 title: IETF 116 Departure Coordination
-description: 
+description: ''
 published: true
-date: 2023-03-22T11:58:48.272Z
-tags: meeting information
+date: '2026-12-04T01:21:51.026Z'
+tags:
+  - meeting-information
 editor: markdown
-dateCreated: 2022-12-05T16:38:07.826Z
+dateCreated: '2022-12-05T16:38:07.826Z'
 ---
 
 # IETF 116 Departure Coordination

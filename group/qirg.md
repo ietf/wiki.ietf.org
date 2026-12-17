@@ -1,15 +1,15 @@
 ---
 title: QIRG Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T17:57:52.425Z
-tags: 
+date: '2026-12-04T01:21:44.203Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-30T00:17:54.634Z
+dateCreated: '2023-01-30T00:17:54.634Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success}
 
 Content to Come
 &nbsp;

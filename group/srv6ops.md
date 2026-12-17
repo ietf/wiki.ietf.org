@@ -2,14 +2,14 @@
 title: SRv6OPS
 description: Welcome to the SRv6OPS WG Wiki
 published: true
-date: 2026-07-12T05:14:15.250Z
-tags: 
+date: '2026-12-04T01:21:48.081Z'
+tags: []
 editor: markdown
-dateCreated: 2024-06-14T04:07:24.017Z
+dateCreated: '2024-06-14T04:07:24.017Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the SRv6OPS WG Wiki
 
 This Wiki contains additional information for the IETF [SRv6OPS](https://datatracker.ietf.org/wg/srv6ops/about/) working group. Refer [datatracker](https://datatracker.ietf.org/wg/srv6ops/documents/) for the latest state of any draft. Also checkout the [webpage](https://ietf-wg-srv6ops.github.io/).

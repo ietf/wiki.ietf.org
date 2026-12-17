@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-ls-app-specific-attr implementations
-description: 
+description: ''
 published: true
-date: 2023-03-14T22:14:26.401Z
-tags: 
+date: '2023-03-14T22:14:26.401Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:47:50.684Z
+dateCreated: '2023-03-13T06:47:50.684Z'
 ---
 
 The following lists current implementation supported, and in some cases the initial version which includes the support.

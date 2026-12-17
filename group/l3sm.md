@@ -1,15 +1,15 @@
 ---
 title: L3SM WG (Concluded) - L3VPN Service Model Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:08:51.383Z
-tags: 
+date: '2026-12-04T01:21:40.382Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-09T22:36:15.334Z
+dateCreated: '2023-01-09T22:36:15.334Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # Welcome to the L3SM Working Group Wiki 
 This is the wiki for the Layer Three VPN Service Model (L3SM) working group.

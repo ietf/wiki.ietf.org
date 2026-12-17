@@ -1,15 +1,17 @@
 ---
 title: Internet Area  Directorate (int-dir)
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:38:58.471Z
-tags: directorate, int area
+date: '2026-12-04T01:21:39.433Z'
+tags:
+  - directorate
+  - int-area
 editor: markdown
-dateCreated: 2025-07-20T12:57:56.632Z
+dateCreated: '2025-07-20T12:57:56.632Z'
 ---
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 # Internet Area Directorate (int-dir)
 
 ## Purpose
@@ -70,3 +72,4 @@ The directorate chairs may re-assign the document to another volunteer member if
 Normally, each reviewer should each be assigned one new document approximately every two months. Note that one document might easily come up two or more times (e.g., during Early review, then again during IETF last call and when placed on the IESG telechat agenda).
 
 At the end of the [My Reviews](https://datatracker.ietf.org/accounts/review/) page, there is also an option to edit the settings for the reviewer, i.e., the reviewers can mark themselves being away for a period of time. 
+

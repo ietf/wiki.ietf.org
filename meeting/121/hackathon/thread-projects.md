@@ -1,11 +1,11 @@
 ---
 title: IETF 121 Hackathon Thread Projects
-description: 
+description: ''
 published: true
-date: 2025-07-31T18:00:31.956Z
-tags: 
+date: '2025-07-31T18:00:33.201Z'
+tags: []
 editor: markdown
-dateCreated: 2024-09-10T19:46:03.732Z
+dateCreated: '2024-09-10T19:46:03.732Z'
 ---
 
 # IETF 121 Hackathon Thread Projects
@@ -84,4 +84,5 @@ See:  [https://github.com/joshco/esp-walkthrough/blob/main/hello_world.md](https
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+
 

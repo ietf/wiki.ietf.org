@@ -1,11 +1,11 @@
 ---
-title: IRTF Document Shepherd Guidelines 
-description: 
+title: IRTF Document Shepherd Guidelines
+description: ''
 published: true
-date: 2025-01-30T16:54:05.994Z
-tags: 
+date: '2025-01-30T16:54:08.856Z'
+tags: []
 editor: markdown
-dateCreated: 2025-01-30T16:54:05.994Z
+dateCreated: '2025-01-30T16:54:05.994Z'
 ---
 
 # IRTF Document Shepherd Guidelines

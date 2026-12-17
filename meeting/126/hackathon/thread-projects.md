@@ -1,11 +1,11 @@
 ---
 title: IETF 126 Hackathon Thread Projects
-description: 
+description: ''
 published: true
-date: 2026-07-08T08:52:47.013Z
-tags: 
+date: '2026-07-08T08:52:48.397Z'
+tags: []
 editor: markdown
-dateCreated: 2026-04-14T18:40:10.133Z
+dateCreated: '2026-04-14T18:40:10.133Z'
 ---
 
 # IETF 126 Hackathon Thread Projects

@@ -2,14 +2,14 @@
 title: SIDROPS
 description: Secure Inter-Domain Routing Operations
 published: true
-date: 2026-03-04T16:42:54.505Z
-tags: 
+date: '2026-12-04T01:21:47.874Z'
+tags: []
 editor: markdown
-dateCreated: 2024-01-03T23:52:35.023Z
+dateCreated: '2024-01-03T23:52:35.023Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to SIDROPS!
 
 We're here to make the global Internet routing system more secure through the development and maintenance of RPKI.

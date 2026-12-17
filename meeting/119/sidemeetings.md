@@ -1,11 +1,11 @@
 ---
 title: IETF 119 Side Meetings
-description: 
+description: ''
 published: true
-date: 2024-03-21T08:27:38.547Z
-tags: 
+date: '2024-03-21T08:27:42.604Z'
+tags: []
 editor: markdown
-dateCreated: 2024-02-23T17:45:57.978Z
+dateCreated: '2024-02-23T17:45:57.978Z'
 ---
 
 # Side Meetings at IETF 119

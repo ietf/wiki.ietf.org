@@ -1,11 +1,11 @@
 ---
 title: Processing Errata
-description: 
+description: ''
 published: true
-date: 2023-02-20T19:20:36.351Z
-tags: 
+date: '2023-02-20T19:20:36.351Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T19:20:33.138Z
+dateCreated: '2023-02-20T19:20:33.138Z'
 ---
 
  The RFC Editor accepts reports of potential errata against documents in the RFC series.

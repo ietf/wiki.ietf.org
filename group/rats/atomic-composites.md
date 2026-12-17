@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Composite Building Blocks
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:27:45.416Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:44.056Z'
 ---
 
 The following diagrams (in ascii-art, and aasvg generated SVG) are to be used to explain various kinds of composite attesters.
@@ -28,3 +28,4 @@ The following diagrams (in ascii-art, and aasvg generated SVG) are to be used to
 * [Example class 0 Attester](example-class-0.md)
 * [Example class 1 Attester](example-class-1.md)
 * [Example class 2 Attester](example-class-2.md)
+

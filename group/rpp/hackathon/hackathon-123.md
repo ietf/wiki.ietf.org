@@ -1,11 +1,12 @@
 ---
 title: Hackathon 123
-description: 
+description: ''
 published: true
-date: 2025-07-19T17:20:33.141Z
-tags: hackathon
+date: '2025-07-19T17:20:34.362Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2025-07-19T07:31:15.710Z
+dateCreated: '2025-07-19T07:31:15.710Z'
 ---
 
 # Hackathon-123
@@ -137,6 +138,7 @@ Schema for domain update:
     }
 }
 ```
+
 
 
 

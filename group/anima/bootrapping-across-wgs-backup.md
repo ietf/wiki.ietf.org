@@ -1,11 +1,11 @@
 ---
 title: Bootstrapping Across WGS BackUp
-description: 
+description: ''
 published: true
-date: 2023-02-18T01:41:29.013Z
-tags: 
+date: '2023-02-18T01:41:29.013Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-30T22:36:45.500Z
+dateCreated: '2023-01-30T22:36:45.500Z'
 ---
 
 DO NOT USE THIS PAGE. IT IS JUST A BACKUP FOR THE ETHERPAD. USE: http://etherpad.tools.ietf.org:9000/p/bootstrapping-across-wgs

@@ -2,10 +2,11 @@
 title: IETF 115 Arrival Coordination
 description: To coordinate travel between London airports and the venue.
 published: true
-date: 2022-11-29T19:34:41.203Z
-tags: airport travel
+date: '2026-12-04T01:21:50.274Z'
+tags:
+  - airport-travel
 editor: markdown
-dateCreated: 2022-07-23T19:12:14.786Z
+dateCreated: '2022-07-23T19:12:14.786Z'
 ---
 
 # IETF 115 Arrival Coordination

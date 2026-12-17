@@ -1,11 +1,11 @@
 ---
 title: OPS Area (Operations & Management)
-description: 
+description: ''
 published: true
-date: 2026-07-10T16:01:09.387Z
-tags: 
+date: '2026-12-16T09:11:33.406Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T00:25:37.192Z
+dateCreated: '2022-12-20T00:25:37.192Z'
 ---
 
 - # IETF Operations & Management (OPS) Area Home Page
@@ -35,6 +35,15 @@ Note that these are just the personal views and advice from the current OpsAD - 
 
 RFC 5706 Appendix A. - "Guidelines for Considering Operations and Management of New Protocols and Protocol Extensions" (https://tools.ietf.org/html/rfc5706) contains a checklist which is also very helpful. As a side note, we are considering this RFC for a bis. If you are interested, do let us know.
 
+### IPFIX Information Elements
+
+Most new IPFIX Information Elements (IEs) don't need an Internet-Draft. The IANA [IPFIX Information Elements registry](https://www.iana.org/assignments/ipfix/) uses Expert Review ([RFC 7012](https://datatracker.ietf.org/doc/rfc7012/), Section 7.4), so IEs can be requested directly from IANA and reviewed by the designated experts (IE Doctors) under the Guidelines for Authors and Reviewers of IPFIX Information Elements ([RFC 7013](https://datatracker.ietf.org/doc/rfc7013/), BCP 184).
+
+Before writing a draft that only defines IPFIX IEs, see:
+
+[Requesting IPFIX Information Elements](/group/ops/ipfix-ie-requests): when an IANA request is enough, when a draft is still appropriate, and what a good request contains.
+
+
 ### AI in Operations (AIOPS)
 
 AI/ML techniques are increasingly applied to network operations — anomaly detection,
@@ -42,7 +51,7 @@ closed-loop remediation, intent translation, autonomous device management — bu
 related IETF drafts remain scattered across OPSAWG, NMOP, and individual submissions with
 no chartered home. The Management AD has posted evaluation guidance covering the current
 landscape, categories of work suited to IETF standardization, and open questions: see
-[AI-Driven Network Operations: Evaluation Guidelines](https://wiki.ietf.org/e/en/group/ops/aiops).
+[AI-Driven Network Operations: Evaluation Guidelines](https://wiki.ietf.org/en/group/ops/aiops).
 
 **Side meeting — IETF 126, Vienna:** Friday, July 24, 08:00 local time, Park Suite 4.
 Remote participation via [WebEx](https://ietf.webex.com/meet/sidemeetings1). The meeting
@@ -129,6 +138,8 @@ List of [YANG typedefs](http://www.netconfcentral.org/typedeflist).
 
  * [Directorates](/group/ops/Directorates)
  * [OPS Directorate](https://datatracker.ietf.org/group/opsdir/about/)
+   - [OPSDIR review template](https://github.com/IETF-OPS-DIR/Review-Template/blob/main/opsdir-review-template.md)
+   - [OPSDIR review checklist](https://github.com/IETF-OPS-DIR/Review-Template/blob/main/review-checklist.md)
  * [AAA-Doctors](/group/dime/aaadoctors)
  * [YANG Doctors Page](https://datatracker.ietf.org/group/yangdoctors/about/)
  * [MIB Doctors Page](https://datatracker.ietf.org/group/mibdoctors/about/)
@@ -175,3 +186,4 @@ List of [YANG typedefs](http://www.netconfcentral.org/typedeflist).
 &nbsp;
 
 ---
+

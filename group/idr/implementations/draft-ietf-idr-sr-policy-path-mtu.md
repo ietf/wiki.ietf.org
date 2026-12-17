@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-sr-policy-path-mtu
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:22:02.399Z
-tags: 
+date: '2023-03-13T07:22:02.399Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:21:57.929Z
+dateCreated: '2023-03-13T07:21:57.929Z'
 ---
 
 This page should contain the implementation report for draft-ietf-idr-sr-policy-path-mtu. 

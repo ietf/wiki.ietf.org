@@ -1,15 +1,15 @@
 ---
 title: VWRAP WG (Concluded) - Virtual World Region Agent Protocol
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:34:38.048Z
-tags: 
+date: '2026-12-04T01:21:48.784Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-15T23:07:49.229Z
+dateCreated: '2023-01-15T23:07:49.229Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # VWRAP WG Wiki 
 Wiki for the Virtual World Region Agent Protocol (VWRAP) Working Group.
 

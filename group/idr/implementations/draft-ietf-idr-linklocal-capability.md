@@ -1,11 +1,11 @@
 ---
 title: BGP Linklocal Capability Implementation Report
-description: 
+description: ''
 published: true
-date: 2026-01-15T18:32:20.163Z
-tags: 
+date: '2026-01-15T18:32:23.278Z'
+tags: []
 editor: markdown
-dateCreated: 2026-01-09T18:40:46.383Z
+dateCreated: '2026-01-09T18:40:46.383Z'
 ---
 
 # Implementation Report for draft-ietf-idr-linklocal-capability

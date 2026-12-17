@@ -1,11 +1,12 @@
 ---
 title: Draft change to the boilerplate text
-description: 
+description: ''
 published: true
-date: 2023-02-19T05:52:08.441Z
-tags: iesg
+date: '2023-02-19T05:52:08.441Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-20T16:36:31.917Z
+dateCreated: '2022-09-20T16:36:31.917Z'
 ---
 
 # Draft Boilerplate Change

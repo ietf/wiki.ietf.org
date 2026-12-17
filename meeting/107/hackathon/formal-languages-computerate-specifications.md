@@ -1,11 +1,11 @@
 ---
 title: Formal Languages - Computerate Specifications
-description: 
+description: ''
 published: true
-date: 2023-03-16T00:42:33.597Z
-tags: 
+date: '2023-03-16T00:42:33.597Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-16T00:42:28.609Z
+dateCreated: '2023-03-16T00:42:28.609Z'
 ---
 
 # Computerate Specifications

@@ -1,11 +1,11 @@
 ---
 title: Side Meetings at IETF 122
-description: 
+description: ''
 published: true
-date: 2025-02-21T21:39:30.349Z
-tags: 
+date: '2025-02-21T21:39:32.869Z'
+tags: []
 editor: markdown
-dateCreated: 2025-02-21T20:14:39.222Z
+dateCreated: '2025-02-21T20:14:39.222Z'
 ---
 
 The process to schedule side meetings has changed for IETF 122!

@@ -1,11 +1,11 @@
 ---
 title: IETF 123 Hackathon Team Schedule
-description: 
+description: ''
 published: true
-date: 2025-07-18T12:14:51.709Z
-tags: 
+date: '2025-07-18T12:14:52.906Z'
+tags: []
 editor: markdown
-dateCreated: 2025-07-18T12:11:39.327Z
+dateCreated: '2025-07-18T12:11:39.327Z'
 ---
 
 # Team Schedule

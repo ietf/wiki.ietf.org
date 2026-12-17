@@ -1,15 +1,15 @@
 ---
 title: Routing Area Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:41:58.978Z
-tags: 
+date: '2026-12-04T01:21:45.030Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T05:24:30.144Z
+dateCreated: '2022-12-21T05:24:30.144Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Area.
-{.is-success}
 # Welcome to the Routing Area Wiki 
 This Wiki contains additional information for the Routing Area. 
 

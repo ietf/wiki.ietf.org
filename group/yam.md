@@ -1,15 +1,15 @@
 ---
 title: YAM WG (Concluded) - Yet Another Mail Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:35:03.878Z
-tags: 
+date: '2026-12-04T01:21:49.291Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-15T23:41:30.270Z
+dateCreated: '2023-01-15T23:41:30.270Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # Yet Another Mail Working Group 
 ## Procedure
 - Form review and editing teams for each document to be advanced.
@@ -65,4 +65,5 @@ Attachments: [draft-ietf-yam-pre-evaluation-template-02.xml](/draft-ietf-yam-pre
 ---
 
 *The content of this page was last updated on 2010-06-23. It was migrated from the old Trac wiki on 2023-01-15.*
+
 

@@ -1,11 +1,12 @@
 ---
 title: Mailing lists
-description: 
+description: ''
 published: true
-date: 2023-02-17T19:45:13.841Z
-tags: iesg
+date: '2023-02-17T19:45:13.841Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-28T14:11:21.906Z
+dateCreated: '2022-09-28T14:11:21.906Z'
 ---
 
 # Mailing Lists

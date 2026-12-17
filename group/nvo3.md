@@ -1,15 +1,15 @@
 ---
 title: NVO3 WG - Network Virtualization Overlays
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:29:25.674Z
-tags: 
+date: '2026-12-04T01:21:41.574Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-19T20:34:04.712Z
+dateCreated: '2022-12-19T20:34:04.712Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # IETF NVO3 WG
 
 Subscribe to the NVO3 calendar at https://ical.ietf.org/public.php/nvo3/calendar

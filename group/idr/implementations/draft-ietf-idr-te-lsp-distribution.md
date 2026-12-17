@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-ls-sr-policy
-description: 
+description: ''
 published: true
-date: 2024-05-10T11:25:56.661Z
-tags: 
+date: '2024-05-10T11:25:59.596Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:22:57.929Z
+dateCreated: '2023-03-13T07:22:57.929Z'
 ---
 
 Implementation Report for: https://datatracker.ietf.org/doc/draft-ietf-idr-bgp-ls-sr-policy/
@@ -68,4 +68,5 @@ Report created by Ketan Talaulikar (ketant@…)
 Interoperability tests for this draft implementations were performed as part of the EANTC 2024 Interop testing event. Refer page no 43 (section title - Advertisement of SR Policies using BGP-LS) of the report: https://eantc.de/wp-content/uploads/2023/12/EANTC-MPLSSDNInterop2024-TestReport-v1.3.pdf
  
 ## References for Configuration per Vendor
+
 

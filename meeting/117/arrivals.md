@@ -1,11 +1,12 @@
 ---
 title: IETF 117 Arrival Coordination
-description: 
+description: ''
 published: true
-date: 2023-07-11T14:20:32.749Z
-tags: meeting information
+date: '2026-12-04T01:21:51.564Z'
+tags:
+  - meeting-information
 editor: markdown
-dateCreated: 2023-04-21T17:39:03.765Z
+dateCreated: '2023-04-21T17:39:03.765Z'
 ---
 
 # IETF 117 Arrival Coordination
@@ -43,4 +44,5 @@ For ease of taxi-sharing or having companions to take the public transport from 
 |  |   |    |    |     |          |     | |
 
 ---
+
 

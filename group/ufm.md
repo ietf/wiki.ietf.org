@@ -1,11 +1,12 @@
 ---
 title: Usable Formal Methods Proposed RG
-description: 
+description: ''
 published: true
-date: 2024-01-11T10:11:56.489Z
-tags: formal methods
+date: '2026-12-04T01:21:48.470Z'
+tags:
+  - formal-methods
 editor: markdown
-dateCreated: 2023-03-03T13:25:14.503Z
+dateCreated: '2023-03-03T13:25:14.503Z'
 ---
 
 # Usable Formal Methods Proposed RG
@@ -131,4 +132,5 @@ Old TLS versions:
 | Type    | Peer-reviewed | Reference | 
 |:--------|:--------------|:----------|
 | [CPSA model](https://github.com/mitre/cpsa) | Y | [Burgin, Rowe, Guttman: Details of Attacks and Fix for EAP-AKA’](https://web.cs.wpi.edu/~guttman/pubs/eap-aka-prime-problem-and-recommendation.pdf) |
+
 

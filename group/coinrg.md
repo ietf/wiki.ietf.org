@@ -1,15 +1,15 @@
 ---
 title: COIN Wiki
-description: 
+description: ''
 published: true
-date: 2026-01-01T02:26:52.311Z
-tags: 
+date: '2026-12-04T01:21:29.313Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-29T00:06:00.217Z
+dateCreated: '2023-01-29T00:06:00.217Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IRTF Research Group.
-{.is-danger}
 
 # Proposed IRTF Research Group: Computing in the Network (COIN) 
 ## Co-chairs

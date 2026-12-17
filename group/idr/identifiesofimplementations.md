@@ -1,11 +1,11 @@
 ---
 title: Add Path Implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T21:47:08.778Z
-tags: 
+date: '2023-03-13T21:47:08.778Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T21:47:04.074Z
+dateCreated: '2023-03-13T21:47:04.074Z'
 ---
 
 # Add Path Implementations 
@@ -82,5 +82,6 @@ dateCreated: 2023-03-13T21:47:04.074Z
    Contact Name: Ondrej Zajicek
 
    Contact e-mail: santiago@crfreenet.org
+
 
 

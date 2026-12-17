@@ -1,11 +1,11 @@
 ---
 title: Chairs
-description: 
+description: ''
 published: true
-date: 2026-07-12T13:04:02.362Z
-tags: 
+date: '2026-07-12T13:04:03.620Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-07T11:17:56.126Z
+dateCreated: '2023-03-07T11:17:56.126Z'
 ---
 
 # PCE WG Chairs Tracker
@@ -82,6 +82,7 @@ Items to talk to Ketan:
 |Who should shepherd (and notify SPRING WG) | draft-ietf-pce-segment-routing-ipv6 | Julien/Dhruv | Hari is the shepherd, he will post to the spring list | 
 |BIER WG opinion|draft-chen-pce-bier|Dhruv|Mail sent to BIER and added to the adoption queue|
 |BFD WG opinion|draft-fizgeer-pce-pcep-bfd-parameters|Dhruv|Mail sent and response from Reshad received|
+
 
 
 

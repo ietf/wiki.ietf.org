@@ -1,11 +1,11 @@
 ---
 title: Home
-description: 
+description: Welcome to the IETF Community Wiki
 published: true
-date: 2026-05-06T15:03:36.265Z
-tags: 
+date: '2026-12-04T19:38:49.306Z'
+tags: []
 editor: markdown
-dateCreated: 2022-03-03T23:49:27.329Z
+dateCreated: '2022-03-03T23:49:27.329Z'
 ---
 
 # Welcome to the IETF Community Wiki
@@ -28,29 +28,89 @@ This wiki complements the [IETF Notes service](https://notes.ietf.org), which is
 
 # Groups
 
-- [Group Index *List of all groups and their respective wikis*](/group)
-- [IAB *Internet Architecture Board wiki*](/group/iab)
-- [IESG *Internet Engineering Steering Group wiki*](/group/iesg)
-- [IRTF *Internet Research Task Force wiki*](/group/irtf)
-{.links-list}
+::block-links-grid
+```yaml
+- title: Group Index
+  url: /group
+  description: List of all groups and their respective wikis
+  icon: mdi:account-group
+  color: blue
+```
+::
+
+::block-links-grid
+```yaml
+- title: IAB
+  url: /group/iab
+  description: Internet Architecture Board wiki
+  icon: mdi:rocket-launch-outline
+  color: emerald
+- title: IESG
+  url: /group/iesg
+  description: Internet Engineering Steering Group wiki
+  icon: mdi:ship-wheel
+  color: violet
+- title: IRTF
+  url: /group/irtf
+  description: Internet Research Task Force wiki
+  icon: mdi:flask-outline
+  color: orange
+```
+::
 
 # Meetings
 
-- [Meetings Index *List of all previous, current and upcoming meetings*](/meeting)
-- [IETF 126 Meeting Wiki *Vienna, Austria - July 18-24, 2026*](/meeting/126)
-- [IETF 126 Hackathon Wiki *Vienna, Austria - July 18-19, 2026*](/meeting/126/hackathon)
-{.links-list}
+::block-links-grid
+```yaml
+- title: Meetings Index
+  url: /meeting
+  description: List of all previous, current and upcoming meetings
+  icon: la:calendar-day
+  color: blue
+```
+::
+
+::block-links-grid
+```yaml
+- title: IETF 128 Meeting Wiki
+  url: /meeting/128
+  description: San Francisco, USA - November 14-20, 2026
+  icon: mdi:building
+  color: rose
+- title: IETF 128 Hackathon Wiki
+  url: /meeting/128/hackathon
+  description: San Francisco, USA - November 14-20, 2026
+  icon: mdi:tools
+  color: amber
+```
+::
 
 # Other IETF websites
 
 The other IETF websites where relevant information can be found are:
-- [www.ietf.org *The public-facing front door for the IETF.*](https://www.ietf.org)
-- [datatracker.ietf.org *The day-to-day front-end to the IETF database for people who work on IETF standards.*](https://datatracker.ietf.org)
-- [mailarchive.ietf.org *A searchable repository for all IETF mailing lists.*](https://mailarchive.ietf.org)
-- [authors.ietf.org *The Internet-Draft/RFC author resources site*](https://authors.ietf.org)
-- [chairs.ietf.org *The IETF Working Group resources site*](https://chairs.ietf.org)
-- [rfc-editor.org *The authoritative site for RFCs and the publication process*](https://rfc-editor.org)
-{.links-list}
 
+::block-links-grid{minWidth="30%"}
+```yaml
+- title: IETF Website
+  url: https://www.ietf.org
+  description: The public-facing front door for the IETF
+- title: Datatracker
+  url: https://datatracker.ietf.org
+  description: The day-to-day front-end to the IETF database for people who work on IETF standards
+- title: Mail Archive
+  url: https://mailarchive.ietf.org
+  description: A searchable repository for all IETF mailing lists
+- title: Authors Wiki
+  url: https://authors.ietf.org
+  description: The Internet-Draft/RFC author resources site
+- title: Chairs Wiki
+  url: https://chairs.ietf.org
+  description: The IETF Working Group resources site
+- title: RFC-Editor
+  url: https://rfc-editor.org
+  description: The authoritative site for RFCs and the publication process
+```
+::
+
+> [!NOTE]
 > If you want to contribute to any of those sites, then please do so following the process described on each site.
-{.is-info}

@@ -1,11 +1,12 @@
 ---
 title: IETF 120 Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2024-07-22T23:53:08.413Z
-tags: hackathon
+date: '2024-07-22T23:53:11.115Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2024-05-21T18:21:49.933Z
+dateCreated: '2024-05-21T18:21:49.933Z'
 ---
 
 # Hackdemo Happy Hour
@@ -28,3 +29,4 @@ Hackathon teams are welcome and encouraged to add their project in the table bel
 | PQC Interoperability in X.509 | John Gray & many others| john.gray@entrust.com | https://github.com/IETF-Hackathon/pqc-certificates
 | Validate Configured Subscription YANG-Push Publisher Implementations | Thomas Graf and friends | thomas.graf@swisscom.com | https://github.com/network-analytics/ietf-network-analytics-document-status/tree/main/120/Hackathon
 | Antagonist (ANomaly TAGging ON hISTorical data) | Vincenzo Riccobene and friends | vincenzo.riccobene@huawei-partners.com | https://github.com/vriccobene/antagonist
+

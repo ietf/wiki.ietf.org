@@ -1,0 +1,13 @@
+---
+title: Search Page
+description: ''
+published: true
+date: '2024-03-20T20:48:48.545Z'
+tags: []
+editor: asciidoc
+dateCreated: '2024-03-20T20:48:45.214Z'
+---
+
+== header
+
+content

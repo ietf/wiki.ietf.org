@@ -1,11 +1,11 @@
 ---
 title: PPSP
-description: 
+description: ''
 published: true
-date: 2023-03-13T00:55:15.170Z
-tags: 
+date: '2023-03-13T00:55:15.170Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T00:55:09.228Z
+dateCreated: '2023-03-13T00:55:09.228Z'
 ---
 
  This site is intended to promote interest in, and provide information about PPSP.PPSP is the abbreviation of Peer to Peer Streaming Protocol. Its aim is to define a protocol of locating and transmitting real-time data efficiently from multiple sources with different pieces in peer to peer environment.

@@ -1,11 +1,11 @@
 ---
 title: Implementation Report for draft-ietf-idr-bgp-sr-mpls-elp
-description: draft-ietf-idr-bgp-sr-mpls-elp Implementations 
+description: 'draft-ietf-idr-bgp-sr-mpls-elp Implementations '
 published: true
-date: 2026-03-16T21:02:01.526Z
-tags: 
+date: '2026-03-16T21:02:03.504Z'
+tags: []
 editor: markdown
-dateCreated: 2026-03-16T21:02:01.526Z
+dateCreated: '2026-03-16T21:02:01.526Z'
 ---
 
 # Implementation report for 

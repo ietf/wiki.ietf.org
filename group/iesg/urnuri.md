@@ -1,11 +1,11 @@
 ---
 title: URN and URI review practices
-description: 
+description: ''
 published: true
-date: 2023-02-20T18:56:00.813Z
-tags: 
+date: '2023-02-20T18:56:00.813Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T18:55:56.984Z
+dateCreated: '2023-02-20T18:55:56.984Z'
 ---
 
 # URN and URI review practices

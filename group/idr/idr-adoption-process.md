@@ -1,11 +1,11 @@
 ---
 title: IDR adoption process
-description: 
+description: ''
 published: true
-date: 2023-02-15T05:03:41.911Z
-tags: 
+date: '2023-02-15T05:03:41.911Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-15T05:03:36.948Z
+dateCreated: '2023-02-15T05:03:36.948Z'
 ---
 
 # IDR adoption process

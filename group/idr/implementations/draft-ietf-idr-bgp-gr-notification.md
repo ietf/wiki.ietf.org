@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-gr-notification Implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:12:36.546Z
-tags: 
+date: '2023-03-13T06:12:36.546Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:12:31.174Z
+dateCreated: '2023-03-13T06:12:31.174Z'
 ---
 
 ## draft-ietf-idr-bgp-gr-notification Implementations

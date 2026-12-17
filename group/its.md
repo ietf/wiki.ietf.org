@@ -1,15 +1,15 @@
 ---
 title: ITS BOF (Concluded) - Intelligent Transportation Systems
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:08:16.772Z
-tags: 
+date: '2026-12-04T01:21:39.773Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-05T22:11:36.312Z
+dateCreated: '2022-12-05T22:11:36.312Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 ### Intelligent Transportation Systems (its), Charter
 
@@ -130,3 +130,4 @@ May 2018 - Submit "Problem Statement" to IESG
 ---
 
 *The content of this page was last updated on 2016-07-28. It was migrated from the old Trac wiki on 2023-02-26.*
+

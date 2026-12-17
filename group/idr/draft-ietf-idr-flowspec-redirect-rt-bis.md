@@ -1,11 +1,11 @@
 ---
 title: Draft IETF IDR Flowspec Redirect Rt Bis
-description: 
+description: ''
 published: true
-date: 2023-02-18T03:28:45.604Z
-tags: 
+date: '2023-02-18T03:28:45.604Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-28T22:15:58.242Z
+dateCreated: '2023-01-28T22:15:58.242Z'
 ---
 
 # Draft-ietf-idr-flowspec-redirect-rt-bis Testimonies 

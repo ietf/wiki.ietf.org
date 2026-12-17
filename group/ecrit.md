@@ -2,14 +2,14 @@
 title: ECRIT WG - Emergency Context Resolution with Internet Technologies
 description: Wiki for ecrit wg
 published: true
-date: 2025-08-04T18:23:10.871Z
-tags: 
+date: '2026-12-04T01:21:30.347Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-08T23:46:18.585Z
+dateCreated: '2022-12-08T23:46:18.585Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # ECRIT Wiki
 ## PSAP Callback
 
@@ -192,3 +192,4 @@ Finally, we should chat about how we should proceed with the unauthenticated eme
 ---
 
 *The content of this page was last updated on 2010-02-10. It was migrated from the old Trac wiki on 2023-01-24.*
+

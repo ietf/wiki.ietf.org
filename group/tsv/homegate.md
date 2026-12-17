@@ -1,11 +1,11 @@
 ---
 title: Home Networking (homenet)
-description: 
+description: ''
 published: true
-date: 2023-03-10T18:35:31.133Z
-tags: 
+date: '2023-03-10T18:35:31.133Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-10T18:35:26.691Z
+dateCreated: '2023-03-10T18:35:26.691Z'
 ---
 
 # Home Networking (homenet)

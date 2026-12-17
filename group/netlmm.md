@@ -1,15 +1,15 @@
 ---
 title: NETLMM WG (Concluded) - Network-based Localized Mobility Management Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:29:20.325Z
-tags: 
+date: '2026-12-04T01:21:42.049Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-10T23:09:05.501Z
+dateCreated: '2023-01-10T23:09:05.501Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # The NetLMM Wiki
 This wiki is for the NetLMM WG.
 

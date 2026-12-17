@@ -1,15 +1,15 @@
 ---
 title: NEA WG (Concluded) - Network Endpoint Assessment Group
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:29:08.442Z
-tags: 
+date: '2026-12-04T01:21:42.368Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-10T23:00:25.924Z
+dateCreated: '2023-01-10T23:00:25.924Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # IETF NEA Working Group 
 The IETF NEA WG is creating standards for assessing the posture of endpoint devices.
 

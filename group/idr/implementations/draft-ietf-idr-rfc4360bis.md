@@ -1,11 +1,11 @@
 ---
-title: RFC4360bis Implementation Report 
-description: Report on RFC4360bis implementations in BGP 
+title: RFC4360bis Implementation Report
+description: 'Report on RFC4360bis implementations in BGP '
 published: true
-date: 2026-03-05T00:28:43.864Z
-tags: 
+date: '2026-03-05T00:28:45.653Z'
+tags: []
 editor: markdown
-dateCreated: 2026-01-04T13:47:50.332Z
+dateCreated: '2026-01-04T13:47:50.332Z'
 ---
 
 # RFC4360bis Implementation report 
@@ -55,3 +55,4 @@ Implementations:
 \[5\] - BIRD filtering language is nearly Turing-complete. While there is no explicit feature directly allowing users to make forwarding loops, it's technically possible to e.g. set local preference based on communities or other route attributes, and we have no good means of barring users from doing that.
 \[6\] - BIRD rudimentary aggregator feature allows the users to do whatever they want with the attributes; everything has to be explicitly configured, though
 \[7\] - Cisco IOS-XR: can be changed by local config on sending and receiving side for non-transitive link-bandwidth EC
+

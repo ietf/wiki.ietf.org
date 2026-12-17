@@ -1,11 +1,11 @@
 ---
 title: IETF 126 Hackathon
-description: 
+description: ''
 published: true
-date: 2026-07-20T09:41:13.438Z
-tags: 
+date: '2026-09-04T10:00:05.663Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-19T23:23:50.526Z
+dateCreated: '2025-12-19T23:23:50.526Z'
 ---
 
 The Internet Engineering Task Force (IETF) is holding a hackathon to encourage developers and subject matter experts to discuss, collaborate, and develop utilities, ideas, sample code, and solutions that show practical implementations of IETF standards.
@@ -824,7 +824,7 @@ Summarized in [draft-intra-handshake-fail](https://datatracker.ietf.org/doc/draf
       - [Confidential Computing Consortium (CCC)  Attestation SIG's adopted project](https://github.com/ccc-attestation/attested-tls-poc)
 
 - **Project Background**
-   > Code under Apache-2.0 License: https://github.com/CCC-Attestation/formal-spec-KBS
+   > Code under Apache-2.0 License: https://github.com/muhammad-usama-sardar/intra-handshake.fail
    > Paper: https://www.researchgate.net/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS
 
 
@@ -2277,3 +2277,4 @@ project description
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+

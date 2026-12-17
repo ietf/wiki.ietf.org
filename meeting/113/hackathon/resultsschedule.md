@@ -1,11 +1,11 @@
 ---
 title: Hackathon Results Presentation Schedule
-description: 
+description: ''
 published: true
-date: 2023-03-20T04:57:48.566Z
-tags: 
+date: '2023-03-20T04:57:48.566Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-20T04:57:43.444Z
+dateCreated: '2023-03-20T04:57:43.444Z'
 ---
 
 # Results Presentation Schedule

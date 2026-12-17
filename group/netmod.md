@@ -1,15 +1,15 @@
 ---
 title: NETMOD WG - Network Modeling
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:28:59.703Z
-tags: 
+date: '2026-12-04T01:21:41.668Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-16T20:10:07.542Z
+dateCreated: '2022-12-16T20:10:07.542Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # Welcome to the NETMOD Wiki
 
 Info about NETMOD:

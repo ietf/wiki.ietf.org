@@ -1,11 +1,11 @@
 ---
 title: IESG Discussion on RFC Format Changes
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:09:09.099Z
-tags: 
+date: '2023-02-19T20:09:09.099Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:09:04.194Z
+dateCreated: '2023-02-19T20:09:04.194Z'
 ---
 
 # IESG Discussion on RFC Format Changes

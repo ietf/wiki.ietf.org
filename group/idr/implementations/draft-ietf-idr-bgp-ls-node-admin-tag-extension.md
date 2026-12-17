@@ -1,11 +1,11 @@
 ---
 title: Implementation report for draft-ietf-idr-bgp-ls-node-admin-tag-extension
-description: 
+description: ''
 published: true
-date: 2023-03-29T22:47:07.728Z
-tags: 
+date: '2023-03-29T22:47:07.728Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-29T22:47:03.694Z
+dateCreated: '2023-03-29T22:47:03.694Z'
 ---
 
 # Implementation Report for

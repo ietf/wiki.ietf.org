@@ -1,90 +1,91 @@
 ---
 title: IAB - Internet Architecture Board Wiki
-description: 
+description: ''
 published: true
-date: 2026-05-19T18:25:06.522Z
-tags: 
+date: '2026-12-05T03:50:04.606Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-26T03:27:32.408Z
+dateCreated: '2023-01-26T03:27:32.408Z'
 ---
 
 # Welcome to the IAB public wiki
 
 ## Events and Scheduling 
-* [IAB 2026-2027 Schedule](/group/iab/2026_Schedule)
+* [IAB 2026-2027 Schedule](/group/iab/2026-schedule)
 * [IAB Meeting Agenda](/group/iab/Agenda)
-* [IAB Strategy Meeting](/group/iab/IAB_Retreats)
-* [IAB IETF 126 Agenda](/group/iab/Agenda126)
-* [IAB Breakout Room Reservations](/group/iab/Breakout126)
-* [IETF 126 BoF Coverage](/group/iab/Bof126)
+* [IAB Strategy Meeting](/group/iab/iab-retreats)
+* [IAB IETF 127 Agenda](/group/iab/Agenda127)
+* [IAB Breakout Room Reservations](/group/iab/breakout127)
+* [IETF 127 BoF Coverage](/group/iab/Bof127)
 * [New Work "Help Desk"](/group/iab/newwork-schedule)
-
-* [Archive of past Bof Coverage](/group/iab/Bof_Coverage)
+* [Topics for Discussion with IESG](/group/iab/iab-iesg)
+* [Archive of past Bof Coverage](/group/iab/bof-coverage)
 
 ## IAB Roles
-* [IESG Liaison](/group/iab/IESG_Liaison)
-* [NomCom Liaison](/group/iab/NomCom_Liaison)
-  * See also [IAB_Nomcom](/group/iab/IAB_Nomcom)
-* [ARPA DNS Zone](/group/iab/ARPA_DNS_Zone) - Guidance for the ARPA Change Control Approver
-* [Liaison Coordinator Job Description](/group/iab/Liaison_Coordinator_Job_Description)
-* [IAB Outreach Coordinator](/group/iab/IAB_Outreach_Coordinator)
-* [RSAB Stream Representative](/group/iab/RSAB_stream_representative)
-* [EODIR liaison](/group/iab/EODIR_Liaison)
+* [IESG Liaison](/group/iab/iesg-liaison)
+* [NomCom Liaison](/group/iab/nomcom-liaison)
+  * See also [IAB_Nomcom](/group/iab/iab-nomcom)
+* [ARPA DNS Zone](/group/iab/arpa-dns-zone) - Guidance for the ARPA Change Control Approver
+* [Liaison Coordinator Job Description](/group/iab/liaison-coordinator-job-description)
+* [IAB Outreach Coordinator](/group/iab/iab-outreach-coordinator)
+* [RSAB Stream Representative](/group/iab/rsab-stream-representative)
+* [EODIR liaison](/group/iab/eodir-liaison)
+* [IAB Liaison to the Technical Deep Dive (TDD)](https://github.com/IETF-TDD/Logistics/blob/main/IAB-Liaison.md)
 
 ## Liaison Coordination
-* See also [Liaison Coordinator Job Description](/group/iab/Liaison_Coordinator_Job_Description)
-* [Updated Process for Handling Incoming Liaison Statements](/group/iab/process_incoming_liaison_statements)
-* [Updated Guidance for Handling Attachments for Incoming Liaison Statements](/group/iab/process_attachments_incoming_statements)
-* [Important resources and links](/group/iab/liaison_resources)
+* See also [Liaison Coordinator Job Description](/group/iab/liaison-coordinator-job-description)
+* [Updated Process for Handling Incoming Liaison Statements](/group/iab/process-incoming-liaison-statements)
+* [Updated Guidance for Handling Attachments for Incoming Liaison Statements](/group/iab/process-attachments-incoming-statements)
+* [Important resources and links](/group/iab/liaison-resources)
 
 #### Additional Infos on Processes of (some) other SDOs
-* [Broadband Forum (BBF) liaison relationship](/group/iab/BBF_liaison_relationship)
-* [ISO liaison relationship](/group/iab/ISO_liaison_relationship)
-* [Relationship with ETSI](/group/iab/Relationship_with_ETSI)
-* [ITU-T liaison relationship](/group/iab/ITU-T_liaison_relationship)
-* [3GPP](/group/iab/3gpp_liaison_relationship)
-* [W3C](/group/iab/w3c_liaison_relationship)
-* [M3AAWG](/group/iab/m3aawg_liaison_relationship)
-* [IEEE](/group/iab/ieee_liaison_relationship)
-* [CableLabs](/group/iab/cablelabs_liaison_relationship)
-* [Unicode](/group/iab/unicode_liaison_relationship)
-* [ECMA](/group/iab/ecma_liaison_relationship)
+* [Broadband Forum (BBF) liaison relationship](/group/iab/bbf-liaison-relationship)
+* [ISO liaison relationship](/group/iab/iso-liaison-relationship)
+* [Relationship with ETSI](/group/iab/relationship-with-etsi)
+* [ITU-T liaison relationship](/group/iab/itu-t-liaison-relationship)
+* [3GPP](/group/iab/3gpp-liaison-relationship)
+* [W3C](/group/iab/w3c-liaison-relationship)
+* [M3AAWG](/group/iab/m3aawg-liaison-relationship)
+* [IEEE](/group/iab/ieee-liaison-relationship)
+* [CableLabs](/group/iab/cablelabs-liaison-relationship)
+* [Unicode](/group/iab/unicode-liaison-relationship)
+* [ECMA](/group/iab/ecma-liaison-relationship)
 
 ## Processes and Guidance 
 * [IAB Onboarding and Review](https://docs.google.com/presentation/d/1CpjUKvENgo37gjDHAO4VlPCLzKgSC5yChKJYdc8LGp4/edit?usp=sharing)  (Google Slides)
-* [First Meeting](/group/iab/First_Meeting) - Administrivia to be handled at the first meeting of an IAB term
-* [Sending Announcements](/group/iab/Sending_Announcements) - Where to send which kind of announcement 
-* [IAB Chair Selection Process Guidelines](/group/iab/IAB_Chair_Selection_Process_Guidelines)
-* [IAB Decisions](/group/iab/IAB_Decisions)
+* [First Meeting](/group/iab/first-meeting) - Administrivia to be handled at the first meeting of an IAB term
+* [Sending Announcements](/group/iab/sending-announcements) - Where to send which kind of announcement 
+* [IAB Chair Selection Process Guidelines](/group/iab/iab-Chair-Selection-Process-Guidelines)
+* [IAB Decisions](/group/iab/iab-decisions)
 * [IAB Appeal Handling](https://datatracker.ietf.org/doc/statement-iab-statement-on-submitting-appeals-to-the-iab/) (statement)
-* [IAB Appointments](/group/iab/IAB_Appointments) | [2025 Appointments Timing](/group/iab/2025_Appointments)
+* [IAB Appointments](/group/iab/iab-appointments) | [2025 Appointments Timing](/group/iab/2025-appointments)
 * [IAB Committee Model of Meetings](/group/iab/committee-model)
 * [IAB Stream RFC Format](/group/iab/iab-stream-rfc-format)
-* [IAB Document Process](/group/iab/IAB_Document_Process)
-* [IAB Workshop Guidelines](/group/iab/IAB_Workshop_Guidelines)
-* [IAB Technical Programs and Administrative Support Groups](/group/iab/IAB_Programs)
-* [IAB's Role in BoFs](/group/iab/IAB's_Role_in_BoFs)
-* [IAB Review of Proposed WG Charters](/group/iab/IAB_Review_of_Proposed_WG_Charters)
-* [IAB Minutes Process](/group/iab/IAB_Minutes_Process)
-* [IAB Errata Process](/group/iab/IAB_Errata_Process)
-* [IAB Web Site Management](/group/iab/IAB_Web_Site_Management)
-* [IAB GitHub](/group/iab/IAB_Github)
+* [IAB Document Process](/group/iab/iab-document-process)
+* [IAB Workshop Guidelines](/group/iab/iab-workshop-guidelines)
+* [IAB Technical Programs and Administrative Support Groups](/group/iab/iab-programs)
+* [IAB's Role in BoFs](/group/iab/iab-s-role-in-bofs)
+* [IAB Review of Proposed WG Charters](/group/iab/iab-review-of-proposed-wg-charters)
+* [IAB Minutes Process](/group/iab/iab-minutes-process)
+* [IAB Errata Process](/group/iab/iab-errata-process)
+* [IAB Web Site Management](/group/iab/iab-web-site-management)
+* [IAB GitHub](/group/iab/iab-github)
 * [IAB Job Description for NomCom](https://github.com/intarchboard/nomcom-description/blob/main/iab-nomcom-description.md) (on Github)
-* [Requesting Sessions at IETF Meetings](/group/iab/Sessions_At_IETF_Meetings)
-* [RG Reviews](/group/iab/RG_Reviews)
-* [Social Media Guidelines](/group/iab/Social_Media_Guidelines)
+* [Requesting Sessions at IETF Meetings](/group/iab/sessions-at-ietf-meetings)
+* [RG Reviews](/group/iab/rg-reviews)
+* [Social Media Guidelines](/group/iab/social-media-guidelines)
 * [Guidance for External Events](/group/iab/external)
 
 ## Technical Plenary
-* [Planning a Plenary](/group/iab/Planning_a_Plenary)
-* [Plenary Queue](/group/iab/Plenary_Queue)
-* [Past Plenaries](/group/iab/Past_Plenaries)
+* [Planning a Plenary](/group/iab/planning-a-plenary)
+* [Plenary Queue](/group/iab/plenary-queue)
+* [Past Plenaries](/group/iab/past-plenaries)
 
 ## IAB Open Meeting 
-* [IAB Open Chair History](/group/iab/IAB_Open_Chair_History)
-* [Sample IAB Open Agenda](/group/iab/Sample_IAB_Open_Agenda)
+* [IAB Open Chair History](/group/iab/iab-open-chair-history)
+* [Sample IAB Open Agenda](/group/iab/sample-iab-open-agenda)
 * [GitHub repo with IAB Open agendas](https://github.com/intarchboard/iabopen)
 
 ## Current Topics of Interest
-- [European Multi Stakeholder Platform on ICT Standardisation](/group/iab/Multi-Stake-Holder-Platform)
+- [European Multi Stakeholder Platform on ICT Standardisation](/group/iab/multi-stake-holder-platform)
 - [ANSI TCC](/group/iab/ansi-tcc)

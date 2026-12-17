@@ -1,11 +1,11 @@
 ---
 title: Test data for GROW drafts
-description: 
+description: ''
 published: true
-date: 2026-07-22T11:55:20.197Z
-tags: 
+date: '2026-07-22T11:55:21.403Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-22T11:55:20.197Z
+dateCreated: '2026-07-22T11:55:20.197Z'
 ---
 
 # Test data for GROW drafts
@@ -36,3 +36,4 @@ Snapshot ID (16 bytes): `[0,1,2,3..15]`
 While working on draft-petrie-grow-mrt-bmp during the hackathon at IETF126, pcapng appeared to be a better format to store BMP messages in compared to MRT. The .bin files contain only the wireformat BMP messages, and could be replayed with a tool such as `socat`.
 
 #### Configuring wireshark to properly dissect BMP
+

@@ -1,11 +1,11 @@
 ---
 title: Getting a Document on the Agenda
-description: 
+description: ''
 published: true
-date: 2024-01-18T18:02:48.944Z
-tags: 
+date: '2024-01-18T18:02:48.944Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:34:54.536Z
+dateCreated: '2023-02-19T20:34:54.536Z'
 ---
 
 # Getting a Document on the Agenda
@@ -71,4 +71,5 @@ One slightly confusing aspect of the agenda is that the part concerning drafts i
 When you are not talking, please use the mute, particularly if you are on a phone subject to static or a lot of background noise. Also important is how to unmute, something that is sometimes forgotten given the number of times we hear "sorry, mute problem" after a period of dead air waiting on someone specific to reply.
 
 Sometimes IESG members talk and chat at the same time, be sure you are following the Slack IESG channel on your machine. Also, be sure to use the tracker and get your document positions in before the meeting so that they do not have to be recorded verbally during the call.
+
 

@@ -2,10 +2,10 @@
 title: IETF 119 Brisbane, Queensland Welcome
 description: Message from the Minister for Tourism and Sport, The Hon. Michael Healy MP
 published: true
-date: 2024-03-01T19:32:42.266Z
-tags: 
+date: '2024-03-01T19:32:45.393Z'
+tags: []
 editor: markdown
-dateCreated: 2024-03-01T19:26:45.479Z
+dateCreated: '2024-03-01T19:26:45.479Z'
 ---
 
 
@@ -22,3 +22,4 @@ Thank you for being here. We know you will find IETF 119 highly valuable and we 
 
 The Hon. Michael Healy MP
 Minister for Tourism and Sport
+

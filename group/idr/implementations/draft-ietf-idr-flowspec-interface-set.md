@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-flowspec-interface-set
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:18:26.133Z
-tags: 
+date: '2023-03-13T07:18:26.133Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:18:20.715Z
+dateCreated: '2023-03-13T07:18:20.715Z'
 ---
 
  draft-ietf-idr-flowspec-interface-set

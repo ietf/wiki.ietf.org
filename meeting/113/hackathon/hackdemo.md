@@ -1,11 +1,11 @@
 ---
 title: Hackdemo Happy Hour
-description: 
+description: ''
 published: true
-date: 2023-03-20T04:54:27.186Z
-tags: 
+date: '2023-03-20T04:54:27.186Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-20T04:54:22.350Z
+dateCreated: '2023-03-20T04:54:22.350Z'
 ---
 
 # Hackdemo Happy Hour!

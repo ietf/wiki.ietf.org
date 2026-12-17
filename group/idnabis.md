@@ -1,15 +1,17 @@
 ---
-title: IDNABIS WG (Concluded) - Internationalized Domain Names in Applications, Revised
+title: >-
+  IDNABIS WG (Concluded) - Internationalized Domain Names in Applications,
+  Revised
 description: Internationalized Domain Names in Applications, Revised (idnabis) Wiki
 published: true
-date: 2025-08-04T19:06:57.568Z
-tags: 
+date: '2026-12-04T01:21:33.084Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-01T16:11:06.853Z
+dateCreated: '2022-12-01T16:11:06.853Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # IDNAbis wiki
 
 There's not much here yet, below you see the original content (setup default). In theory Trac allows to manage **tickets**, a project **roadmap**, this **wiki**, and sources (likely not applicable here, the WG produces Internet-Drafts managed elsewhere). For recent changes wrt Trac check out the **timeline**, this page also offers to subscribe to an atom feed of recent changes.

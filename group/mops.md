@@ -1,15 +1,15 @@
 ---
 title: MOPS WG - Media OPerationS
-description: 
+description: ''
 published: true
-date: 2025-08-20T18:07:35.863Z
-tags: 
+date: '2026-12-04T01:21:40.184Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-04T22:19:07.118Z
+dateCreated: '2023-01-04T22:19:07.118Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 
 # Header
 Your content here

@@ -1,11 +1,12 @@
 ---
 title: PCE WG's coordination tracker with other WG/RG
-description: 
+description: ''
 published: true
-date: 2023-03-31T04:26:43.173Z
-tags: wg
+date: '2023-03-31T04:26:43.173Z'
+tags:
+  - wg
 editor: markdown
-dateCreated: 2022-07-24T06:49:27.474Z
+dateCreated: '2022-07-24T06:49:27.474Z'
 ---
 
 # Coordination with other WG/RG
@@ -72,3 +73,4 @@ PCE documents for DetNet
 ### NRP
 * draft-xiong-pce-nrp-id
 * draft-dong-pce-pcep-vtn
+

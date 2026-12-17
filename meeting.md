@@ -2,41 +2,71 @@
 title: IETF Meetings
 description: The home for IETF meeting wikis.
 published: true
-date: 2026-07-24T10:05:34.940Z
-tags: 
+date: '2026-12-04T03:11:24.158Z'
+tags: []
 editor: markdown
-dateCreated: 2022-03-03T23:54:36.026Z
+dateCreated: '2022-03-03T23:54:36.026Z'
 ---
-
-# IETF Meeting wikis
 
 Wikis are used by participants to share information about and coordinate around IETF meetings. 
 
 ## Upcoming meetings 
 
-### {.tabset}
+:::block-tabs
+::block-tab{label="IETF 128 Kuala Lumpur" icon="flag:my-4x3"}
+**March 6-12, 2027** - :malaysia: Kuala Lumpur, Malaysia
+::block-links-grid
+```yaml
+- title: IETF 128 Meeting Wiki
+  url: /meeting/128
+  description: Everything you need on your first day.
+  icon: mdi:building
+  color: blue
+- title: IETF 128 Side Meetings
+  url: https://sidemeetings.ietf.org/128
+  description: Public side meetings held during the IETF meeting that are not part of the official agenda.
+  icon: mdi:virtual-meeting
+  color: emerald
+- title: IETF 128 Hackathon
+  url: /meeting/128/hackathon
+  description: A collaborative event for discussing and developing practical implementations of IETF standards.
+  icon: mdi:tools
+  color: amber
+```
+::
+::
 
-
-#### IETF 127 San Francisco
-**November 14-20, 2026** - :us: San Francisco, USA
-- [IETF 127 Meeting Wiki *Venue info, hotels, transportation, points of interest, tips and more.*](/meeting/127)
-- [IETF 127 Side Meetings *Public side meetings held during the IETF meeting that are not part of the official agenda.*](https://sidemeetings.ietf.org/)
-- [IETF 127 Hackathon *A collaborative event for discussing and developing practical implementations of IETF standards.*](/meeting/127/hackathon)
-{.links-list}
-
-#### IETF 128 Kuala Lumpur
-**March 6-12, 2026** - :malaysia: Kuala Lumpur, Malaysia
-- [IETF 128 Meeting Wiki *Venue info, hotels, transportation, points of interest, tips and more.*](/meeting/128)
-- [IETF 128 Side Meetings *Public side meetings held during the IETF meeting that are not part of the official agenda.*](https://sidemeetings.ietf.org/)
-- [IETF 128 Hackathon *A collaborative event for discussing and developing practical implementations of IETF standards.*](/meeting/128/hackathon)
-{.links-list}
+::block-tab{label="IETF 129 Berlin" icon="flag:de-4x3"}
+**July 17-23, 2027** - :de: Berlin, Germany
+::block-links-grid
+```yaml
+- title: IETF 129 Meeting Wiki
+  url: /meeting/129
+  description: Everything you need on your first day.
+  icon: mdi:building
+  color: blue
+- title: IETF 129 Side Meetings
+  url: https://sidemeetings.ietf.org/129
+  description: Public side meetings held during the IETF meeting that are not part of the official agenda.
+  icon: mdi:virtual-meeting
+  color: emerald
+- title: IETF 129 Hackathon
+  url: /meeting/129/hackathon
+  description: A collaborative event for discussing and developing practical implementations of IETF standards.
+  icon: mdi:tools
+  color: amber
+```
+::
+::
+:::
 
 ## Past meetings
 
 | Meeting  | Location         | Date                | Links                                           |
 |----------|------------------|---------------------|-------------------------------------------------|
-| **IETF 126** | :austria: Vienna, AT | July 18-24, 2026 | [Meeting Wiki](/meeting/126) - [Side Meetings](https://sidemeetings.ietf.org) - [Hackathon](/meeting/126/hackathon) |
-| **IETF 125** | :cn: Shenzhen, CN | March 14-20, 2026 | [Meeting Wiki](/meeting/125) - [Side Meetings](https://sidemeetings.ietf.org) - [Hackathon](/meeting/125/hackathon) |
+| **IETF 127** | :us: San Francisco, USA | November 14-20, 2026 | [Meeting Wiki](/meeting/127) - [Side Meetings](https://sidemeetings.ietf.org/127) - [Hackathon](/meeting/127/hackathon) |
+| **IETF 126** | :austria: Vienna, AT | July 18-24, 2026 | [Meeting Wiki](/meeting/126) - [Side Meetings](https://sidemeetings.ietf.org/126) - [Hackathon](/meeting/126/hackathon) |
+| **IETF 125** | :cn: Shenzhen, CN | March 14-20, 2026 | [Meeting Wiki](/meeting/125) - [Side Meetings](https://sidemeetings.ietf.org/125) - [Hackathon](/meeting/125/hackathon) |
 | **IETF 124** | :canada: Montréal, CA | November 01-07, 2025 | [Meeting Wiki](/meeting/124) - [Side Meetings](https://trello.com/b/s1hNprRf/ietf-124-side-meeting-scheduling) - [Hackathon](/meeting/124/hackathon) |
 | **IETF 123** | :es: Madrid, ES | July 19-25, 2025 | [Meeting Wiki](/meeting/123) - [Side Meetings](https://trello.com/b/6kmZPwOx) - [Hackathon](/meeting/123/hackathon) |
 | **IETF 122** | :thailand: Bangkok, TH | March 15-21, 2025 | [Meeting Wiki](/meeting/122) - [Side Meetings](https://trello.com/b/R7yDMPyl) - [Hackathon](/meeting/122/hackathon) |
@@ -69,3 +99,4 @@ Meeting Wikis prior to IETF 101 are [here](https://web.archive.org/web/202309130
 Attachments:
 [omni.ics](/omni.ics)
 [madinas_side_meeting[1].ics.gz](/madinas_side_meeting[1].ics.gz)
+

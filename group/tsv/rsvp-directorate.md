@@ -1,11 +1,11 @@
 ---
 title: RSVP Directorate
-description: 
+description: ''
 published: true
-date: 2023-03-10T18:32:32.997Z
-tags: 
+date: '2023-03-10T18:32:32.997Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-10T18:32:26.728Z
+dateCreated: '2023-03-10T18:32:26.728Z'
 ---
 
 # RSVP Directorate
@@ -63,3 +63,4 @@ The RSVP directorate reviews selected documents related to RSVP and Integrated S
 ---
 
 *The content of this page was last updated on 2011-03-21. It was migrated from the old Trac wiki on 2023-03-10.*
+

@@ -1,11 +1,11 @@
 ---
 title: MPLS WG Review Team
-description: 
+description: ''
 published: true
-date: 2023-12-05T15:45:08.001Z
-tags: 
+date: '2023-12-05T15:45:08.001Z'
+tags: []
 editor: markdown
-dateCreated: 2023-11-21T18:46:33.815Z
+dateCreated: '2023-11-21T18:46:33.815Z'
 ---
 
 # MPLS WG Review Team

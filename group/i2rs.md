@@ -1,15 +1,15 @@
 ---
 title: I2RS WG (Concluded) - Interface to the Routing System Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:06:38.308Z
-tags: 
+date: '2026-12-04T01:21:31.450Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-22T02:10:50.773Z
+dateCreated: '2023-01-22T02:10:50.773Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # I2RS Wiki
 
 
@@ -56,3 +56,4 @@ The expectation for design teams is that the team will keep drafts and yang code
 ---
 
 *The content of this page was last updated on 2016-04-13. It was migrated from the old Trac wiki on 2023-01-21.*
+

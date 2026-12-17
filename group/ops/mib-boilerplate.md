@@ -1,11 +1,11 @@
 ---
 title: Boilerplate for IETF MIB Documents
-description: 
+description: ''
 published: true
-date: 2022-12-20T00:47:36.329Z
-tags: 
+date: '2022-12-20T00:47:36.329Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T00:47:33.296Z
+dateCreated: '2022-12-20T00:47:33.296Z'
 ---
 
 # Boilerplate for IETF MIB Documents

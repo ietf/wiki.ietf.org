@@ -2,10 +2,10 @@
 title: MPLS WG Document Statuses
 description: Shows the queues for document processing
 published: true
-date: 2026-06-02T14:10:19.749Z
-tags: 
+date: '2026-12-05T15:05:56.975Z'
+tags: []
 editor: markdown
-dateCreated: 2023-11-20T17:40:21.250Z
+dateCreated: '2023-11-20T17:40:21.250Z'
 ---
 
 # MPLS WG Document Status
@@ -17,6 +17,7 @@ The authors have indicated to the chairs that they consider these documents read
 
 | Date | Draft | Remarks | Shepherd  |
 | --- | --- | --- | --- |
+| 2026-12-03 | draft-halmir-mpls-ecn | | TBD|
 
 ## Queued for WG Adoption Poll
 
@@ -32,13 +33,13 @@ This is generally a FIFO queue, but special cases may arise and the chairs may i
 | Draft | Adoption Poll end date | Remarks | Responsible Chair |
 | --- | --- | --- | --- |
 
-
 ## Adoption Poll Complete But Pending Author Action
 
 Adoption polls may succeed or fail. In the case of failure, the document moves back to being just another individual I-D. In case of success, the chairs may instruct the authors to re-post the draft as a working group document before addressing the comments received from the working group, but sometimes adoption will be dependent on the authors making specific changes to the document. This state captures such documents.
 
-| Date | Draft | Action Needed | Responsible Chair | Notes |
+| Draft | Date | Action Needed | Responsible Chair | Notes |
 | --- | --- | --- | --- | -- |
+| draft-beeram-mpls-rsvp-sr | 2026-12-05 | No action required from authors | Tarek | Pending architectural decision by SPRING and possible transfer to TEAS |
 
 ## MPLS WG Documents
 
@@ -64,7 +65,7 @@ This is generally a FIFO queue, but special cases may arise and the chairs may i
 
 | Draft | Date Started | Date Ends | IPR Poll complete? | Shepherd | Notes |
 |---|---|---|---|---|---|
-
+| draft-ietf-mpls-stamp | 2026-11-24 | 2026-12-08 | No explicit poll | Tony | |
 
 ## Working Group Last Call Completed Pending Action
 
@@ -72,8 +73,8 @@ Working group last calls may succeed or fail. In the case of failure, the docume
 
 | Date | Draft | Action Needed | Shepherd |
 | --- | --- | --- | --- |
-| 2026-05-28 | draft-ietf-mpls-stamp-pw | Resolve comments, pending Shepherd write-up | Tony | 
 
 ## Post Working Group Last Call
 
 Refer to https://datatracker.ietf.org/wg/mpls/documents/ for all MPLS working group documents.
+

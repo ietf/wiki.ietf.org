@@ -1,11 +1,12 @@
 ---
 title: Team Schedule
-description: 
+description: ''
 published: true
-date: 2026-07-18T20:37:46.694Z
-tags: hackathon
+date: '2026-07-18T20:37:47.967Z'
+tags:
+  - hackathon
 editor: markdown
-dateCreated: 2026-07-01T15:24:26.888Z
+dateCreated: '2026-07-01T15:24:26.888Z'
 ---
 
 # Team Schedule

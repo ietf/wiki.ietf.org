@@ -1,15 +1,16 @@
 ---
 title: DOTS WG - DDoS Open Threat Signaling
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:52:15.439Z
-tags: wg
+date: '2026-12-04T01:21:28.181Z'
+tags:
+  - wg
 editor: markdown
-dateCreated: 2022-12-08T22:29:45.543Z
+dateCreated: '2022-12-08T22:29:45.543Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # DOTS Working Group
 
 The aim of [DDoS Open Threat Signaling (DOTS)](https://datatracker.ietf.org/wg/dots/about/) is to develop a standards based approach for the realtime signaling of DDoS related telemetry and threat handling requests and data between elements concerned with DDoS attack detection, classification, traceback, and mitigation.
@@ -51,3 +52,4 @@ The following are public test servers for DOTS.
 ---
 
 *The content of this page was last updated on 2022-04-09. It was migrated from the old Trac wiki on 2023-01-24.*
+

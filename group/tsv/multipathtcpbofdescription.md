@@ -1,11 +1,11 @@
 ---
 title: Multipath TCP (MPTCP) BOF
-description: 
+description: ''
 published: true
-date: 2023-03-13T01:06:00.829Z
-tags: 
+date: '2023-03-13T01:06:00.829Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T01:05:55.520Z
+dateCreated: '2023-03-13T01:05:55.520Z'
 ---
 
  *Updated: June 1, 2009*
@@ -45,3 +45,4 @@ With respect to the work on the support for multipath in TCP, the only acceptabl
 ---
 
 *The content of this page was last updated on 2009-06-01 It was migrated from the old Trac wiki on 2023-03-12.*
+

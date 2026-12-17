@@ -1,11 +1,12 @@
 ---
 title: Ensuring Appropriate Discussion
-description: 
+description: ''
 published: true
-date: 2023-04-13T05:28:32.733Z
-tags: iesg
+date: '2023-04-13T05:28:32.733Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-14T14:46:39.591Z
+dateCreated: '2022-09-14T14:46:39.591Z'
 ---
 
 # Ensuring Appropriate Discussion On the ietf@ietf Discussion List 
@@ -45,4 +46,5 @@ If you believe you have been harassed, notice that someone else is being harasse
 ## IETF Chair
 
 When other means are insufficient, procedures are unclear, you feel that a mistake has been made, or if there are any other general questions, please contact the [IETF Chair](mailto:chair@ietf.org).
+
 

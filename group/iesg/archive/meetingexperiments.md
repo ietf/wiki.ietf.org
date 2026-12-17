@@ -1,11 +1,11 @@
 ---
 title: Meeting Experiments
-description: 
+description: ''
 published: true
-date: 2023-02-19T20:15:46.170Z
-tags: 
+date: '2023-02-19T20:15:46.170Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T20:15:40.918Z
+dateCreated: '2023-02-19T20:15:40.918Z'
 ---
 
 # Working Group Meeting Experiments

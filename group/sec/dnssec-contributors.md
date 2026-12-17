@@ -1,11 +1,13 @@
 ---
 title: DNSSEC Contributors
-description: Names collected from the IETF Community of individuals who have contributed to DNSSEC.
+description: >-
+  Names collected from the IETF Community of individuals who have contributed to
+  DNSSEC.
 published: true
-date: 2022-11-29T19:42:46.693Z
-tags: 
+date: '2022-11-29T19:42:46.693Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-14T20:23:41.427Z
+dateCreated: '2022-11-14T20:23:41.427Z'
 ---
 
 We're looking to collect from the IETF community names of individuals who have contributed to DNSSEC. This is a Wiki to facilitate the work of collecting the relevant addresses.

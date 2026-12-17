@@ -1,11 +1,11 @@
 ---
 title: RRDP Same Origin Implementations status
-description: 
+description: ''
 published: true
-date: 2024-08-20T08:52:58.786Z
-tags: 
+date: '2024-08-20T08:53:02.186Z'
+tags: []
 editor: markdown
-dateCreated: 2024-08-20T08:52:58.786Z
+dateCreated: '2024-08-20T08:52:58.786Z'
 ---
 
 # RRDP Same Origin Implementation Status

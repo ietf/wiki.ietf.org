@@ -1,3 +1,14 @@
+---
+title: MGB page
+description: ''
+published: true
+date: '2023-06-19T08:06:40.809Z'
+tags:
+  - cryptography
+editor: asciidoc
+dateCreated: '2023-06-19T08:06:36.572Z'
+---
+
 link:/meeting/106/hackathon/webrtc[webrtc]== header
 
 content

@@ -2,10 +2,11 @@
 title: draft-ietf-idr-ts-flowspec-srv6-policy  implementations
 description: Implementations of draft-ietf-idr-ts-flowspec-srv6-policy
 published: true
-date: 2023-07-20T09:27:51.568Z
-tags: implementation reports for idr rfc
+date: '2026-12-04T01:21:34.016Z'
+tags:
+  - implementation-reports-for-idr-rfc
 editor: markdown
-dateCreated: 2023-07-20T09:06:45.421Z
+dateCreated: '2023-07-20T09:06:45.421Z'
 ---
 
 # Implementations of draft-ietf-idr-ts-flowspec-srv6-policy
@@ -28,4 +29,5 @@ Controllers:
 |  Huawei            |  NCE-IP         |  V100R021C00               |
 |  Ruijie            |  RG-ONC-AIO-H   |  RG-ION-WAN-CLOUD_2.00T1   |
 |  ZTE               |  ZENIC ONE      |  R22V16.21.20              |
+
 

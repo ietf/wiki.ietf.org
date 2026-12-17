@@ -1,11 +1,11 @@
 ---
 title: 102 Hack Demo
-description: 
+description: ''
 published: true
-date: 2023-02-06T02:22:53.988Z
-tags: 
+date: '2023-02-06T02:22:53.988Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-06T02:22:48.569Z
+dateCreated: '2023-02-06T02:22:48.569Z'
 ---
 
 # IETF 102 Hackdemo Happy Hour!

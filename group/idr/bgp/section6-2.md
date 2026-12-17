@@ -1,11 +1,11 @@
 ---
 title: Section 6.2 BGP base types
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:42:51.274Z
-tags: 
+date: '2023-03-13T07:42:51.274Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:42:46.313Z
+dateCreated: '2023-03-13T07:42:46.313Z'
 ---
 
 # Section 6.2 BGP base types

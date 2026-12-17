@@ -1,11 +1,11 @@
 ---
 title: IGMP MLD bis
-description: 
+description: ''
 published: true
-date: 2022-12-20T21:57:11.557Z
-tags: 
+date: '2022-12-20T21:57:11.557Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T21:57:03.922Z
+dateCreated: '2022-12-20T21:57:03.922Z'
 ---
 
 # IGMP MLD bis

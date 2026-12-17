@@ -1,11 +1,11 @@
 ---
 title: IX-RS Section 2.1
-description: 
+description: ''
 published: true
-date: 2023-03-13T05:13:45.374Z
-tags: 
+date: '2023-03-13T05:13:45.374Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T05:11:54.830Z
+dateCreated: '2023-03-13T05:11:54.830Z'
 ---
 
 # IXP Route Server

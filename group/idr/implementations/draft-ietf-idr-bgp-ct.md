@@ -2,10 +2,10 @@
 title: Implementation report for CT
 description: Implementation report
 published: true
-date: 2023-07-10T05:23:33.564Z
-tags: 
+date: '2023-07-10T05:23:33.564Z'
+tags: []
 editor: markdown
-dateCreated: 2023-06-05T16:30:59.788Z
+dateCreated: '2023-06-05T16:30:59.788Z'
 ---
 
 #  BGP CT Implementation Report
@@ -128,3 +128,4 @@ This report has been written by:
  - Natrajan Venkataraman (Juniper)
  - Csaba Mates (FreeRTR)
  - Reshma Das (Juniper)
+

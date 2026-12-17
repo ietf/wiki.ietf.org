@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-dynamic-cap implementations
-description: 
+description: ''
 published: true
-date: 2025-03-11T14:31:03.529Z
-tags: 
+date: '2025-03-11T14:31:05.990Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:26:44.044Z
+dateCreated: '2023-03-13T07:26:44.044Z'
 ---
 
 ## Implementation Report for draft-ietf-idr-dynamic-cap

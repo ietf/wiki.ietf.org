@@ -1,11 +1,11 @@
 ---
 title: IETF 112 Hackathon
-description: 
+description: ''
 published: true
-date: 2023-03-17T23:26:15.305Z
-tags: 
+date: '2023-03-17T23:26:15.305Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-17T23:24:22.392Z
+dateCreated: '2023-03-17T23:24:22.392Z'
 ---
 
 # IETF 112 Hackathon

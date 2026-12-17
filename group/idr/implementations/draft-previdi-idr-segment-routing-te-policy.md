@@ -1,11 +1,11 @@
 ---
 title: draft-previdi-idr-segment-routing-te-policy implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T08:13:25.592Z
-tags: 
+date: '2023-03-13T08:13:25.592Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T08:13:19.629Z
+dateCreated: '2023-03-13T08:13:19.629Z'
 ---
 
 # Implementations of draft-previdi-idr-segment-routing-te-policy

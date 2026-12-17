@@ -1,11 +1,11 @@
 ---
 title: Code Lounge
-description: 
+description: ''
 published: true
-date: 2023-03-23T03:44:30.275Z
-tags: 
+date: '2023-03-23T03:44:30.275Z'
+tags: []
 editor: markdown
-dateCreated: 2022-11-28T23:13:27.736Z
+dateCreated: '2022-11-28T23:13:27.736Z'
 ---
 
 # Code Lounge
@@ -26,3 +26,4 @@ Please sign up for a time slot below by entering your working group or Hackathon
 | 16:00 |      |      |      |      | **Lounge Closed** |                         
 | 18:00 |      |      |      |      | **Lounge Closed** |  
 | 20:00 |      |      |      |      | **Lounge Closed** |
+

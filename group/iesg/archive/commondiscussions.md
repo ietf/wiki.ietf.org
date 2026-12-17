@@ -1,11 +1,11 @@
 ---
 title: Common Discussions
-description: 
+description: ''
 published: true
-date: 2023-02-20T21:00:32.002Z
-tags: 
+date: '2023-02-20T21:00:32.002Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T21:00:28.034Z
+dateCreated: '2023-02-20T21:00:28.034Z'
 ---
 
  The IESG has a number of common topics that frequently come up. This is an effort to capture them - along with the last time it came up and whether it was considered resolved.

@@ -1,15 +1,15 @@
 ---
 title: NMRG RG - Network Management Research Group
-description: 
+description: ''
 published: true
-date: 2025-08-04T17:57:18.249Z
-tags: 
+date: '2026-12-04T01:21:41.791Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-19T19:40:03.663Z
+dateCreated: '2022-12-19T19:40:03.663Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success}
 # Network Management Research Group (NMRG)
 
 
@@ -168,3 +168,4 @@ November 2021
 ---
 
 *The content of this page was last updated on 2020-03-23. It was migrated from the old Trac wiki on 2022-12-19.*
+

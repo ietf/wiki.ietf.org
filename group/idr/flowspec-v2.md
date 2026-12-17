@@ -1,11 +1,11 @@
 ---
 title: Flow Specification v2 IDR page
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:34:58.449Z
-tags: 
+date: '2023-03-13T07:34:58.449Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:34:54.648Z
+dateCreated: '2023-03-13T07:34:54.648Z'
 ---
 
 ### Candidate Draft

@@ -1,11 +1,11 @@
 ---
 title: Hackathon Lost & Found
-description: 
+description: ''
 published: true
-date: 2023-03-15T22:02:29.181Z
-tags: 
+date: '2023-03-15T22:02:29.181Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-15T22:01:19.964Z
+dateCreated: '2023-03-15T22:01:19.964Z'
 ---
 
 # Hackathon Lost & Found

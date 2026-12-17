@@ -1,11 +1,11 @@
 ---
 title: Draft2119BoilerplateSuggestions
-description: 
+description: ''
 published: true
-date: 2023-02-19T19:59:16.630Z
-tags: 
+date: '2023-02-19T19:59:16.630Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-19T19:59:13.271Z
+dateCreated: '2023-02-19T19:59:13.271Z'
 ---
 
 RFC2119 defines a set of key words that we use for specifying requirements, and begins with this:
@@ -39,3 +39,4 @@ as RFC 2119 key words.
 ---
 
 *The content of this page was last updated on 2013-03-29. It was migrated from the old Trac wiki on 2023-02-17.*
+

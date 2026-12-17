@@ -1,11 +1,12 @@
 ---
 title: Errata for Legacy Documents
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:38:09.106Z
-tags: iesg
+date: '2022-11-29T19:38:09.106Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-09T22:06:32.385Z
+dateCreated: '2022-09-09T22:06:32.385Z'
 ---
 
 #  Areas Assigned to Handle Errata for Legacy RFCs 
@@ -75,3 +76,4 @@ ADs, please "claim" RFCs from the table below that your area is qualified to han
 | TSV | RFC3208  | PGM Reliable Transport Protocol Specification    |             |
 | APP  | RFC3305  | Report from the Joint W3C/IETF URI Planning Inter... |             |
 | INT | RFC3330  | Special-Use IPv4 Addresses   |             |
+

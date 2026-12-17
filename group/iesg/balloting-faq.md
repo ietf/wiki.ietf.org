@@ -1,11 +1,11 @@
 ---
 title: Balloting FAQ
-description: 
+description: ''
 published: true
-date: 2026-04-02T19:40:12.580Z
-tags: 
+date: '2026-04-02T19:46:30.035Z'
+tags: []
 editor: markdown
-dateCreated: 2025-05-29T20:43:30.488Z
+dateCreated: '2025-05-29T20:43:30.488Z'
 ---
 
 # IESG Balloting FAQ
@@ -31,5 +31,6 @@ Per [IESG Ballot Procedures for Documents](https://datatracker.ietf.org/doc/stat
 | Date | Document | Balloting Procedure | 
 |------|----------|---------------------|
 | 2017-11 | [draft-wu-l3sm-rfc8049bis](https://datatracker.ietf.org/doc/draft-wu-l3sm-rfc8049bis/ballot/) | Single DISCUSS |
+
 
 

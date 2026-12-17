@@ -1,11 +1,11 @@
 ---
 title: MibDoctor
-description: 
+description: ''
 published: true
-date: 2023-02-20T18:53:54.629Z
-tags: 
+date: '2023-02-20T18:53:54.629Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T18:53:50.541Z
+dateCreated: '2023-02-20T18:53:50.541Z'
 ---
 
  MIB documents in general need (or so an earlier IESG agreed to) expert review from a MIB Doctor. At the time of writing the OPS AD responsible for the NM side of the house has been functioning as a central contact point for ADs (but also for WG chairs) to request MIB Doctor review for IETF (and other) MIB documents.

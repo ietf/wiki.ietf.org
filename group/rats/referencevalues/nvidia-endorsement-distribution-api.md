@@ -2,10 +2,10 @@
 title: NVIDIA RIM Service
 description: NVIDIA Reference Integrity Manifest (RIM) Service 1.0
 published: true
-date: 2025-05-13T10:49:54.819Z
-tags: rats, reference values, endorsement distribution
+date: '2025-05-13T10:49:56.120Z'
+tags: []
 editor: markdown
-dateCreated: 2025-04-09T09:34:59.945Z
+dateCreated: '2025-04-09T09:34:59.945Z'
 ---
 
 # NVIDIA Reference Integrity Manifest (RIM) Service 1.0
@@ -346,4 +346,5 @@ Therefore, the above would mean "Raw bitstream FW Config: 1.0.0".
   }
 }
 ```
+
 

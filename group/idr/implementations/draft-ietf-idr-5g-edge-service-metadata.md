@@ -2,10 +2,10 @@
 title: Implementation Report for draft-ietf-idr-5g-edge-service-metadata
 description: draft-ietf-idr-5g-edge-service-metadata
 published: true
-date: 2026-05-29T20:32:27.020Z
-tags: 
+date: '2026-05-29T20:32:28.485Z'
+tags: []
 editor: markdown
-dateCreated: 2023-10-20T23:00:41.027Z
+dateCreated: '2023-10-20T23:00:41.027Z'
 ---
 
 ## Implementation Report draft-ietf-idr-5g-edge-service-metadata 

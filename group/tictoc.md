@@ -1,15 +1,15 @@
 ---
 title: TICTOC WG - Timing over IP Connection and Transfer of Clock
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:53:36.085Z
-tags: 
+date: '2026-12-04T01:21:47.058Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-21T22:40:34.397Z
+dateCreated: '2022-12-21T22:40:34.397Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 # Welcome to the IETF TICTOC Wiki 
 This Wiki contains additional information for the IETF TICTOC working group.

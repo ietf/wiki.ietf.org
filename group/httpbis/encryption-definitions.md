@@ -1,11 +1,11 @@
 ---
 title: Encryption definitions
-description: 
+description: ''
 published: true
-date: 2022-12-14T19:28:32.377Z
-tags: 
+date: '2022-12-14T19:28:32.377Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-14T19:28:28.164Z
+dateCreated: '2022-12-14T19:28:28.164Z'
 ---
 
  See:

@@ -1,11 +1,12 @@
 ---
 title: Draft Git Statement (obsolete)
-description: 
+description: ''
 published: true
-date: 2023-02-19T05:51:28.871Z
-tags: iesg
+date: '2023-02-19T05:51:28.871Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-16T22:04:23.086Z
+dateCreated: '2022-09-16T22:04:23.086Z'
 ---
 
 # Draft statement for Git repositories 

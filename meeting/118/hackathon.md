@@ -1,11 +1,12 @@
 ---
 title: IETF 118 Hackathon
-description: 
+description: ''
 published: true
-date: 2024-02-01T17:08:05.441Z
-tags: meeting information
+date: '2026-12-04T01:21:51.767Z'
+tags:
+  - meeting-information
 editor: markdown
-dateCreated: 2023-08-22T14:39:26.771Z
+dateCreated: '2023-08-22T14:39:26.771Z'
 ---
 
 # IETF 118 Hackathon 
@@ -1020,4 +1021,5 @@ project description
 ----
 
 *To edit the wiki, log in using your IETF Datatracker login credentials. If you don't yet have an IETF Datatracker account, you may get one by going [here and requesting a new account](https://datatracker.ietf.org/accounts/create/).*
+
 

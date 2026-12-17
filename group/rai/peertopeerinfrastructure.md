@@ -1,11 +1,11 @@
 ---
 title: PeerToPeerInfrastructure
-description: 
+description: ''
 published: true
-date: 2023-01-21T04:26:07.428Z
-tags: 
+date: '2023-01-21T04:26:07.428Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-21T04:26:03.185Z
+dateCreated: '2023-01-21T04:26:03.185Z'
 ---
 
 Information about the Peer to Peer Infrastructure Workshop.

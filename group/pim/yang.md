@@ -1,11 +1,11 @@
 ---
 title: YANG multicast
-description: 
+description: ''
 published: true
-date: 2022-12-22T20:09:12.475Z
-tags: 
+date: '2022-12-22T20:09:12.475Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-20T21:12:00.053Z
+dateCreated: '2022-12-20T21:12:00.053Z'
 ---
 
 # YANG multicast

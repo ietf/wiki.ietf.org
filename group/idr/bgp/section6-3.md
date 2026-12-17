@@ -1,11 +1,11 @@
 ---
 title: Section 6.3 BGP policy items
-description: 
+description: ''
 published: true
-date: 2023-03-13T07:44:02.839Z
-tags: 
+date: '2023-03-13T07:44:02.839Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T07:43:57.640Z
+dateCreated: '2023-03-13T07:43:57.640Z'
 ---
 
 # Section 6.3 BGP policy items

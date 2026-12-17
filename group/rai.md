@@ -1,15 +1,15 @@
 ---
 title: RAI Area - Real-time Applications and Infrastructure
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:30:37.015Z
-tags: 
+date: '2026-12-04T01:21:43.886Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-21T04:08:28.722Z
+dateCreated: '2023-01-21T04:08:28.722Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Area.
-{.is-danger}
 
 # Real Time Applications and Infastructure Area (RAI) 
 ## Working Groups

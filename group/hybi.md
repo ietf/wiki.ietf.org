@@ -1,15 +1,15 @@
 ---
 title: HYBI WG (Concluded) - BiDirectional or Server-Initiated HTTP
-description: 
+description: ''
 published: true
-date: 2025-08-04T19:06:24.089Z
-tags: 
+date: '2026-12-04T01:21:31.555Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-22T03:35:37.935Z
+dateCreated: '2023-01-22T03:35:37.935Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 # The hybi - Bidirectional or Server-Initiated HTTP - (Active WG) Wiki
 - [FAQ](/group/hybi/FAQ)
 - [ReportFromImplementers](/group/hybi/ReportFromImplementers)

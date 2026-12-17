@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-elc Implementation Report
-description: 
+description: ''
 published: true
-date: 2025-11-07T23:03:05.844Z
-tags: 
+date: '2025-11-07T23:03:07.048Z'
+tags: []
 editor: markdown
-dateCreated: 2025-11-07T23:03:05.844Z
+dateCreated: '2025-11-07T23:03:05.844Z'
 ---
 
 # Implementation Report for draft-ietf-idr-elc-00

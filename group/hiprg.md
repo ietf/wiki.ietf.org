@@ -1,11 +1,12 @@
 ---
 title: HIPRG (Concluded) Host Identity Protocol Research Group
-description: 
+description: ''
 published: true
-date: 2023-03-08T16:57:31.995Z
-tags: irtf
+date: '2023-03-08T16:57:31.995Z'
+tags:
+  - irtf
 editor: markdown
-dateCreated: 2023-03-03T20:09:02.664Z
+dateCreated: '2023-03-03T20:09:02.664Z'
 ---
 
 # Host Identity Protocol Research Group (HIPRG) (Concluded)
@@ -136,4 +137,5 @@ Not all HIP RG drafts will advance to IRSG review; some may migrate to the HIP W
  - HIP for BSD Project: [http://hip4inter.net/]
  - OpenHIP:  [http://www.openhip.org]
  - CuteHIP (Java-based implementation): [http://code.google.com/p/cutehip/]
+
 

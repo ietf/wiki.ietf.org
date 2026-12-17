@@ -2,14 +2,14 @@
 title: E2MD WG (Concluded) - E.164 To Meta- and other Data
 description: Welcome to E2MD (E.164 To Meta- and other Data) Wiki
 published: true
-date: 2025-08-04T18:56:06.911Z
-tags: 
+date: '2026-12-04T01:21:29.696Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-02T16:29:49.278Z
+dateCreated: '2022-12-02T16:29:49.278Z'
 ---
 
+> [!CAUTION]
 > This page is related to a concluded IETF Working Group.
-{.is-danger}
 
 ## Pages in the E2MD Wiki
 

@@ -1,11 +1,11 @@
 ---
 title: RATS WG - Example Class 1 Attester
-description:
+description: ''
 published: true
-date: 2026-07-19T19:00:00.607Z
-tags:
+date: '2026-07-22T06:28:00.622Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-19T19:00:00.607Z
+dateCreated: '2026-07-22T06:27:59.276Z'
 ---
 
 This is part of the [RATS Atomic Composite](atomic-composites) visual language.
@@ -35,3 +35,4 @@ Notes:
 Questions:
 
 1. scope of LAK: the signing key over the collection CMW, or signing key over Target A, or both?
+

@@ -1,11 +1,11 @@
 ---
 title: Pete's scribbling's on Balloting Theory
-description: 
+description: ''
 published: true
-date: 2023-02-20T20:56:56.997Z
-tags: 
+date: '2023-02-20T20:56:56.997Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-20T20:56:52.625Z
+dateCreated: '2023-02-20T20:56:52.625Z'
 ---
 
  A chat with my co-AD about a couple of recent documents got me thinking about our balloting procedure. I think our [Balloting Procedures](http://www.ietf.org/iesg/voting-procedures.html) are right, but I don't think we've really thought deeply about their meaning.

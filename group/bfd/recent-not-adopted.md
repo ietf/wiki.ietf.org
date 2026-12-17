@@ -1,11 +1,11 @@
 ---
 title: BFD WG Recent Not Adopted Related Work
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:35:38.488Z
-tags: 
+date: '2022-11-29T19:35:38.488Z'
+tags: []
 editor: markdown
-dateCreated: 2022-07-23T21:06:23.177Z
+dateCreated: '2022-07-23T21:06:23.177Z'
 ---
 
 # Other documents of Interest

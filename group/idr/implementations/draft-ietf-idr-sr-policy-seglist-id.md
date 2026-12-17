@@ -1,11 +1,11 @@
 ---
 title: Implementation Report for IDR for draft-ietf-idr-sr-policy-seglist-id
-description: Implementations of draft-ietf-idr-sr-policy-seglist-id 
+description: 'Implementations of draft-ietf-idr-sr-policy-seglist-id '
 published: true
-date: 2026-05-10T18:50:13.740Z
-tags: 
+date: '2026-05-10T18:50:15.785Z'
+tags: []
 editor: markdown
-dateCreated: 2026-01-19T21:34:23.177Z
+dateCreated: '2026-01-19T21:34:23.177Z'
 ---
 
 # Implementation Report for draft-ietf-idr-sr-policy-seglist-id 
@@ -28,3 +28,4 @@ All the codepoints use the numbers assigned by the IANA.
 | Segment list ID Validation |    2    |  YES  | YES |          |
 
    
+

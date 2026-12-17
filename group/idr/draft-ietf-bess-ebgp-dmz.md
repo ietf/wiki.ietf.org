@@ -2,10 +2,10 @@
 title: IDR Review of draft-ietf-bess-ebgp-dmz-03
 description: IDR Chair review of draft-ietf-bess-ebgp-dmz-03
 published: true
-date: 2025-03-15T18:48:53.226Z
-tags: 
+date: '2025-03-15T18:48:55.725Z'
+tags: []
 editor: markdown
-dateCreated: 2023-07-27T10:30:55.132Z
+dateCreated: '2023-07-27T10:30:55.132Z'
 ---
 
 # draft-ietf-bess-ebgp-dmz-03 IDR Chair review
@@ -51,3 +51,4 @@ Whether this
 The English text has spelling errors, grammar errors, and portions that need to be clarified.  At this stage, the content needs to be considered before a final check of the text. 
 
 Before requesting a review of the English text, the authors should use the commonly available tools (such as "Grammarly") to check the English text. 
+

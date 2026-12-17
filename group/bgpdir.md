@@ -1,20 +1,20 @@
 ---
 title: BGP Directorate
-description: 
+description: ''
 published: true
-date: 2026-07-08T00:46:53.622Z
-tags: 
+date: '2026-12-04T01:21:27.266Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-10T16:26:26.164Z
+dateCreated: '2025-12-10T16:26:26.164Z'
 ---
 
 # BGP Directorate
 
+> [!NOTE]
 > The BGP Directorate assists the ADs by raising the quality of BGP specifications before they are submitted to the IESG for publication.
-{.is-info}
 
+> [!WARNING]
 > This group is not an IETF Working Group and does not produce documents that are part of the IETF Standards Process.
-{.is-warning}
 
 ## Charter
 

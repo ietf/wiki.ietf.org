@@ -2,10 +2,10 @@
 title: SRv6OPS Chairs
 description: SRv6OPS Chairs
 published: true
-date: 2026-05-21T10:58:09.692Z
-tags: 
+date: '2026-05-21T10:58:11.382Z'
+tags: []
 editor: markdown
-dateCreated: 2024-07-12T14:22:53.552Z
+dateCreated: '2024-07-12T14:22:53.552Z'
 ---
 
 # SRv6OPS Chairs Tracking Page

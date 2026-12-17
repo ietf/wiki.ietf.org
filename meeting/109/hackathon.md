@@ -1,11 +1,11 @@
 ---
 title: IETF 109 Hackathon
-description: 
+description: ''
 published: true
-date: 2023-03-16T17:29:20.376Z
-tags: 
+date: '2023-03-16T17:29:20.376Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-16T17:22:40.140Z
+dateCreated: '2023-03-16T17:22:40.140Z'
 ---
 
 # IETF 109 Hackathon
@@ -505,3 +505,4 @@ Don’t see anything that interests you? Feel free to add your preferred technol
 ----
 
 *To edit the wiki, log in using your IETF datatracker login credentials. If you don't yet have an IETF datatracker account, you may get one by going here [https://datatracker.ietf.org/accounts/create/] and requesting a new account.* 
+

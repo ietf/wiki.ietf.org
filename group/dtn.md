@@ -2,14 +2,14 @@
 title: DTN WG - Delay/Disruption Tolerant Networking
 description: Wiki for dtn wg
 published: true
-date: 2025-08-04T18:22:54.885Z
-tags: 
+date: '2026-12-04T01:21:28.935Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-08T22:51:59.579Z
+dateCreated: '2022-12-08T22:51:59.579Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # IETF DTN Working Group Wiki
 
 [DtnUseCases](/group/dtn/DtnUseCases)

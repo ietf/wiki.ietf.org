@@ -1,15 +1,17 @@
 ---
 title: Groups
-description: A guide to find wikis for working groups, teams, directorates, and other groups.
+description: >-
+  A guide to find wikis for working groups, teams, directorates, and other
+  groups.
 published: true
-date: 2026-07-07T07:23:54.131Z
-tags: 
+date: '2026-12-05T03:49:42.791Z'
+tags: []
 editor: markdown
-dateCreated: 2021-06-16T01:22:07.753Z
+dateCreated: '2021-06-16T01:22:07.753Z'
 ---
 
+> [!WARNING]
 > Please contact support@ietf.org if you would like to create a page for your Working Group or Research Group
-{.is-warning}
 
 **NOTE: Not all groups maintain pages on `wiki.ietf.org`** 
 
@@ -17,15 +19,31 @@ The URLs for wiki pages of specific groups, if they exist, generally follow the 
 
 Wiki pages for any particular group are linked from the "About" tab on their IETF Datatracker page. For example the IESG wiki page is linked from: https://datatracker.ietf.org/group/iesg/about/
 
+> [!NOTE]
 > The links below are provided as assistance to find wiki pages for particular groups but are not intended to be comprehensive.
-{.is-info}
 
 
 # Leadership groups
-- [iesg *Internet Engineering Steering Group*](/group/iesg)
-- [irtf *Internet Research Task Force*](/group/irtf)
-- [iab *Internet Architecture Board*](/group/iab)
-{.links-list}
+
+::block-links-grid
+```yaml
+- title: IAB
+  url: /group/iab
+  description: Internet Architecture Board wiki
+  icon: mdi:rocket-launch-outline
+  color: emerald
+- title: IESG
+  url: /group/iesg
+  description: Internet Engineering Steering Group wiki
+  icon: mdi:ship-wheel
+  color: violet
+- title: IRTF
+  url: /group/irtf
+  description: Internet Research Task Force wiki
+  icon: mdi:flask-outline
+  color: orange
+```
+::
 
 # Working Groups
 The IETF divides its work into a number of Areas, each comprised of Working Groups (WGs) that relate to that Area's focus. A [list of all active working groups](https://datatracker.ietf.org/wg/) can be found on the IETF Datatracker. A [combined list of all concluded groups](https://datatracker.ietf.org/group/concluded/) is also available.
@@ -67,3 +85,4 @@ IETF Directorates, comprised of experienced IETF participants, often serve as ad
 
 ## [IETF Administration LLC](/group/llc/)
 This contains information about projects undertaken by the IETF Administration LLC.
+

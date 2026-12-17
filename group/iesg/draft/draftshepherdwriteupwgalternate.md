@@ -1,11 +1,12 @@
 ---
 title: Draft Shepherd Writeup WG Alternative
-description: 
+description: ''
 published: true
-date: 2023-02-19T08:17:32.197Z
-tags: iesg
+date: '2023-02-19T08:17:32.197Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-20T16:47:48.669Z
+dateCreated: '2022-09-20T16:47:48.669Z'
 ---
 
 # Draft Shepherd Writeup WG Alternative

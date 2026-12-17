@@ -1,11 +1,11 @@
 ---
 title: Proposed Charter
-description: 
+description: ''
 published: true
-date: 2023-02-26T23:37:05.212Z
-tags: 
+date: '2023-02-26T23:37:05.212Z'
+tags: []
 editor: markdown
-dateCreated: 2023-02-26T23:37:00.218Z
+dateCreated: '2023-02-26T23:37:00.218Z'
 ---
 
 # E.164 to MetaData (E2MD)

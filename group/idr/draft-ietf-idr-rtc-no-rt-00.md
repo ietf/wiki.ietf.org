@@ -1,11 +1,11 @@
 ---
 title: Draft IETF IDR RTC NO RT 00
-description: 
+description: ''
 published: true
-date: 2023-02-18T03:29:19.523Z
-tags: 
+date: '2023-02-18T03:29:19.523Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-28T22:17:24.377Z
+dateCreated: '2023-01-28T22:17:24.377Z'
 ---
 
 # Draft-ietf-idr-rtc-no-rt Testimonials 

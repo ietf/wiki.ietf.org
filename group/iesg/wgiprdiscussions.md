@@ -1,11 +1,12 @@
 ---
 title: WG IPR Discussions
-description: 
+description: ''
 published: true
-date: 2022-11-29T19:37:23.774Z
-tags: iesg
+date: '2022-11-29T19:37:23.774Z'
+tags:
+  - iesg
 editor: markdown
-dateCreated: 2022-09-07T14:24:10.401Z
+dateCreated: '2022-09-07T14:24:10.401Z'
 ---
 
 # IETF WG IPR Discussions
@@ -26,4 +27,5 @@ There are a few actions that chairs and shepherds can take to help working group
 - Chairs should ensure that the "replaces" field in the datatracker is entered correctly when adopting a draft. Draft adoption often involves a name change, and if the "replaces" information is not correct, the datatracker will not show IPR disclosures from pre-adoption versions of a draft, and fail to reference disclosures in IETF Last Call announcements.
 
 - The proto write up templates ask internet-draft shepherds to summarize disclosure-related working group discussions. Thorough answers will help avoid long discussion, delays, and other late surprises during IETF Last Call and the IESG evaluation process.
+
 

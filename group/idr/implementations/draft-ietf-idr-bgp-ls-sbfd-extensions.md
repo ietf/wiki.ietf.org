@@ -1,11 +1,11 @@
 ---
 title: draft-ietf-idr-bgp-ls-sbfd-extensions implementations
-description: 
+description: ''
 published: true
-date: 2023-03-13T06:49:21.888Z
-tags: 
+date: '2023-03-13T06:49:21.888Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-13T06:49:16.999Z
+dateCreated: '2023-03-13T06:49:16.999Z'
 ---
 
 The following lists current implementation supported, and in some cases the initial version which includes the support.

@@ -1,15 +1,15 @@
 ---
 title: CORE WG - Constrained RESTful Environments Wiki
-description: 
+description: ''
 published: true
-date: 2025-08-04T18:20:59.637Z
-tags: 
+date: '2026-12-04T01:21:27.652Z'
+tags: []
 editor: markdown
-dateCreated: 2023-01-24T00:20:32.189Z
+dateCreated: '2023-01-24T00:20:32.189Z'
 ---
 
+> [!TIP]
 > This page is related to an active IETF Working Group.
-{.is-success}
 # CoRE WG Wiki
 The Constrained RESTful Environments (CoRE) WG was created out of the 6LowApp activity (see [concluded 6lowapp WG](https://datatracker.ietf.org/wg/6lowapp/about/) for historical information).
 
@@ -71,4 +71,5 @@ The CoRE protocols have been tested in more formal "plugtest" events organized b
 The first of these plugtests took place collocated with IETF83 in Paris, March 2012. A second plugtest took place near the ETSI premises on Nov 28–30, 2012. The third CoAP plugtest tested the final, approved version of CoAP and included DTLS and OMA LWM2M tests, taking place in Las Vegas on November 19–22, 2013. A quick summary of the results is [here](http://www.ietf.org/mail-archive/web/core/current/msg05117.html). The fourth CoAP plugtest, taking place in London March 2014, tested the base specification in conjunction with the final updates to Observe. A quick summary of the results is [here](https://www.ietf.org/mail-archive/web/core/current/msg05340.html).
 
 ---
+
 

@@ -1,11 +1,11 @@
 ---
 title: Team Schedule
-description: 
+description: ''
 published: true
-date: 2023-03-16T17:28:52.373Z
-tags: 
+date: '2023-03-16T17:28:52.373Z'
+tags: []
 editor: markdown
-dateCreated: 2023-03-16T17:28:47.407Z
+dateCreated: '2023-03-16T17:28:47.407Z'
 ---
 
 
@@ -30,4 +30,5 @@ Please fill out the table below to inform others how and when to collaborate wit
 |  LPWAN                                              |  5:00-7:00 UTC Tuesday, 8:00-11:00 UTC Wedn, then TBD                  |  Gather.town, at or near table D, https://github.com/openschc                                                                                                   |
 |  YANG Mediator Framework                            |  Thursday, 6:00am-10:00am UTC                                          |  gather.town table C; Zoom passcode 123242,https://welink-meeting.zoom.us/j/385582485; https://github.com/icanlab/mediator                                      |
 |  TEEP                                               |  10:00am-17:00pm JST  Nov. 11. Friday                                  |  table C  https://github.com/ietf-teep/                                                                                                                         |{.dense}
+
 

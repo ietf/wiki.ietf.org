@@ -1,15 +1,15 @@
 ---
-title: GAIA RG - Global Access to the Internet for All Research Group 
+title: GAIA RG - Global Access to the Internet for All Research Group
 description: Wiki for GAIA RG
 published: true
-date: 2026-01-01T06:45:15.822Z
-tags: 
+date: '2026-12-04T01:21:30.448Z'
+tags: []
 editor: markdown
-dateCreated: 2022-12-09T00:41:11.971Z
+dateCreated: '2022-12-09T00:41:11.971Z'
 ---
 
+> [!TIP]
 > This page is related to an active IRTF Research Group.
-{.is-success}
 # Global Access to the Internet for All Research Group GAIA
 ## Internet Research Task Force (IRTF) Charter
 

@@ -1,11 +1,11 @@
 ---
 title: What does the IRTF Chair do?
-description: 
+description: ''
 published: true
-date: 2024-04-17T16:14:35.580Z
-tags: 
+date: '2024-04-17T16:14:38.478Z'
+tags: []
 editor: markdown
-dateCreated: 2024-04-17T15:47:42.029Z
+dateCreated: '2024-04-17T15:47:42.029Z'
 ---
 
 # What does the IRTF Chair do?
@@ -165,3 +165,4 @@ This page is intended to be descriptive, not normative.
 
 ## Handle code of conduct violations, harassment, etc.
 * Liaise with Ombudsteam, Legal, IETF LLC, Secretariat, IRSG, and IESG as needed
+

@@ -1,11 +1,11 @@
 ---
 title: Team Schedule
-description: 
+description: ''
 published: true
-date: 2026-01-06T15:11:27.868Z
-tags: 
+date: '2026-01-06T15:11:29.070Z'
+tags: []
 editor: markdown
-dateCreated: 2026-01-06T15:11:27.868Z
+dateCreated: '2026-01-06T15:11:27.868Z'
 ---
 
 # Team Schedule

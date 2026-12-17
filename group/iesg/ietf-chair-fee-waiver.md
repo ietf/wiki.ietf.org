@@ -1,11 +1,11 @@
 ---
 title: IETF Chair Fee Waiver Program
-description: 
+description: ''
 published: true
-date: 2026-05-29T20:25:07.889Z
-tags: 
+date: '2026-10-06T21:02:16.216Z'
+tags: []
 editor: markdown
-dateCreated: 2024-10-01T15:00:42.201Z
+dateCreated: '2024-10-01T15:00:42.201Z'
 ---
 
 # Background
@@ -29,10 +29,13 @@ Due to its limited scope, this fee waiver is not intended to support:
 * Capacity building and onboarding of new IETF participants  
 * The same individual in recurring instances given similar circumstances
 
-Note: this fee waiver is program is distict from the [IRTF Diversity Travel Grant](https://www.irtf.org/travelgrants/).
+Fee waivers will not be granted to individuals appointed into roles by the NomCom.
+
+Note: this fee waiver is program is distinct from the [IRTF Diversity Travel Grant](https://www.irtf.org/travelgrants/).
 
 # Submitting a Request
 
 Requests for waiver can be submitted as soon as the registration opens for a given plenary meeting by sending an email to support@ietf.org. When requesting a fee waiver, please explain why you need a fee waiver, in which WGs/BOFs you will be active, what contribution you will make to the group(s), and which meeting you are requesting a fee waiver for.  If you have a datatracker profile, please provide a link (e.g., https://datatracker.ietf.org/person/Roman%20Danyliw)
 
 Notice of award will come no later than 30 days from the start of the meeting.  
+

@@ -2,10 +2,10 @@
 title: AMD Key Distribution Service (KDS)
 description: Analysis of the KDS API and interaction model
 published: true
-date: 2026-01-27T18:23:10.263Z
-tags: 
+date: '2026-01-27T18:23:11.950Z'
+tags: []
 editor: markdown
-dateCreated: 2025-04-09T12:32:10.027Z
+dateCreated: '2025-04-09T12:32:10.027Z'
 ---
 
 # AMD Key Distribution Service (KDS)
@@ -157,4 +157,5 @@ Certificate:
         45:81:32:59:2f:4b:bf:6e:f8:ee:7d:3c:79:51:d1:63:10:99:
         3f:ca:9e:4a:ab:d7:03:0f
 ```
+
 
