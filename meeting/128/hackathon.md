@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-05T07:38:28.354Z'
+date: '2026-12-18T21:06:37.246Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
@@ -187,6 +187,33 @@ All Hackathon participants are free to work on any code. The rules regarding tha
 For inspiration and examples of previous Hackathon projects see the [previous Hackathon page](/meeting/125/hackathon#projects-included-in-hackathon).
 
 ----
+
+### AER-1 execution receipt interop *
+
+- **Champions**
+
+Brennan Zambo, <brennanzambo@zambo.dev> (participating remotely)
+
+- **Project Info**
+
+AER-1 (draft-zambo-aer1-26) defines an execution receipt for AI agent work: a small JSON record whose saved result anyone can verify cold, because sha256(canonical bytes) == output_hash, with a metadata binding and an input commitment so a receipt cannot be quietly re-pointed at different work. The draft's revision series is closed at -26; the interop question is no longer what the format says, it is whether independent code agrees with it. That is what this project tests, in the open, against the published corpus.
+
+Corpus: https://zambo.dev/aer1/corpus.json — 144 vectors, 147 checks, served kit 1.6.2, evaluated-set digest sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d. Scores pin to the digest, never to a bare count.
+
+What gets built and tested over the weekend:
+
+1. Fresh independent verifiers, written from the draft text alone, run against the full corpus. Target: every vector's expected verdict reproduced, disagreements published with the exact vector and the exact reading that produced them.
+2. A live cross-implementation matrix in the style of the QUIC interop runner: each participating implementation verifies receipts produced by the others (including receipts emitted live by agent frameworks through the aer1-langchain middleware), and the pass/fail matrix is published at the results session.
+3. Anchor checks exercised end to end: receipts carrying nostr, ots, witness, scitt, and rfc3161 anchors are exchanged and evaluated under the draft's Section 6 rule that an anchor outcome never changes the commitment verdict.
+4. Neighbour-format mapping: field-by-field comparison against the WIMSE AIMS draft and SCITT receipts (RFC 9943/9942), written up as a short mapping note for the relevant lists.
+
+State of play coming in: 50+ independent implementers are on the public record; a nightly public board (TSUNAGI) ran 120 runs of 40 implementations on 2026-12-18 with every run reproducing every expected answer; named independent runs include a 143/143 verifier score against the reinforced corpus and a full-corpus CONFORMANCE OK at 144 vectors / 147 checks with a matching digest. The hackathon project exists to put those numbers under fresh, adversarial, in-person-and-remote load, not to repeat them.
+
+Bring: a laptop and any language you like. No prior AER-1 knowledge needed; the corpus is self-checking and the first milestone (run the kit, reproduce the digest) takes minutes. Your implementation stays in your repo, any license.
+
+Spec: https://datatracker.ietf.org/doc/draft-zambo-aer1/
+Kit and vectors: https://zambo.dev/aer1/corpus/v1.6.2/
+Questions: IETF Hackathon Zulip #hackathon or <brennanzambo@zambo.dev>.
 
 ### MLP Level 0 wire codec *
 - **Champions**
