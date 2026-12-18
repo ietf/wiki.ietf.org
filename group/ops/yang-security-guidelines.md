@@ -2,7 +2,7 @@
 title: YANG module security considerations
 description: ''
 published: true
-date: '2026-12-16T08:54:03.898Z'
+date: '2026-12-18T10:06:30.021Z'
 tags: []
 editor: markdown
 dateCreated: '2022-12-20T00:44:50.512Z'
@@ -44,7 +44,7 @@ The test is meant to guide authors and reviewers, not to settle every case. If a
 
 This section is modeled after the template described in Section 3.7.1 of [RFC9907].
 
-The "[module-name]" YANG module defines a data model that is designed to be accessed via YANG-based management protocols, such as the Network Configuration Protocol (NETCONF) [RFC6241] and RESTCONF [RFC8040]. These YANG-based management protocols (1) have to use a secure transport layer (e.g., SSH [RFC4253], TLS [RFC9846], and QUIC [RFC9000]) and (2) have to use mutual authentication (e.g., for SSH, the SSH Authentication Protocol [RFC4252]).
+The "[module-name]" YANG module defines a data model that is designed to be accessed via YANG-based management protocols, such as the Network Configuration Protocol (NETCONF) [RFC6241] and RESTCONF [RFC8040]. These YANG-based management protocols (1) have to use a secure transport layer (e.g., Secure Shell (SSH) [RFC4253], TLS [RFC9846], and QUIC [RFC9000]) and (2) have to use mutual authentication (e.g., for SSH, the SSH Authentication Protocol [RFC4252]).
 
 The Network Configuration Access Control Model (NACM) [RFC8341] provides the means to restrict access for particular NETCONF or RESTCONF users to a preconfigured subset of all available NETCONF or RESTCONF protocol operations and content.
 
