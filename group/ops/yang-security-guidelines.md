@@ -2,7 +2,7 @@
 title: YANG module security considerations
 description: ''
 published: true
-date: '2026-12-18T10:06:30.021Z'
+date: '2026-12-18T10:09:11.284Z'
 tags: []
 editor: markdown
 dateCreated: '2022-12-20T00:44:50.512Z'
@@ -124,6 +124,8 @@ Modules that use the groupings that are defined in this document should identify
   * Updated reference to RFC 8446 to RFC 9846 (published July 2026) [SG: 2026-08-27]
   * Corrected SSH transport reference (RFC4252 → RFC4253) and cited RFC4252 for mutual authentication [MJ:2026-10-16]
   * Added "Particularly sensitive nodes" guidance, after NETMOD discussion (closed 2026-12-14); under SAAG review until 2027-01-11 [MJ:2026-12-16]
+  * Nit: reverted a change that removed expanded SSH [Med:2026-12-18] 
+  
   
   
 
