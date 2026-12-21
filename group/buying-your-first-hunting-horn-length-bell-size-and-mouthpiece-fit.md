@@ -2,7 +2,7 @@
 title: 'Buying Your First Hunting Horn: Length, Bell Size and Mouthpiece Fit'
 description: ''
 published: true
-date: '2026-12-21T16:47:47.529Z'
+date: '2026-12-21T16:48:16.990Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-21T16:47:47.529Z'
