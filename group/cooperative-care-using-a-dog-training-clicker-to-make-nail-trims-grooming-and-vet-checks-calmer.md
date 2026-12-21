@@ -4,7 +4,7 @@ title: >-
   and Vet Checks Calmer
 description: ''
 published: true
-date: '2026-12-21T16:47:04.545Z'
+date: '2026-12-21T16:52:59.172Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-21T16:46:53.142Z'
@@ -57,7 +57,7 @@ dateCreated: '2026-12-21T16:46:53.142Z'
 <p>Why would a dog ever offer the position again if leaving it changed nothing? The start button only builds trust if it genuinely works. Expect some dogs to test it early on, popping their chin up repeatedly just to check. Let them. Each time the pause is honoured, your dog learns that the choice is real, and dogs who feel in control tend to stay in position far longer than those who feel trapped. Research supports this: a 2026 paper on operant training in dogs concluded that perceived control through choice appears to reduce stress responses during training.</p>
 <p>When your dog settles back into position, resume at an easier step than the one that prompted the break. With a reliable start button in place, you have the foundation for the task-by-task plans that follow, beginning with the most dreaded job of all: the nail trim.</p>
 <h2>One Rung at a Time: Clicker Ladders for Nail Trims, Brushing and Mock Vet Checks</h2>
-<p>The sound itself is why a dog training clicker earns its keep here: its sharp, distinctive note never blends with the snip of clippers, the rasp of a brush or the hum of a dryer, so your dog never mistakes a tool noise for its reward signal. Naval crews rely on the same principle, which is why <a target="_blank" rel="noopener noreferrer">piping the side with a boatswain's call</a> still cuts cleanly through wind and harbour noise as a visitor boards a warship.</p>
+<p>The sound itself is why a dog training clicker earns its keep here: its sharp, distinctive note never blends with the snip of clippers, the rasp of a brush or the hum of a dryer, so your dog never mistakes a tool noise for its reward signal. Naval crews rely on the same principle, which is why <a href="https://wiki.ietf.org/group/piping-the-side-how-the-boatswain-s-call-honours-dignitaries-boarding-a-warship" target="_blank" rel="noopener noreferrer">piping the side with a boatswain's call</a> still cuts cleanly through wind and harbour noise as a visitor boards a warship.</p>
 <h3>The Nail Trim Ladder</h3>
 <p>Nail care is worth getting right. Overgrown nails have been reported as the fourth most frequently diagnosed disorder in dogs under primary veterinary care in the UK, and a VetCompass study of more than 2.25 million dogs found that 5.64% had their nails clipped at the practice during 2019. Many of those visits could become a home job with a little groundwork.</p>
 <p>Work through these rungs in order, starting with whichever paw your comfort map marked as most relaxed:</p>
