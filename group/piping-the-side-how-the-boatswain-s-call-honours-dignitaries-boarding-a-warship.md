@@ -4,7 +4,7 @@ title: >-
   Warship
 description: ''
 published: true
-date: '2026-12-21T16:49:11.674Z'
+date: '2026-12-21T16:54:48.423Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-21T16:49:03.236Z'
@@ -22,7 +22,7 @@ dateCreated: '2026-12-21T16:49:03.236Z'
 <p>The solution was simple. Sailors rigged a boatswain's chair, a plank seat slung in rope, from a tackle at the main yardarm. They swung it out over the side, the visitor sat down, and the crew hauled them bodily aboard. No scrambling, no soaking, and no loss of dignity in front of the ship's company.</p>
 <h3>One Clear Signal for a Team of Human Winches</h3>
 <p>Hoisting someone safely depended on teamwork. The sailors hauling on the line were often stationed on deck, out of sight of the boat below, so they could not judge the lift by eye. If they pulled out of time, the chair would jerk, spin or drop suddenly. That was hardly the welcome an admiral expected.</p>
-<p>One sharp, high note carried clearly over wind and water, rather as the bright note of a <a target="_blank" rel="noopener noreferrer">well-chosen hunting horn</a> carries across open moorland, and every hand on the line knew exactly what it meant.</p>
+<p>One sharp, high note carried clearly over wind and water, rather as the bright note of a <a href="https://wiki.ietf.org/group/buying-your-first-hunting-horn-length-bell-size-and-mouthpiece-fit" target="_blank" rel="noopener noreferrer">well-chosen hunting horn</a> carries across open moorland, and every hand on the line knew exactly what it meant.</p>
 <h3>When Necessity Turned Into Courtesy</h3>
 <p>The exact date of the change is hard to pin down, and much of the story comes from naval tradition rather than written regulation. The general pattern is clear, though. As accommodation ladders became standard and more ships berthed alongside jetties, hoisting visitors aboard in a chair became rare.</p>
 <p>The piping, however, continued. The people who had been hoisted were almost always captains and admirals, the very people a ship's company most wanted to impress. Over time, crews linked the sound with rank instead of rope. Ships carried on piping senior visitors aboard even when they walked up a perfectly sound ladder. A note that once meant "haul away" now announced that someone of consequence was arriving.</p>
@@ -34,7 +34,7 @@ dateCreated: '2026-12-21T16:49:03.236Z'
 <p>Producing those notes depends more on the hand than the mouth. A piper cradles the buoy in the palm and blows steadily into the gun. With the fingers open, the boatswain's call gives its low note. Curling them closed over the hole in the buoy changes the airflow and lifts the pitch. The call's signature pitch typically falls between about 2,000 and 4,000 Hz, the range to which human hearing is most sensitive, which is why it stands out so clearly against background noise. Opening and closing the hand smoothly, rather than snapping it shut, creates the gliding rise and fall that makes the "Side" sound polished instead of strangled. Breath control matters just as much, because every sailor within earshot will notice a wavering high note.</p>
 <h3>Timing Measured in Footsteps</h3>
 <p>The pipe follows the visitor's movements, not the clock. On arrival, piping begins as the visitor's head draws level with the deck and ends as they step aboard. On departure, the sequence runs in reverse: the call starts as they leave the deck and finishes as their head drops out of sight down the ladder.</p>
-<p>Getting it right means watching the visitor, not the instrument, a principle familiar to anyone who has used a <a target="_blank" rel="noopener noreferrer">dog training clicker</a> to mark a fleeting moment of calm at exactly the right instant.</p>
+<p>Getting it right means watching the visitor, not the instrument, a principle familiar to anyone who has used a <a href="https://wiki.ietf.org/group/cooperative-care-using-a-dog-training-clicker-to-make-nail-trims-grooming-and-vet-checks-calmer" target="_blank" rel="noopener noreferrer">dog training clicker</a> to mark a fleeting moment of calm at exactly the right instant.</p>
 <h3>Who Stands Where</h3>
 <p>Behind those few seconds sits a small, well-drilled team.</p>
 <ul>
@@ -71,7 +71,7 @@ dateCreated: '2026-12-21T16:49:03.236Z'
 <h2>One Call, Many Fleets: How Navies Around the World Have Adapted the "Side"</h2>
 <p>Wherever the Royal Navy sailed, its customs went with it. Piping the side spread through the fleets that grew from British roots and to navies that simply admired the tradition. Each kept the core of the honour and adjusted the details to suit its own character. Comparing them shows how one small custom can sound almost identical across the world yet mean slightly different things.</p>
 <h3>The American Approach: Bells, Broadcasts and a Sliding Scale</h3>
-<p>Where the Royal Navy keeps its welcome deliberately simple, American practice adds several layers, much as North American railways favoured full chords while British trains settled on <a target="_blank" rel="noopener noreferrer">a simple two-tone horn</a>.</p>
+<p>Where the Royal Navy keeps its welcome deliberately simple, American practice adds several layers, much as North American railways favoured full chords while British trains settled on <a href="https://wiki.ietf.org/group/train-whistle-vs-train-horn-resonant-chamber-against-vibrating-diaphragm" target="_blank" rel="noopener noreferrer">a simple two-tone horn</a>.</p>
 <ul>
 <li>Side boys are scaled to rank. Officers below the grade of commander receive two, commanders and captains four, rear admirals (both lower and upper half) six, and vice admirals and above eight.</li>
 <li>The ship's bell is struck in pairs, matching the number of side boys, so anyone below decks can judge a visitor's seniority by ear.</li>
