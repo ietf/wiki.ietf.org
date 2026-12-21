@@ -2,7 +2,7 @@
 title: 'Buying Your First Hunting Horn: Length, Bell Size and Mouthpiece Fit'
 description: ''
 published: true
-date: '2026-12-21T16:48:16.990Z'
+date: '2026-12-21T16:53:53.363Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-21T16:47:47.529Z'
@@ -50,7 +50,7 @@ dateCreated: '2026-12-21T16:47:47.529Z'
 <p>None of this is dramatic on an English straight horn, where bells are small compared with brass band instruments. Most English hunting horns have bells only about 1&frac12; to 2&frac14; inches across. Even so, if you compare hunting horns with different bell profiles side by side, the difference is usually clear. One sounds like a call; the other sounds closer to a song.</p>
 <p>How do you judge flare from a photograph? Look at where the tube begins to widen. A bell that opens suddenly in the last inch or so behaves differently from one that widens gradually over a longer stretch, even if both end at a similar diameter. If a listing gives only the rim measurement, ask the seller for a side-on picture.</p>
 <h3>Matching the Bell to Your Ground</h3>
-<p>It cuts through wind and distance and is still recognisable when it arrives, in much the same way that <a target="_blank" rel="noopener noreferrer">the boatswain's call that honours dignitaries boarding a warship</a> carries over the noise of a busy harbour.</p>
+<p>It cuts through wind and distance and is still recognisable when it arrives, in much the same way that <a href="https://wiki.ietf.org/group/piping-the-side-how-the-boatswain-s-call-honours-dignitaries-boarding-a-warship" target="_blank" rel="noopener noreferrer">the boatswain's call that honours dignitaries boarding a warship</a> carries over the noise of a busy harbour.</p>
 <p>Enclosed country changes things. In woodland, deep lanes and small hedged fields, sound bounces and softens on its own, so a broader tone feels less harsh without losing much reach. The same applies to home practice. A piercing bell played in a spare bedroom will test the patience of everyone else in the house, and possibly the neighbours too. A mellower bell makes regular practice easier to live with.</p>
 <p>If you expect to do a bit of both, a moderate flare is the sensible compromise.</p>
 <h3>The Rim That Protects the Sound</h3>
