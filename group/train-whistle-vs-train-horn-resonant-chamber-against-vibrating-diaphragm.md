@@ -2,7 +2,7 @@
 title: 'Train Whistle vs Train Horn: Resonant Chamber Against Vibrating Diaphragm'
 description: ''
 published: true
-date: '2026-12-21T16:44:17.196Z'
+date: '2026-12-21T16:44:53.189Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-21T16:44:17.196Z'
