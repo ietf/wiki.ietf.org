@@ -2,7 +2,7 @@
 title: 'Train Whistle vs Train Horn: Resonant Chamber Against Vibrating Diaphragm'
 description: ''
 published: true
-date: '2026-12-21T16:44:53.189Z'
+date: '2026-12-21T16:51:59.458Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-21T16:44:17.196Z'
@@ -53,7 +53,7 @@ dateCreated: '2026-12-21T16:44:17.196Z'
 <h3>Round Notes and Raw Edges</h3>
 <p>A large chime whistle has a soft, rounded voice, closer to an organ pipe than a klaxon. Its air column vibrates smoothly, and its sound is dominated by a few strong notes with relatively gentle overtones. Even the shrill single-note whistles common on British engines owe their bite to high pitch, not to any rasp.</p>
 <p>A horn sounds rougher for a mechanical reason. Its diaphragm slams the air passage open and shut, chopping the flow into abrupt pulses rather than smooth waves. Sharp pulses are packed with upper harmonics, and those give the horn its brassy, slightly snarling edge.</p>
-<p>That roughness earns its keep. Human hearing is most sensitive in the range of a few thousand hertz, which is exactly where those harmonics sit. A horn therefore cuts through engine rumble, wind and road traffic that would blur a mellower tone, much as the <a target="_blank" rel="noopener noreferrer">boatswain's call piped when senior officers board a warship</a> pierces the din of a busy harbour.</p>
+<p>That roughness earns its keep. Human hearing is most sensitive in the range of a few thousand hertz, which is exactly where those harmonics sit. A horn therefore cuts through engine rumble, wind and road traffic that would blur a mellower tone, much as the <a href="https://wiki.ietf.org/group/piping-the-side-how-the-boatswain-s-call-honours-dignitaries-boarding-a-warship" target="_blank" rel="noopener noreferrer">boatswain's call piped when senior officers board a warship</a> pierces the din of a busy harbour.</p>
 <h3>A Beam Against a Bloom</h3>
 <p>Direction matters as much as tone. A horn's flared trumpet behaves rather like a torch, throwing most of its energy forwards in a beam, especially at higher frequencies. Mounted facing along the track, it sends its loudest sound ahead of the train, where people most need warning, and much less to the sides and rear.</p>
 <p>A whistle has no trumpet. Its sound escapes from the ring-shaped mouth around the lip and spreads roughly evenly in every direction, like ripples from a stone dropped in a pond. Stand beside the track, behind the engine or on a hillside half a mile away, and you hear much the same voice.</p>
