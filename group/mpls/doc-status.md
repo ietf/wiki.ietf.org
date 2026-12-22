@@ -2,7 +2,7 @@
 title: MPLS WG Document Statuses
 description: Shows the queues for document processing
 published: true
-date: '2026-12-22T15:52:20.302Z'
+date: '2026-12-22T15:54:09.525Z'
 tags: []
 editor: markdown
 dateCreated: '2023-11-20T17:40:21.250Z'
@@ -65,7 +65,7 @@ This is generally a FIFO queue, but special cases may arise and the chairs may i
 
 | Draft | Date Started | Date Ends | IPR Poll complete? | Shepherd | Notes |
 |---|---|---|---|---|---|
-| draft-ietf-mpls-stamp | 2026-11-24 | 2026-12-08 | No explicit poll | Tony | |
+
 
 ## Working Group Last Call Completed Pending Action
 
@@ -73,7 +73,7 @@ Working group last calls may succeed or fail. In the case of failure, the docume
 
 | Date | Draft | Action Needed | Shepherd |
 | --- | --- | --- | --- |
-
+| draft-ietf-mpls-stamp | 2026-11-24 | 2026-12-08 | Document revision and request new WGLC | Tony | |
 ## Post Working Group Last Call
 
 Refer to https://datatracker.ietf.org/wg/mpls/documents/ for all MPLS working group documents.
