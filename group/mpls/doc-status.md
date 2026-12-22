@@ -2,7 +2,7 @@
 title: MPLS WG Document Statuses
 description: Shows the queues for document processing
 published: true
-date: '2026-12-05T15:05:56.975Z'
+date: '2026-12-22T15:52:20.302Z'
 tags: []
 editor: markdown
 dateCreated: '2023-11-20T17:40:21.250Z'
@@ -17,7 +17,7 @@ The authors have indicated to the chairs that they consider these documents read
 
 | Date | Draft | Remarks | Shepherd  |
 | --- | --- | --- | --- |
-| 2026-12-03 | draft-halmir-mpls-ecn | | TBD|
+
 
 ## Queued for WG Adoption Poll
 
@@ -32,7 +32,7 @@ This is generally a FIFO queue, but special cases may arise and the chairs may i
 
 | Draft | Adoption Poll end date | Remarks | Responsible Chair |
 | --- | --- | --- | --- |
-
+| 2026-12-03 | draft-halmir-mpls-ecn | | Tony|
 ## Adoption Poll Complete But Pending Author Action
 
 Adoption polls may succeed or fail. In the case of failure, the document moves back to being just another individual I-D. In case of success, the chairs may instruct the authors to re-post the draft as a working group document before addressing the comments received from the working group, but sometimes adoption will be dependent on the authors making specific changes to the document. This state captures such documents.
