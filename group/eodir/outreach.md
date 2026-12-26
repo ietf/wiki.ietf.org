@@ -1,8 +1,8 @@
 ---
 title: Outreach
-description: 'Various IETF Outreach activities '
+description: Various IETF Outreach activities
 published: true
-date: '2026-12-02T17:51:09.975Z'
+date: '2026-12-26T11:21:30.194Z'
 tags: []
 editor: markdown
 dateCreated: '2023-02-19T10:40:12.870Z'
@@ -50,7 +50,6 @@ This table collects future events where the IETF outreach activities are planned
 
 |When|Event|Target Audience|Participation|Volunteers|Remarks|
 |---|---|---|---|---|---|
-|Dec 2026|[IGF 2026](https://igf2026.intgovforum.org/)|IG|supporter|Roman, Dirk, Dhruv, Yaroslav, Suresh, Alvaro, Warren|-|
 |March 2027|[APRICOT 2027](https://2027.apricot.net/)|Operators|Knowledge sharing |Dhruv, Jen||
 |May 2027|[RIPE94](https://www.ripe.net/meetings/calendar/ripe-94/)|Operators|Participants|Jen|Potentially collocating interims for 1-2 WGs on Monday. v6ops/6man (+ smth else?)|
 |June 2027|[NANOG100]()|Operators|Participants|Yingzhen|-|
@@ -61,6 +60,7 @@ This table collects the various IETF outreach activities done by individuals to 
 
 |When|Event|Target Audience|Participation|By|Remarks|
 |---|---|---|---|---|---|
+|Dec 2026|[IGF2026](https://web.intgovforum.org/igf2026-schedule/)|IG|Supporter|Roman, Dhruv, Yaroslav, Alvaro, Warren|[Blog-TBD]()|
 |Dec 2026|[Infoblox Insights](https://info.infoblox.com/IETF-Standards-Webinar-20261201.html)|Anyone influenced by Internet standards|all levels|Adrian Farrel|Overview of technical Standards Development Organisations (SDOs) and the work they do to support the security of the Internet. [Slides](http://www.olddog.co.uk/IETFoverview.pdf)|
 |Nov 2026|[AfIGF](https://igf.africa/africa-igf-2026/2026-schedule/)|Internet Governance|all levels|Roman|Africa at the Standards Table: Why Participation in the IETF Matters panel (organized by ISOC+IETF); Strengthening Internet Governance for Africa's Digital Future (organized by the AUC); Digital Emblems (DIEM WG) pitch (organized by the ICRC)|
 |Oct 2026|[RIPE93](https://ripe93.ripe.net/)|Operators|Participants |Jen Linkova, Suresh, Yaroslav, Èric V| [IPv6](https://ripe93.ripe.net/programme/meeting-plan/sessions/152/9R9WYW/)<br>[BoF](https://ripe93.ripe.net/programme/meeting-plan/sessions/127/)<br> [LT](https://ripe93.ripe.net/programme/meeting-plan/sessions/167/KREQC9/) |
