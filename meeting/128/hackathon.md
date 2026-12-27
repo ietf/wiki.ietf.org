@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-18T21:06:37.246Z'
+date: '2026-12-27T13:21:30.049Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
@@ -46,11 +46,11 @@ Keep up to date by subscribing to the [IETF Hackathon email list](https://www.ie
 
 The IETF Hackathon is free to attend and is open to everyone. It is a collaborative event, not a competition. Any competition is friendly and in the spirit of advancing the pace and relevance of new and evolving internet standards.
 
-## Agenda 
+# Agenda 
 ***Subject to Change***
 Hackathon *(all times are in Malaysia time GMT+8)*
 
-### Saturday, 06 March 
+## Saturday, 06 March 
 
 * **09:30** : Room open for setup by project champions
 * **10:00** : Room open for all - coffee & soft drinks provided
@@ -62,7 +62,7 @@ Hackathon *(all times are in Malaysia time GMT+8)*
 * **20:30** : Room closes 
 {.grid-list}
 
-### Sunday, 07 March
+## Sunday, 07 March
 
 * **09:30** : Room opens - coffee & soft drinks provided
 * **12:30** : Lunch Break (Lunch not provided)
@@ -74,13 +74,13 @@ Hackathon *(all times are in Malaysia time GMT+8)*
 
 Related activities before and after the Hackathon weekend
 
-## Hackdemo Happy Hour
+# Hackdemo Happy Hour
   * Share your Hackathon project with the IETF community
   * Monday, 08 March, Time: TBD, Room: **TBD**
   * View the [schedule](hackdemo) or reserve space for your team/project
     * Reservations for space must be made by 13:00, Monday 08 March
 
-## Shared Workspace
+# Shared Workspace
   * Space for groups to gather and collaborate on running code 
   * Monday - Friday, 08-12 March, Room: **TBD** 
   * View the [schedule](codelounge) or reserve space for your team/project
@@ -98,7 +98,7 @@ If you received the email but the link to create an account has expired, please 
 3. Enter the email address that you registered with for the Hackathon
 4. Follow the instructions in the email you receive
 
-## Presentation and Meeting Materials
+# Presentation and Meeting Materials
 
 * You can share the code you're working on through the [IETF Hackathon GitHub](https://github.com/ietf-hackathon), or via the links provided in the project descriptions below.
     * Request to be added to IETF GitHub organization by sending your GitHub ID to (hackathon-chairs@ietf.org).
@@ -107,8 +107,8 @@ If you received the email but the link to create an account has expired, please 
 * The Hackathon Results presentations from Sunday, 14:00-16:00, are available on Datatracker:
     * https://datatracker.ietf.org/meeting/127/session/hackathon#autoid-16
 
-## Participant Preparation and Prerequisites
-### Project Teams and Champions
+# Participant Preparation and Prerequisites
+## Project Teams and Champions
    * Champions are the leads for individual projects in the Hackathon
    * Champions are individuals familiar with a given technology who volunteer to help get others get up and running with that technology
    * Before the Hackathon, champions should:
@@ -120,35 +120,35 @@ If you received the email but the link to create an account has expired, please 
       * Hack on things themselves in their copious free time
    * Additional projects are welcome at any time. For any questions, contact the chairs at (hackathon-chairs@ietf.org)
    
-### Choosing a Project
+## Choosing a Project
    * Champions post and lead projects 
    * Details on each project and links to additional information for each project are in the list of [Projects included in Hackathon](#projects-included-in-hackathon) 
    * How and when teams meet during the week is up to them and can be found in the [Team Schedule](teamschedule).
    * Familiarity with technology area(s) in which you plan to participate will certainly help
    * It is perfectly fine, even encouraged, to work on multiple projects 
    
-### Lost & Found
+## Lost & Found
    *  Participants looking for a team and champions wanting help on their projects are encouraged to visit the [Lost & Found](lost-found).
    
-### Development Environment
+## Development Environment
    * Bring a laptop on which you are comfortable developing software
    * Some projects may require installing additional software or make use of VMs or containers
    * Installing and becoming familiar with !VirtualBox, Vagrant, Docker or something similar may be helpful
    * Specific coding languages are called out by some projects (e.g. Python, Go, Java, C++), but this is heavily dependent on the project(s) you choose
 
-### Sharing Code
+## Sharing Code
    * Git/GitHub is commonly used for open source projects. Familiarizing yourself with it is recommended.
    * An online tutorial is available here: [Git Tutorial](https://git-scm.com/docs/gittutorial)
    * The [IETF Hackathon](https://github.com/IETF-Hackathon) GitHub organisation is used by some of the Hackathon projects to host their repositories.
      * If you would like to have your project/code hosted here, send your GitHub ID and the name of your project via email to (hackathon-chairs@ietf.org)
      
-### Project Presentations
+## Project Presentations
   * All teams have the opportunity to present what they did at the end of the Hackathon.
   * Hackathon project result presentations should be uploaded to Datatracker under the specific session [Hackathon Results Presentations](https://datatracker.ietf.org/meeting/127/session/33500/propose_slides) at 14:00-16:00.
     * To upload your presentation, you must have a Datatracker account and be logged in.
     * DO NOT WAIT until just before the start of the Hackathon project presentations to upload your presentation, as it may be lost in the chaos.
 
-## Network
+# Network
 
 **Access to the IETF network**
 The NOC team has an ongoing experiment that allows you to join the IETF network remotely as well as at an IETF meeting venue. 
@@ -159,10 +159,10 @@ Requests for networking capabilities beyond wireless access to the IETF network 
 All requests are addressed on a best effort basis. Advance notice is appreciated and improves the odds of your request being fulfilled.
 {.links-list}
 
-## Webex sessions for teams
+# Webex sessions for teams
 Champions can request a Webex account they can use to schedule meetings for their team. These are similar to the Webex accounts allocated to working group chairs to be used for virtual interim meetings. An account can be requested by a team champion at any time. Accounts will remain active and available for the duration of the IETF meeting. Request your account [HERE](https://www.ietf.org/forms/wg-webex-account-request/). In the request form, you can use your project name where it asks for "Working Group Name" ("Hackathon Project Name").
 
-## Ongoing Communication
+# Ongoing Communication
 
 In addition to registering for the Hackathon and [subscribing](https://www.ietf.org/mailman/listinfo/hackathon) to the Hackathon list. It is recommended to monitor both the Hackathon wiki and the list as the Hackathon approaches, determine which project(s) are of interest to you, and reach out to the champions of those projects to determine how best to be involved and coordinate with the rest of the team working on each project.
 
@@ -173,13 +173,13 @@ The Hackathon kickoff and the project results presentations can be joined via Me
 * [Zulip stream](https://zulip.ietf.org/#narrow/stream/326-hackathon)
 {.links-list}
 
-## IPR and Code Contribution Guideline
+# IPR and Code Contribution Guideline
 
 All Hackathon participants are free to work on any code. The rules regarding that code are what each open source project and each participant's organization says they are. The code itself is not an IETF Contribution. However, discussions, presentations, demos, etc., during the Hackathon are IETF Contributions (similar to Contributions made in working group meetings). Thus, the usual IETF policies apply to these Contributions, including copyright, license, and IPR disclosure rules.
 
 ---
 
-## Projects Included in Hackathon
+# Projects Included in Hackathon
 <!-- Use #projects-included-in-hackathon in your links to go directly this section! -->
 
 *Note, all projects are open to everyone. However, some champions have identified their projects as being particularly good for those who are new to the IETF or new to the Hackathon. These projects are marked with a star, i.e. `*`. If you are championing a project that is great for newcomers, please add a `*` at the end of your project name.*
@@ -188,7 +188,7 @@ For inspiration and examples of previous Hackathon projects see the [previous Ha
 
 ----
 
-### AER-1 execution receipt interop *
+## AER-1 execution receipt interop *
 
 - **Champions**
 
@@ -215,7 +215,7 @@ Spec: https://datatracker.ietf.org/doc/draft-zambo-aer1/
 Kit and vectors: https://zambo.dev/aer1/corpus/v1.6.2/
 Questions: IETF Hackathon Zulip #hackathon or <brennanzambo@zambo.dev>.
 
-### MLP Level 0 wire codec *
+## MLP Level 0 wire codec *
 - **Champions**
 Vitaly Kuzyaev, vitkuz573@gmail.com
 - **Project Info**
@@ -247,7 +247,7 @@ Questions: IETF Hackathon Zulip #hackathon or vitkuz573@gmail.com.
 
 
 ```markdown
-### Your Project
+## Your Project
 - **Champions**
 name and email
 - **Project Info**
