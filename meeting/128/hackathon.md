@@ -2,7 +2,7 @@
 title: IETF 128 Hackathon
 description: ''
 published: true
-date: '2026-12-27T13:25:42.528Z'
+date: '2026-12-28T18:38:31.190Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-03T22:01:51.709Z'
@@ -216,6 +216,16 @@ Bring: a laptop and any language you like. No prior AER-1 knowledge needed; the 
 Spec: https://datatracker.ietf.org/doc/draft-zambo-aer1/
 Kit and vectors: https://zambo.dev/aer1/corpus/v1.6.2/
 Questions: IETF Hackathon Zulip #hackathon or <brennanzambo@zambo.dev>.
+
+## Key Transparency after an offline key change
+- **Champions**
+  Guanding Ji (oovix inc, remote), <admin@oovixinc.com>
+- **Project Info**
+  Two messaging clients monitor the same contact. One stays online while the other misses two key changes. When the second client reconnects, both can show the same current key. What can each client establish about the intervening history?
+
+  We will build a small set of synthetic update traces and compare client behavior against the [KEYTRANS protocol draft](https://datatracker.ietf.org/doc/html/draft-ietf-keytrans-protocol). Start with an unchanged key, then try one update, two updates and an interrupted catch-up. Record the draft revision, the last verified tree head and any monitoring work still outstanding. Compare results at the same tree head.
+
+  Bring a client implementation or help write the trace runner in any language. We will use test accounts only. Join us on 6–7 March in the IETF Hackathon Zulip stream under this project title.
 
 ## MLP Level 0 wire codec *
 - **Champions**
