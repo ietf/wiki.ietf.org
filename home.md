@@ -2,7 +2,7 @@
 title: Home
 description: Welcome to the IETF Community Wiki
 published: true
-date: '2026-12-04T19:38:49.306Z'
+date: '2026-12-28T16:32:48.007Z'
 tags: []
 editor: markdown
 dateCreated: '2022-03-03T23:49:27.329Z'
@@ -24,7 +24,7 @@ This wiki should not be used for content that should be on any of the other dedi
 * Information for authors of I-Ds.
 * Information about the AUTH48 process.
 
-This wiki complements the [IETF Notes service](https://notes.ietf.org), which is intended as a best-efforts service for ephemeral note and document creations.
+This wiki provides the [IETF Notes service](https://wiki.ietf.org/_notes), which is intended as a best-efforts service for ephemeral note and document creations.
 
 # Groups
 
